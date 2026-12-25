@@ -1,0 +1,1283 @@
+[
+  {
+    "id": "click-cuaac-spaac",
+    "name": "CuAAC & SPAAC Click Conjugation (including Cell-Free ncAA / eCRM197-DBCO)",
+    "shortName": "CuAAC / SPAAC Click",
+    "categoryId": "site-selective",
+    "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
+    "tier": 2,
+    "tierLabel": "Tier 2: Broadly Validated & Clinical-Stage",
+    "clinicalStatus": "Clinical-stage lead platform for site-specific conjugate vaccines (e.g., VAX-24 24-valent pneumococcal vaccine Phase 1/2 published in <em>The Lancet Infectious Diseases</em>, advancing toward Phase 3).",
+    "yearInvented": 2002,
+    "glycoconjugateYear": 2021,
+    "inventors": [
+      {
+        "name": "K. Barry Sharpless",
+        "affiliation": "The Scripps Research Institute, La Jolla, USA",
+        "year": 2002,
+        "contribution": "With <strong>Vsevolod V. Rostovtsev</strong>, <strong>Luke G. Green</strong>, and <strong>Valery V. Fokin</strong>, independently discovered copper(I)-catalyzed azide-alkyne cycloaddition (CuAAC), the canonical click reaction."
+      },
+      {
+        "name": "Morten Meldal",
+        "affiliation": "Carlsberg Laboratory, Copenhagen, Denmark",
+        "year": 2002,
+        "contribution": "With <strong>Christian Wenzel Tornøe</strong> and <strong>Caspar Elo Christensen</strong>, independently reported regiospecific Cu(I)-catalyzed 1,2,3-triazole formation on solid-phase peptides."
+      },
+      {
+        "name": "Carolyn R. Bertozzi",
+        "affiliation": "University of California, Berkeley / Stanford University, USA",
+        "year": 2004,
+        "contribution": "With <strong>Nicholas J. Agard</strong> and <strong>Jennifer A. Prescher</strong>, invented copper-free strain-promoted azide-alkyne cycloaddition (SPAAC), eliminating cytotoxic copper catalysts for biological conjugation."
+      },
+      {
+        "name": "Jeff Fairman",
+        "affiliation": "Vaxcyte, Inc., San Carlos, USA",
+        "year": 2021,
+        "contribution": "With <strong>Paresh Agarwal</strong> and collaborators, pioneered cell-free protein synthesis (XpressCF) to produce eCRM197 bearing defined <em>p</em>-azidomethyl-L-phenylalanine (pAMF) residues for SPAAC conjugation to DBCO-functionalized <em>Streptococcus pneumoniae</em> CPS (VAX-24)."
+      }
+    ],
+    "summary": "Azide-alkyne click chemistry transformed glycoconjugation from random crosslinking into precision bioconjugate engineering. Independently discovered in 2002 as Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC) by <strong>Vsevolod V. Rostovtsev</strong>, <strong>K. Barry Sharpless</strong>, and colleagues and by <strong>Christian Wenzel Tornøe</strong>, <strong>Morten Meldal</strong>, and colleagues, and liberated from toxic copper in 2004 by <strong>Nicholas J. Agard</strong>, <strong>Jennifer A. Prescher</strong>, and <strong>Carolyn R. Bertozzi</strong> via strain-promoted azide-alkyne cycloaddition (SPAAC), the reaction fuses an azide and a terminal or strained alkyne (e.g., DBCO, BCN) into a remarkably stable 1,2,3-triazole. Its flagship clinical realization is Vaxcyte's VAX-24 pneumococcal vaccine (<strong>Jeff Fairman</strong> et al., 2021; <strong>James Wassil</strong> et al., 2023/2024): cell-free synthesis (XpressCF) incorporates six site-specific non-canonical amino acids (pAMF) outside CRM197's critical T-cell epitopes, allowing mild, copper-free SPAAC attachment of DBCO-derivatized <em>Streptococcus pneumoniae</em> CPS with dramatically reduced carrier suppression.",
+    "mechanism": {
+      "linkageType": "1,4-Disubstituted 1,2,3-triazole (CuAAC) or regioisomeric fused triazole (SPAAC, e.g., DBCO/BCN)",
+      "reactiveGroups": "Organic azide (e.g., pAMF on eCRM197 or azido-linker on glycan) + terminal alkyne (CuAAC + Cu(I)/THPTA ligand) or strained cyclooctyne (SPAAC: DBCO or BCN)",
+      "stoichiometryControl": "Very high on genetically encoded ncAA carriers (exact number and location of pAMF sites, e.g., 6 per eCRM197); moderate on the CPS side if DBCO handles are installed randomly via CDAP or periodate.",
+      "reducingEndConstraint": "Fully orthogonal to sugar hydroxyls and reducing-end chemistry; when azido/DBCO linkers are installed via synthetic aglycones or non-reducing-end handles, the cyclic glucose reducing end remains completely untouched.",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Optimal across pH 5.5-8.0 (neutral aqueous buffer, ambient temperature), cleanly preserving both acid-labile ketals/sialic acids and base-labile O-acetyl esters during the click step. Handle installation (e.g., CDAP-DBCO) governs overall O-acetyl sensitivity.",
+      "diagramKey": "click-spaac"
+    },
+    "citationMetrics": {
+      "seminalCitations": 14020,
+      "glycoconjugateLandmarkCitations": 60,
+      "glycoconjugateCorpusCount": 8984,
+      "corpusQuery": "(CuAAC OR SPAAC OR \"azide-alkyne\" OR DBCO OR XpressCF) AND (glycoconjugate OR \"conjugate vaccine\" OR glycoprotein OR polysaccharide)",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "A Stepwise Huisgen Cycloaddition Process: Copper(I)-Catalyzed Regioselective “Ligation” of Azides and Terminal Alkynes",
+        "authors": "Vsevolod V. Rostovtsev, Luke G. Green, Valery V. Fokin, Karl Barry Sharpless",
+        "journal": "Angewandte Chemie International Edition",
+        "year": 2002,
+        "doi": "10.1002/1521-3773(20020715)41:14<2596::aid-anie2596>3.0.co;2-4",
+        "pmid": "12203546",
+        "openalexId": "W2145662716",
+        "openalexUrl": "https://openalex.org/W2145662716",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/12203546/",
+        "citedByCount": 14020,
+        "isRetracted": false,
+        "note": "Canonical 2002 Sharpless/Fokin discovery of Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC)."
+      },
+      {
+        "role": "seminal",
+        "title": "Peptidotriazoles on Solid Phase: [1,2,3]-Triazoles by Regiospecific Copper(I)-Catalyzed 1,3-Dipolar Cycloadditions of Terminal Alkynes to Azides",
+        "authors": "Christian Wenzel Tornøe, Caspar Elo Christensen, Morten Meldal",
+        "journal": "The Journal of Organic Chemistry",
+        "year": 2002,
+        "doi": "10.1021/jo011148j",
+        "pmid": "11975567",
+        "openalexId": "W1968652549",
+        "openalexUrl": "https://openalex.org/W1968652549",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/11975567/",
+        "citedByCount": 10163,
+        "isRetracted": false,
+        "note": "Independent 2002 Meldal discovery of Cu(I)-catalyzed 1,2,3-triazole click ligation on solid-phase peptides."
+      },
+      {
+        "role": "seminal",
+        "title": "A Strain-Promoted [3 + 2] Azide−Alkyne Cycloaddition for Covalent Modification of Biomolecules in Living Systems",
+        "authors": "Nicholas J. Agard, Jennifer A. Prescher, Carolyn Ruth Bertozzi",
+        "journal": "Journal of the American Chemical Society",
+        "year": 2004,
+        "doi": "10.1021/ja044996f",
+        "pmid": "15547999",
+        "openalexId": "W1968222033",
+        "openalexUrl": "https://openalex.org/W1968222033",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15547999/",
+        "citedByCount": 3812,
+        "isRetracted": false,
+        "note": "Foundational 2004 Bertozzi paper inventing copper-free strain-promoted azide-alkyne cycloaddition (SPAAC)."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Non-clinical immunological comparison of a Next-Generation 24-valent pneumococcal conjugate vaccine (VAX-24) using site-specific carrier protein conjugation to the current standard of care (PCV13 and PPV23)",
+        "authors": "Jeff Fairman, Paresh Agarwal, Sandrine Barbanel, C. A. Behrens, Aym Berges, John Burky, et al.",
+        "journal": "Vaccine",
+        "year": 2021,
+        "doi": "10.1016/j.vaccine.2021.03.070",
+        "pmid": "33965258",
+        "openalexId": "W3157937471",
+        "openalexUrl": "https://openalex.org/W3157937471",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33965258/",
+        "citedByCount": 60,
+        "isRetracted": false,
+        "note": "Landmark preclinical validation of VAX-24: XpressCF cell-free eCRM197 bearing pAMF clicked via SPAAC to 24 <em>Streptococcus pneumoniae</em> CPS serotypes."
+      },
+      {
+        "role": "protocol",
+        "title": "Non-Native Amino Acid Click Chemistry-Based Technology for Site-Specific Polysaccharide Conjugation to a Bacterial Protein Serving as Both Carrier and Vaccine Antigen",
+        "authors": "Neeraj Kapoor, Satoshi Uchiyama, Lucy Pill, Leslie Bautista, Angie Sedra, Lu Yin, et al.",
+        "journal": "ACS Omega",
+        "year": 2022,
+        "doi": "10.1021/acsomega.1c07360",
+        "pmid": "35874267",
+        "openalexId": "W4285042509",
+        "openalexUrl": "https://openalex.org/W4285042509",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35874267/",
+        "citedByCount": 28,
+        "isRetracted": false,
+        "note": "Detailed study of non-native amino acid click chemistry for site-specific polysaccharide conjugation to dual carrier/antigen bacterial proteins."
+      },
+      {
+        "role": "clinical",
+        "title": "Evaluating the safety, tolerability, and immunogenicity of a 24-valent pneumococcal conjugate vaccine (VAX-24) in healthy adults aged 18 to 64 years: a phase 1/2, double-masked, dose-finding, active-controlled, randomised clinical trial",
+        "authors": "James Wassil, Maggie Sisti, Jeff Fairman, Matthew Davis, Carlos A. Fierro, Sean R. Bennett, et al.",
+        "journal": "The Lancet Infectious Diseases",
+        "year": 2023,
+        "doi": "10.1016/s1473-3099(23)00572-8",
+        "pmid": "38061367",
+        "openalexId": "W4389295939",
+        "openalexUrl": "https://openalex.org/W4389295939",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38061367/",
+        "citedByCount": 47,
+        "isRetracted": false,
+        "note": "Phase 1/2 clinical trial demonstrating safety, tolerability, and robust immunogenicity of SPAAC-conjugated VAX-24 versus PCV20 in healthy adults."
+      }
+    ],
+    "protocol": {
+      "overview": "Copper-free SPAAC protocol modeled on the VAX-24 eCRM197-pAMF / DBCO-CPS platform (<strong>Jeff Fairman</strong> et al., 2021; <strong>Neeraj Kapoor</strong> et al., 2022) for site-selective, T-cell-epitope-sparing glycoconjugate vaccine synthesis.",
+      "scale": "5-50 mg DBCO-functionalized CPS; 5-25 mg eCRM197-pAMF",
+      "duration": "1-2 days (DBCO-CPS installation 2-6 h + desalting; SPAAC click 4-16 h; polishing)",
+      "materials": [
+        "Engineered carrier protein bearing site-specific azide ncAAs (e.g., eCRM197 with 6 pAMF residues via XpressCF or amber suppression)",
+        "Purified CPS functionalized with DBCO or BCN linker (e.g., DBCO-PEG4-amine installed onto CDAP- or periodate-activated CPS)",
+        "Coupling buffer: 50 mM potassium phosphate or PBS, pH 7.0-7.4, 5-10% sucrose (stabilizer)",
+        "Optional CuAAC alternative reagents (for non-clinical/analytical oligo work): CuSO4, THPTA or BTTAA ligand, sodium ascorbate, aminoguanidine",
+        "Quenching reagent: low-MW azide (e.g., azido-PEG3-OH) to cap excess DBCO"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Installation of strained alkyne (DBCO/BCN) handle onto CPS",
+          "details": "Install sparse DBCO-PEG4-amine or BCN-amine linkers onto purified CPS (target 2-10 mol% repeat units — avoid excessive hydrophobic loading that precipitates CPS!). Common routes include brief CDAP activation (pH 9.0-9.5, 2 min) followed by DBCO-PEG4-amine at pH 8.0, or mild NaIO4 oxidation + reductive amination with DBCO-PEG4-amine. Remove free DBCO reagent exhaustively by UF/DF until permeate shows zero 309 nm absorbance. Quantify DBCO loading via A309 (ε ≈ 12,000 M^-1 cm^-1) and CPS concentration by HPAEC-PAD/colorimetry.",
+          "conditions": "pH 7.0-8.0, RT; target 2-10% functionalization"
+        },
+        {
+          "step": 2,
+          "title": "Verification of eCRM197-pAMF azide integrity",
+          "details": "Buffer-exchange eCRM197-pAMF into PBS/phosphate buffer (pH 7.0-7.4; strictly avoid DTT/TCEP reducing agents which reduce aryl azides to inert amines!). Confirm exact ncAA stoichiometry (e.g., 6 pAMF/protein) and intact disulfide bonds by intact LC-MS prior to conjugation.",
+          "conditions": "pH 7.2, 4 °C; NO reducing agents (TCEP/DTT)"
+        },
+        {
+          "step": 3,
+          "title": "Copper-free SPAAC click conjugation",
+          "details": "Mix DBCO-CPS and eCRM197-pAMF in PBS/phosphate buffer (pH 7.0-7.4; typical DBCO:eCRM197 molar excess matched to target conjugate size, e.g., 1:1 to 2:1 mass ratio of CPS:protein; final protein 1-5 mg/mL; optional 5-10% sucrose to prevent hydrophobic aggregation). Incubate gently at 20-25 °C for 4-16 h (SPAAC rate constant k2 ≈ 0.1-1.0 M^-1 s^-1 for DBCO). Track conjugate growth by SEC-HPLC and disappearance of unreacted monomer.",
+          "conditions": "pH 7.0-7.4, 20-25 °C, 4-16 h, metal-free"
+        },
+        {
+          "step": 4,
+          "title": "Capping excess DBCO and purification",
+          "details": "Cap residual unreacted DBCO groups with excess hydrophilic azido-PEG3-OH (2-5× molar eq over DBCO) for 1-2 h at RT to improve solubility and halt post-purification crosslinking. Purify high-MW glycoconjugate away from unreacted eCRM197 and excess capping reagent via UF/DF (50-100 kDa MWCO) or preparative SEC (Sephacryl S-400 HR / Superdex 200). Sterile-filter (0.22 µm).",
+          "conditions": "PBS pH 7.2, 2-8 °C"
+        }
+      ],
+      "purification": [
+        "Exhaustive UF/DF after step 1 to remove hydrophobic unreacted DBCO reagent (critical to avoid nonspecific protein modification or aggregation)",
+        "Preparative SEC or TFF polishing after SPAAC to isolate conjugate and eliminate residual monomeric eCRM197 and free DBCO-CPS"
+      ],
+      "characterization": [
+        "Intact LC-MS of eCRM197-pAMF pre-conjugation (confirms site-specific pAMF incorporation and zero azide reduction)",
+        "UV-Vis A309 depletion (or DBCO consumption assay) confirming triazole formation",
+        "SEC-MALS for conjugate molecular weight distribution, polydispersity, and residual free carrier",
+        "Total saccharide, total protein, free saccharide %, and 1H NMR O-acetyl retention assay",
+        "Peptide mapping LC-MS/MS to confirm T-cell epitopes remain unmodified"
+      ],
+      "criticalControls": [
+        "Wild-type CRM197 (no pAMF) + DBCO-CPS negative control to confirm absolute site-selectivity and rule out thiol-yne side reactions or non-covalent binding",
+        "Azide-reduced eCRM197 control (pre-treated with TCEP) or pre-capped DBCO-CPS control to verify click-specific covalent triazole bond",
+        "Reducing-agent exclusion check (no DTT/TCEP/β-ME in buffer history) to prevent silent loss of reactive aryl azide",
+        "Hydrophobic aggregation monitor (A350/DLS) to detect DBCO-driven precipitation at elevated loading"
+      ]
+    },
+    "pros": [
+      "Site-specific attachment outside CRM197 T-cell epitopes dramatically lowers carrier-induced epitopic suppression (validated in VAX-24 Phase 1/2).",
+      "Neutral aqueous, catalyst-free SPAAC conditions preserve acid- and base-labile sugars, O-acetyls, and native carrier folding.",
+      "Compatible with reducing-end glucose CPS and practically any pre-functionalized oligosaccharide or high-MW CPS.",
+      "Avoids cytotoxic Cu(I) oxidative protein damage and toxic cyanide reductants."
+    ],
+    "cons": [
+      "Higher manufacturing cost and complexity: requires cell-free (XpressCF) or genetic-code-expansion carrier expression plus DBCO/azide linker reagents.",
+      "DBCO is hydrophobic and sterically bulky; over-functionalization triggers CPS/conjugate aggregation and potential anti-triazole/DBCO antibodies.",
+      "SPAAC kinetics (k2 ≈ 0.1-1 M^-1 s^-1) are slower than IEDDA, requiring moderately concentrated reagents.",
+      "CuAAC (the faster, smaller-scar cousin) requires Cu(I)/THPTA ligand and rigorous residual copper clearance to avoid ROS-mediated protein cleavage."
+    ],
+    "caveats": "While SPAAC itself is completely compatible with glucose reducing ends and O-acetylated <em>Streptococcus pneumoniae</em> CPS, note that the upstream linker installation on the CPS (e.g., CDAP-DBCO vs. periodate-DBCO vs. synthetic azido-oligosaccharide) dictates overall regioregularity and O-acetyl integrity. Also watch out for thiol-yne Michael addition if the carrier protein contains free surface cysteines — block free thiols before introducing DBCO."
+  },
+  {
+    "id": "oxime-hydrazone",
+    "name": "Aniline-Catalyzed Oxime & Hydrazone Ligation (including PAL)",
+    "shortName": "Oxime / Hydrazone (PAL)",
+    "categoryId": "site-selective",
+    "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
+    "tier": 2,
+    "tierLabel": "Tier 2: Broadly Validated & Clinical-Stage",
+    "clinicalStatus": "Broadly validated across preclinical glycoconjugate vaccines, protein-glycan arrays, live-cell sialic-acid labeling, and translational ADC/peptide therapeutics.",
+    "yearInvented": 2005,
+    "glycoconjugateYear": 2009,
+    "inventors": [
+      {
+        "name": "Vince Pozsgay",
+        "affiliation": "National Institute of Child Health and Human Development (NIH), USA",
+        "year": 2005,
+        "contribution": "With <strong>Joanna Kübler-Kiełb</strong>, introduced a bifunctional aminooxy-thiol linker for efficient oxime-linked conjugation of unprotected reducing/aldehyde carbohydrates to carrier proteins."
+      },
+      {
+        "name": "Philip E. Dawson",
+        "affiliation": "The Scripps Research Institute, La Jolla, USA",
+        "year": 2006,
+        "contribution": "With <strong>Anouk Dirksen</strong> and <strong>Tilman Mathias Hackeng</strong>, discovered nucleophilic catalysis by aniline, accelerating oxime and hydrazone ligation by orders of magnitude at mildly acidic to neutral pH."
+      },
+      {
+        "name": "James C. Paulson",
+        "affiliation": "The Scripps Research Institute, La Jolla, USA",
+        "year": 2009,
+        "contribution": "With <strong>Ying Zeng</strong>, <strong>T. N. C. Ramya</strong>, <strong>Anouk Dirksen</strong>, and <strong>Philip E. Dawson</strong>, combined mild periodate oxidation of sialic acid with aniline-catalyzed oxime ligation (PAL) for high-efficiency cell-surface glycoprotein labeling."
+      }
+    ],
+    "summary": "Oxime and hydrazone ligations condense carbonyls (aldehydes or ketones) with α-effect nucleophiles — aminooxy groups (giving oximes, C=N-O) or hydrazides (giving hydrazones, C=N-N) — without requiring toxic borohydride reductants. <strong>Joanna Kübler-Kiełb</strong> and <strong>Vince Pozsgay</strong> (2005) pioneered aminooxy-based oxime glycoconjugates for antibacterial vaccines, solving the low efficiency of direct reductive amination. Crucially, uncatalyzed oxime formation is sluggish near neutral pH; <strong>Anouk Dirksen</strong>, <strong>Tilman Mathias Hackeng</strong>, and <strong>Philip E. Dawson</strong> (2006) transformed the field by introducing aniline as a nucleophilic catalyst (via a transient Schiff-base iminium intermediate), dramatically accelerating ligation at pH 4.5-7.0. Building directly on this discovery, <strong>Ying Zeng</strong>, <strong>Philip E. Dawson</strong>, and <strong>James C. Paulson</strong> (2009) created PAL (periodate oxidation and aniline-catalyzed oxime ligation) to selectively tag C7-C9 sialic acid tails on live mammalian cells while leaving internal sugars intact.",
+    "mechanism": {
+      "linkageType": "Oxime ether (R-CH=N-O-R') or hydrazone (R-CH=N-NH-CO-R'); oximes show much higher hydrolytic stability than hydrazones",
+      "reactiveGroups": "Aldehyde or ketone (periodate-oxidized CPS/sialic acid, reducing-end sugar, or N-terminally transaminated protein) + aminooxy (-ONH2) or hydrazide (-CONHNH2) + nucleophilic catalyst (aniline, p-anisidine, or m-phenylenediamine)",
+      "stoichiometryControl": "High when using a single site-specific aldehyde (e.g., C7-aldehyde of sialic acid, N-terminal glyoxyloyl, or reducing-end oligosaccharide) paired with an aminooxy carrier; moderate on randomly periodate-oxidized CPS.",
+      "reducingEndConstraint": "Direct oxime coupling to an unmodified reducing-end glucose proceeds slowly and favors equilibrium between acyclic oxime and cyclic β-glucopyranosyl oxyamine (ring opening/anomeric equilibration). PAL avoids this by selectively oxidizing the exocyclic glycerol tail of Neu5Ac at 1 mM NaIO4 on ice.",
+      "compatibleWithGlucoseReducingEnd": "conditional",
+      "phSensitivity": "Optimal catalysis at pH 4.5-6.7 (acetate/phosphate buffer with 10-100 mM aniline; note aniline pKa ≈ 4.6). Mildly acidic pH preserves base-labile O-acetyl esters cleanly; however, oxime bonds are slowly reversible below pH 4.0 (hydrazones even more acid-labile around pH 5.0-6.0).",
+      "diagramKey": "oxime"
+    },
+    "citationMetrics": {
+      "seminalCitations": 590,
+      "glycoconjugateLandmarkCitations": 510,
+      "glycoconjugateCorpusCount": 1540,
+      "corpusQuery": "(\"oxime ligation\" OR \"aniline-catalyzed\" OR aminooxy OR \"hydrazone ligation\") AND (glycoconjugate OR glycoprotein OR sialic OR \"conjugate vaccine\")",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "A New Method for Conjugation of Carbohydrates to Proteins Using an Aminooxy-Thiol Heterobifunctional Linker",
+        "authors": "Joanna Kübler-Kiełb, Vince Pozsgay",
+        "journal": "The Journal of Organic Chemistry",
+        "year": 2005,
+        "doi": "10.1021/jo050934b",
+        "pmid": "16095333",
+        "openalexId": "W1976615464",
+        "openalexUrl": "https://openalex.org/W1976615464",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16095333/",
+        "citedByCount": 40,
+        "isRetracted": false,
+        "note": "Early vaccine-focused study by <strong>Joanna Kübler-Kiełb</strong> and <strong>Vince Pozsgay</strong> introducing an aminooxy-thiol linker for oxime conjugation of carbohydrates to proteins."
+      },
+      {
+        "role": "seminal",
+        "title": "Nucleophilic Catalysis of Oxime Ligation",
+        "authors": "Anouk Dirksen, Tilman Mathias Hackeng, Philip E. Dawson",
+        "journal": "Angewandte Chemie International Edition",
+        "year": 2006,
+        "doi": "10.1002/anie.200602877",
+        "pmid": "17051631",
+        "openalexId": "W2158381930",
+        "openalexUrl": "https://openalex.org/W2158381930",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17051631/",
+        "citedByCount": 590,
+        "isRetracted": false,
+        "note": "Breakthrough discovery of aniline nucleophilic catalysis accelerating oxime and hydrazone ligations up to ~400-fold at mild pH."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "High-efficiency labeling of sialylated glycoproteins on living cells",
+        "authors": "Ying Zeng, T.N.C. Ramya, Anouk Dirksen, Philip E. Dawson, James C. Paulson",
+        "journal": "Nature Methods",
+        "year": 2009,
+        "doi": "10.1038/nmeth.1305",
+        "pmid": "19234450",
+        "openalexId": "W2065829276",
+        "openalexUrl": "https://openalex.org/W2065829276",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19234450/",
+        "citedByCount": 510,
+        "isRetracted": false,
+        "note": "Landmark <em>Nature Methods</em> invention of PAL (periodate oxidation + aniline-catalyzed oxime ligation) for high-efficiency live-cell sialylated glycoprotein labeling."
+      }
+    ],
+    "protocol": {
+      "overview": "Aniline-catalyzed oxime ligation protocol (combining <strong>Philip E. Dawson</strong> catalysis and <strong>James C. Paulson</strong> PAL conditions) for coupling aldehyde-bearing glycans/CPS or sialylated glycoproteins to aminooxy-functionalized carriers without borohydride reduction.",
+      "scale": "1-20 mg aldehyde-oligosaccharide/CPS (or 10^6-10^7 cells for PAL); 1-10 mg aminooxy-protein",
+      "duration": "2-16 h (mild oxidation 15-30 min; aniline-catalyzed ligation 1-4 h; desalting)",
+      "materials": [
+        "Aldehyde-bearing carbohydrate (mildly NaIO4-oxidized CPS, oxidized sialyl-glycan, or reducing oligosaccharide)",
+        "Aminooxy-functionalized carrier protein (or aminooxy-biotin/fluorophore for PAL cell labeling)",
+        "Sodium metaperiodate (NaIO4, 1 mM for selective Neu5Ac PAL; 5-20 mM or stoichiometric for CPS)",
+        "Aniline (freshly distilled/pure, or safer/more soluble catalysts: p-anisidine or m-phenylenediamine)",
+        "Reaction buffer: 100 mM sodium acetate (pH 4.5-5.5) or 100 mM PBS/phosphate (pH 6.5-6.7 for live cells/acid-labile CPS)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Selective carbonyl generation (if not pre-installed)",
+          "details": "For sialic-acid-containing glycoproteins/cells (PAL), chill on ice and add 1 mM NaIO4 in PBS (pH 7.4) for 30 min at 4 °C in the dark — this selectively cleaves the C7-C9 exocyclic glycerol tail of Neu5Ac without damaging internal hexoses (including glucose). Quench with 1 mM glycerol (5 min) and wash/desalt. For CPS without sialic acid, titrate NaIO4 conservatively (0.05-0.2 eq/repeat unit) as in reductive amination.",
+          "conditions": "PAL: 1 mM NaIO4, 4 °C, dark, 30 min"
+        },
+        {
+          "step": 2,
+          "title": "Prepare aniline-catalyzed ligation buffer",
+          "details": "Prepare 100 mM sodium acetate (pH 4.5-5.5 for maximal rate on stable glycans/proteins) or PBS (pH 6.7 for live cells or acid-sensitive antigens) containing 10 mM (PAL) to 100 mM aniline (or 10-50 mM m-phenylenediamine/p-anisidine for higher rate and lower toxicity).",
+          "conditions": "pH 4.5-6.7, 10-100 mM aniline catalyst"
+        },
+        {
+          "step": 3,
+          "title": "Aniline-catalyzed oxime condensation",
+          "details": "Combine aldehyde-glycan and aminooxy-carrier (e.g., 10-30 molar eq glycan per protein, or 100 µM aminooxy-probe for PAL) in the aniline buffer. Incubate at 4 °C (90 min for live-cell PAL) or 20-37 °C (1-16 h for oligosaccharide/CPS conjugation). Note: if attempting direct oxime ligation to an unmodified reducing-end glucose, anticipate slower reaction (24-48 h at 37-50 °C, pH 4.5-5.0) and a mixture of acyclic/cyclic isomers.",
+          "conditions": "4-37 °C, 1.5-16 h (pH 4.5-6.7)"
+        },
+        {
+          "step": 4,
+          "title": "Catalyst removal and stabilization check",
+          "details": "Rapidly desalt or UF/DF into neutral PBS (pH 7.2-7.4) to remove aniline (toxic/volatile; verify clearance for in vivo use) and unreacted small molecules. Avoid prolonged exposure to buffers below pH 4.5 to prevent oxime hydrolysis/exchange.",
+          "conditions": "PBS pH 7.2-7.4, 4 °C"
+        }
+      ],
+      "purification": [
+        "Centrifugal UF/DF (10-30 kDa MWCO) or desalting SEC into neutral PBS to clear aniline catalyst and excess aminooxy/aldehyde reagents",
+        "Preparative SEC to remove aggregated/crosslinked species and residual free protein"
+      ],
+      "characterization": [
+        "MALDI-TOF MS or intact LC-MS (tracks exact +Δmass per oxime linkage without borohydride reduction artifacts)",
+        "1H NMR (confirms diagnostic oxime imine proton ~7.4-7.8 ppm E/Z isomers and checks O-acetyl retention)",
+        "pH-stability stress assay (PBS pH 7.4 vs. acetate pH 4.5 at 37 °C) verifying oxime resistance to exchange",
+        "HPLC/GC check for residual aniline catalyst clearance (for preclinical/in vivo material)"
+      ],
+      "criticalControls": [
+        "No-periodate control (untreated glycan/cells + aminooxy + aniline) proving ligation strictly requires generated aldehyde",
+        "Uncatalyzed control (minus aniline) documenting catalytic rate acceleration and ruling out spontaneous side reactions",
+        "Aminooxy-blocked (pre-reacted with acetone/formaldehyde) control verifying absence of non-covalent sticking",
+        "Acid-reversibility check (especially for hydrazone analogs, which hydrolyze faster than oximes in endosomal pH 5.0-6.0)"
+      ]
+    },
+    "pros": [
+      "No toxic NaBH3CN/NaBH4 reductants or transition-metal catalysts required.",
+      "Mildly acidic/neutral pH preserves base-labile O-acetyl esters cleanly.",
+      "Fast, high-yielding PAL selectively tags sialic acids on intact living cells without touching internal glucose or galactose rings.",
+      "Oximes are substantially more stable than hydrazones at physiological pH (t1/2 days to weeks at pH 7.4)."
+    ],
+    "cons": [
+      "Reversible equilibrium chemistry: oximes slowly hydrolyze at acidic pH (<4.5), and hydrazones hydrolyze readily even at pH 5-6 (useful for drug release, undesirable for permanent vaccines).",
+      "Aniline is toxic and requires thorough removal (or replacement with safer catalysts like p-anisidine/m-phenylenediamine or self-catalyzing ortho-amino groups).",
+      "Direct coupling to unmodified reducing-end glucose yields slow kinetics and cyclic/acyclic isomer mixtures."
+    ],
+    "caveats": "For <em>Streptococcus pneumoniae</em> CPS containing sialic acid (none in most classic serotypes, though present in group B <em>Streptococcus</em> and <em>Neisseria meningitidis</em> MenB/C/W/Y!), PAL provides exquisite regioselectivity. For neutral glucose-reducing-end oligosaccharides, avoid relying on unactivated hemiacetal oxime formation unless elevated temperature/acidic pH is tolerable; instead install a defined ketone/aldehyde aglycone or use squarate/SPAAC."
+  },
+  {
+    "id": "ncl-epl",
+    "name": "Native Chemical Ligation (NCL) & Expressed Protein Ligation (EPL) for Homogeneous Glycoproteins",
+    "shortName": "NCL & EPL",
+    "categoryId": "site-selective",
+    "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
+    "tier": 2,
+    "tierLabel": "Tier 2: Broadly Validated & Clinical-Stage",
+    "clinicalStatus": "Gold-standard methodology for total/semi-synthesis of homogeneous therapeutic glycoproteins (e.g., synthetic EPO, RNase, histones, cytokines) in preclinical/translational research.",
+    "yearInvented": 1994,
+    "glycoconjugateYear": 1999,
+    "inventors": [
+      {
+        "name": "Stephen B. H. Kent",
+        "affiliation": "The Scripps Research Institute / University of Chicago, USA",
+        "year": 1994,
+        "contribution": "With <strong>Philip E. Dawson</strong>, <strong>Tom W. Muir</strong>, and <strong>Ian Clark-Lewis</strong>, invented Native Chemical Ligation (NCL), enabling chemoselective formation of native peptide bonds between unprotected peptide segments."
+      },
+      {
+        "name": "Tom W. Muir",
+        "affiliation": "Rockefeller University / Princeton University, USA",
+        "year": 1998,
+        "contribution": "With <strong>Dolan Sondhi</strong> and <strong>Philip A. Cole</strong>, developed Expressed Protein Ligation (EPL) using recombinant intein fusions to generate protein α-thioesters for semi-synthesis."
+      },
+      {
+        "name": "Carolyn R. Bertozzi",
+        "affiliation": "University of California, Berkeley / Stanford University, USA",
+        "year": 1999,
+        "contribution": "With <strong>Youngsook Shin</strong>, <strong>Katharine A. Winans</strong>, <strong>Bradley J. Backes</strong>, <strong>Stephen B. H. Kent</strong>, and <strong>Jonathan A. Ellman</strong>, applied Fmoc-based peptide α-thioesters to total chemical synthesis of a homogeneous glycoprotein via NCL."
+      },
+      {
+        "name": "Samuel J. Danishefsky",
+        "affiliation": "Memorial Sloan-Kettering Cancer Center / Columbia University, USA",
+        "year": 2013,
+        "contribution": "With <strong>Ping Wang</strong>, <strong>Suwei Dong</strong>, and collaborators, achieved the landmark total chemical synthesis of homogeneous, fully glycosylated, biologically active human erythropoietin (EPO) containing three complex N-glycans and one O-glycan via iterative NCL and desulfurization."
+      }
+    ],
+    "summary": "Native Chemical Ligation (NCL), invented by <strong>Philip E. Dawson</strong>, <strong>Tom W. Muir</strong>, <strong>Ian Clark-Lewis</strong>, and <strong>Stephen B. H. Kent</strong> (1994), and its recombinant extension Expressed Protein Ligation (EPL, <strong>Tom W. Muir</strong>, <strong>Dolan Sondhi</strong>, and <strong>Philip A. Cole</strong>, 1998), remain the pinnacle strategies for atomic-precision synthesis of homogeneous glycoproteins. An unprotected peptide/protein C-terminal α-thioester undergoes reversible transthioesterification with an N-terminal cysteine thiol of a second segment, followed by rapid, irreversible S→N acyl shift to forge a 100% native peptide bond — zero chemical scar! Combined with glycopeptide building blocks (<strong>Youngsook Shin</strong>, <strong>Carolyn R. Bertozzi</strong> et al., 1999) and metal-free desulfurization (Cys→Ala), NCL enabled <strong>Ping Wang</strong>, <strong>Samuel J. Danishefsky</strong>, and colleagues (2013) to synthesize completely homogeneous, bioactive human erythropoietin (EPO) bearing three defined N-glycans and one O-glycan — resolving decades of recombinant glycoform heterogeneity.",
+    "mechanism": {
+      "linkageType": "Native peptide (amide) bond formed via reversible transthioesterification + irreversible S→N acyl shift at Xaa-Cys (or Xaa-Ala after desulfurization)",
+      "reactiveGroups": "C-terminal peptide/intein-derived α-thioester + N-terminal cysteine (1,2-aminothiol) on unprotected glycopeptide/protein fragment (catalyzed by MPAA/aryl thiol)",
+      "stoichiometryControl": "Absolute (1:1:1 single-atom precision); yields single-isoform homogeneous glycoproteins with zero positional or glycoform heterogeneity.",
+      "reducingEndConstraint": "Completely orthogonal to all carbohydrate hydroxyls and reducing ends; N- and O-glycans (including Glc, GlcNAc, or complex sialylated biantennary N-glycans) are pre-attached to Asn/Ser/Thr side chains prior to peptide-backbone ligation.",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Runs in neutral aqueous buffer (pH 6.8-7.5, typically containing 6 M Gdn·HCl, MPAA thiol catalyst, and TCEP reductant). Mild pH cleanly preserves sialic acid glycosidic bonds and N-/O-glycan linkages; however, prolonged high-concentration thiol/basic drift can slowly cleave or migrate labile O-acetyl esters.",
+      "diagramKey": "ncl-epl"
+    },
+    "citationMetrics": {
+      "seminalCitations": 4810,
+      "glycoconjugateLandmarkCitations": 287,
+      "glycoconjugateCorpusCount": 1473,
+      "corpusQuery": "(\"native chemical ligation\" OR \"expressed protein ligation\") AND (glycoprotein OR glycopeptide OR glycoconjugate)",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Synthesis of Proteins by Native Chemical Ligation",
+        "authors": "Philip E. Dawson, Tom W. Muir, Ian Clark‐Lewis, Stephen B. H. Kent",
+        "journal": "Science",
+        "year": 1994,
+        "doi": "10.1126/science.7973629",
+        "pmid": "7973629",
+        "openalexId": "W4213262935",
+        "openalexUrl": "https://openalex.org/W4213262935",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/7973629/",
+        "citedByCount": 4810,
+        "isRetracted": false,
+        "note": "Iconic 1994 <em>Science</em> paper inventing Native Chemical Ligation (NCL) of unprotected peptide segments."
+      },
+      {
+        "role": "seminal",
+        "title": "Expressed protein ligation: A general method for protein engineering",
+        "authors": "Tom W. Muir, Dolan Sondhi, Philip A. Cole",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "year": 1998,
+        "doi": "10.1073/pnas.95.12.6705",
+        "pmid": "9618476",
+        "openalexId": "W2076845200",
+        "openalexUrl": "https://openalex.org/W2076845200",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/9618476/",
+        "citedByCount": 1384,
+        "isRetracted": false,
+        "note": "Foundational 1998 <em>PNAS</em> paper establishing Expressed Protein Ligation (EPL) using recombinant intein-derived thioesters."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Fmoc-Based Synthesis of Peptide-αThioesters: Application to the Total Chemical Synthesis of a Glycoprotein by Native Chemical Ligation",
+        "authors": "Youngsook Shin, Katharine A. Winans, Bradley J. Backes, Stephen B. H. Kent, Jonathan A. Ellman, Carolyn Ruth Bertozzi",
+        "journal": "Journal of the American Chemical Society",
+        "year": 1999,
+        "doi": "10.1021/ja992881j",
+        "pmid": null,
+        "openalexId": "W2027163628",
+        "openalexUrl": "https://openalex.org/W2027163628",
+        "pubmedUrl": null,
+        "citedByCount": 419,
+        "isRetracted": false,
+        "note": "Landmark demonstration of Fmoc-based thioester synthesis enabling total chemical synthesis of a homogeneous glycoprotein via NCL."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Erythropoietin Derived by Chemical Synthesis",
+        "authors": "Ping Wang, Suwei Dong, Jae-Hung Shieh, Elizabeth Peguero, Ronald C. Hendrickson, Malcolm A.S. Moore, et al.",
+        "journal": "Science",
+        "year": 2013,
+        "doi": "10.1126/science.1245095",
+        "pmid": "24337294",
+        "openalexId": "W2045301848",
+        "openalexUrl": "https://openalex.org/W2045301848",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24337294/",
+        "citedByCount": 287,
+        "isRetracted": false,
+        "note": "Tour-de-force 2013 total chemical synthesis of homogeneously glycosylated human erythropoietin (EPO) with defined N- and O-glycans."
+      }
+    ],
+    "protocol": {
+      "overview": "General NCL / EPL glycoprotein assembly workflow (adapted from <strong>Philip E. Dawson</strong> et al., 1994, <strong>Tom W. Muir</strong> et al., 1998, and <strong>Ping Wang</strong>/<strong>Samuel J. Danishefsky</strong> et al., 2013) joining a recombinant/synthetic α-thioester fragment with an N-terminal Cys glycopeptide.",
+      "scale": "0.5-10 µmol peptide/glycopeptide segments (mg scale typical; rarely scaled beyond multi-gram)",
+      "duration": "2-7 days (ligation 4-24 h per junction; optional desulfurization 2-12 h; RP-HPLC + refolding 1-3 days)",
+      "materials": [
+        "C-terminal α-thioester peptide (or EPL intein-released recombinant protein thioester, e.g., MESNa thioester)",
+        "N-terminal cysteine-containing glycopeptide (carrying defined N-/O-glycan; Cys may be protected as Thz for iterative sequential ligations)",
+        "Ligation buffer: 6 M guanidine·HCl, 0.2 M sodium phosphate, pH 7.0-7.3 (degassed thoroughly under Ar/N2)",
+        "Thiol catalyst: 4-mercaptophenylacetic acid (MPAA, 20-100 mM; replaced older thiophenol/BnSH)",
+        "Reducing agent: TCEP·HCl (20-50 mM, pH adjusted to 7.0-7.2)",
+        "Optional radical desulfurization cocktail (Cys→Ala): VA-044, TCEP, reduced glutathione (GSH) or t-BuSH"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Degassing and buffer preparation",
+          "details": "Prepare freshly degassed ligation buffer (6 M Gdn·HCl, 0.2 M sodium phosphate, 50-100 mM MPAA, 20-50 mM TCEP). Strictly readjust pH to 7.0-7.2 after adding acidic MPAA and TCEP·HCl! Degas with Ar/N2 to suppress oxidative disulfide dimerization and thioester hydrolysis.",
+          "conditions": "pH 7.0-7.2, degassed (Ar/N2), RT"
+        },
+        {
+          "step": 2,
+          "title": "Native chemical ligation",
+          "details": "Dissolve the α-thioester fragment (1.0-1.5 mM) and N-terminal Cys-glycopeptide (1.1-1.5 eq; slight excess) in ligation buffer under Ar/N2. React gently at 20-37 °C for 4-24 h (sterically hindered junctions such as Val/Ile/Pro α-thioesters react slowly or require prolonged heating/higher concentration; Gly/Ala/His/Met junctions finish in hours). Monitor conversion directly by analytical RP-HPLC and ESI-MS.",
+          "conditions": "pH 7.0-7.2, 20-37 °C, 4-24 h (strictly anaerobic)"
+        },
+        {
+          "step": 3,
+          "title": "Optional iterative Thz deprotection or radical desulfurization",
+          "details": "For multi-segment syntheses (like EPO), unmask N-terminal thiazolidine (Thz) with 0.2 M methoxylamine (pH 4.0, 2-4 h) before the next NCL step. Once assembled, if the ligation-site Cys should revert to native Ala, remove MPAA completely (MPAA quenches radicals!) and treat with VA-044, 0.2 M TCEP, and GSH/t-BuSH at 37 °C for 2-12 h under Ar.",
+          "conditions": "Thz: pH 4.0; Desulfurization: pH 6.8-7.0, 37 °C (MPAA-free!)"
+        },
+        {
+          "step": 4,
+          "title": "RP-HPLC purification and oxidative refolding",
+          "details": "Purify the ligated full-length denatured glycoprotein by preparative RP-HPLC (C4/C18, H2O/MeCN/0.1% TFA — watch acid exposure time if heavily sialylated!). Lyophilize and refold by controlled dilution or dialysis into redox folding buffer (e.g., GSH/GSSG, pH 7.5-8.0, 4 °C). Confirm native tertiary structure and biological activity.",
+          "conditions": "RP-HPLC + redox refolding at 4 °C"
+        }
+      ],
+      "purification": [
+        "Preparative RP-HPLC (C4/C8/C18) to resolve full-length glycoprotein from unligated fragments, hydrolyzed thioester acid, and MPAA",
+        "Redox refolding followed by SEC / IEX polishing to isolate properly folded monomeric glycoprotein"
+      ],
+      "characterization": [
+        "High-resolution ESI-MS / intact LC-MS proving single-species atomic mass matching theoretical glycoform",
+        "Circular dichroism (CD) and disulfide mapping (tryptic digest +/- DTT) confirming native folding",
+        "LC-MS/MS glycopeptide mapping confirming intact sialic acids and precise glycosylation sites",
+        "Cell-based bioactivity assay (e.g., UT-7 or TF-1 proliferation for synthetic EPO)"
+      ],
+      "criticalControls": [
+        "MPAA-free verification prior to radical desulfurization (trace aryl thiol completely poisons VA-044/TCEP desulfurization)",
+        "Thioester hydrolysis control (LC-MS tracking +18 Da acid byproduct) distinguishing slow kinetics from degraded α-thioester",
+        "Sialic-acid integrity control after TFA/RP-HPLC exposure (avoid elevated temperature or prolonged drying in acidic TFA)",
+        "Native-vs-synthetic refolding bioassay comparison confirming full biological equivalence"
+      ]
+    },
+    "pros": [
+      "Absolute atomic precision: generates single-isoform, homogeneous glycoproteins with native peptide bonds and zero chemical linker scar.",
+      "Completely orthogonal to reducing-end sugars, internal glucose rings, and complex multi-antennary N-/O-glycans.",
+      "Unmatched tool for dissecting exact structure-function effects of specific glycoforms (e.g., EPO sialylation/branching)."
+    ],
+    "cons": [
+      "Severe cost, labor, and scalability limitations — completely impractical for high-MW bacterial CPS conjugate vaccines (which require polydisperse 100-1000 kDa polysaccharides).",
+      "Requires denaturing chaotropes (6 M Gdn·HCl) and post-ligation refolding, which fails for complex multi-domain proteins unable to refold efficiently.",
+      "Requires Cys at (or desulfurized to Ala/Val/etc. at) ligation junctions; MPAA completely inhibits radical desulfurization unless rigorously removed.",
+      "TFA in RP-HPLC purification can partially cleave labile terminal sialic acids if not carefully managed."
+    ],
+    "caveats": "NCL/EPL is a Tier 2 triumph for homogeneous defined glycoproteins (therapeutic proteins, glycopeptide vaccines, structural biology probes), not for classical high-MW bacterial capsular polysaccharide vaccines. Note that O-acetylated sialic acids or labile glycosidic esters require careful pH/thiol control during ligation and minimal TFA exposure during HPLC cleanup."
+  },
+  {
+    "id": "cysteine-dha",
+    "name": "Cysteine-Engineered & Dehydroalanine (Dha) 'Tag-and-Modify' Glycoconjugation",
+    "shortName": "Cys / Dha Tag-and-Modify",
+    "categoryId": "site-selective",
+    "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
+    "tier": 3,
+    "tierLabel": "Tier 3: Preclinically Validated & Specialized",
+    "clinicalStatus": "Preclinically validated chemical biology & glycoprotein-mimic platform; no licensed vaccines or approved therapeutics use Dha-linked conjugation yet.",
+    "yearInvented": 2007,
+    "glycoconjugateYear": 2008,
+    "inventors": [
+      {
+        "name": "Benjamin G. Davis",
+        "affiliation": "University of Oxford, UK",
+        "year": 2007,
+        "contribution": "With <strong>Sander Izaak van Kasteren</strong>, <strong>Gonçalo J. L. Bernardes</strong>, <strong>Justin M. Chalker</strong>, and <strong>Yuya A. Lin</strong>, pioneered the 'tag-and-modify' concept uniting genetically placed Cys residues with chemoselective conversion to dehydroalanine (Dha) for installing glycans and PTMs."
+      },
+      {
+        "name": "Gonçalo J. L. Bernardes",
+        "affiliation": "University of Oxford / University of Cambridge, UK",
+        "year": 2008,
+        "contribution": "With <strong>Justin M. Chalker</strong>, <strong>James C. Errey</strong>, and <strong>Benjamin G. Davis</strong>, developed facile, mild aqueous conversion of cysteine to dehydroalanine on intact folded proteins using O-mesitylenesulfonylhydroxylamine (MSH) and related reagents."
+      },
+      {
+        "name": "Justin M. Chalker",
+        "affiliation": "University of Oxford / Flinders University, Australia",
+        "year": 2011,
+        "contribution": "With <strong>Smita B. Gunnoo</strong>, <strong>Omar Boutureira</strong>, and <strong>Benjamin G. Davis</strong>, introduced 2,5-dibromohexanediamide (DBHDA) as the gold-standard selective bis-alkylation-elimination reagent converting Cys cleanly to Dha."
+      }
+    ],
+    "summary": "The 'tag-and-modify' strategy pioneered by <strong>Benjamin G. Davis</strong>, <strong>Sander Izaak van Kasteren</strong>, <strong>Gonçalo J. L. Bernardes</strong>, <strong>Justin M. Chalker</strong>, and colleagues (2007-2011) uses standard site-directed mutagenesis to introduce a single solvent-exposed cysteine (the 'tag') onto a protein surface, followed by chemoselective aqueous modification (the 'modify'). Converting cysteine cleanly into the electrophilic Michael acceptor dehydroalanine (Dha) — most reliably with 2,5-dibromohexanediamide (DBHDA, <strong>Justin M. Chalker</strong> et al., 2011) — opens a uniquely versatile handle: simple thio-Michael addition of unprotected glycosyl thiols (e.g., Glc-SH, GlcNAc-SH, or complex N-glycan thiols) produces hydrolytically stable S-linked glycoprotein mimics (cysteine-thioether glycoforms) in one aqueous step. The chemistry is clean and flexible, though classic conjugate addition to planar Dha yields D/L diastereomeric mixtures at Cα.",
+    "mechanism": {
+      "linkageType": "S-linked thioether (Cβ-S-glycan) via Michael addition of a glycosyl thiol onto dehydroalanine (Dha); or direct Cys-disulfide/alkylation variants",
+      "reactiveGroups": "Engineered single Cys thiol → bis-alkylation-elimination (DBHDA, MSH, or MDHA) → Dha α,β-unsaturated carbonyl + nucleophilic glycosyl thiol (R-SH)",
+      "stoichiometryControl": "Very high (exact site and 1:1 copy number set by genetic Cys placement); caveat: Michael addition to planar Dha creates an epimeric D/L stereocenter mixture at Cα.",
+      "reducingEndConstraint": "Fully orthogonal to sugar hydroxyls and glucose reducing ends when an anomeric glycosyl thiol (e.g., β-D-Glc-SH) is pre-synthesized; requires no periodate oxidation or reducing-end ring opening.",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Dha formation with DBHDA typically runs at pH 8.0 (37 °C, 1-2 h) and thio-Michael addition runs at pH 7.5-8.0 (avoiding strongly alkaline drift to minimize Lys/His off-target reactions and epimerization). Glycosyl thiols themselves are added after Dha cleanup, so base-labile O-acetyl esters are only briefly exposed to pH 8.0 (still monitor carefully!).",
+      "diagramKey": "dha-cysteine"
+    },
+    "citationMetrics": {
+      "seminalCitations": 429,
+      "glycoconjugateLandmarkCitations": 376,
+      "glycoconjugateCorpusCount": 998,
+      "corpusQuery": "dehydroalanine AND (glycoprotein OR glycoconjugation OR glycoconjugate OR glycosylation)",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Expanding the diversity of chemical protein modification allows post-translational mimicry",
+        "authors": "Sander Izaak van Kasteren, Holger Kramer, Henrik Helligsø Jensen, Sandra J. Campbell, Joanna M Kirkpatrick, Neil J. Oldham, et al.",
+        "journal": "Nature",
+        "year": 2007,
+        "doi": "10.1038/nature05757",
+        "pmid": "17460675",
+        "openalexId": "W2055712556",
+        "openalexUrl": "https://openalex.org/W2055712556",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17460675/",
+        "citedByCount": 376,
+        "isRetracted": false,
+        "note": "Iconic 2007 <em>Nature</em> 'tag-and-modify' demonstration installing dual orthogonal glycosylation and PTM mimics onto a single protein scaffold."
+      },
+      {
+        "role": "seminal",
+        "title": "Facile Conversion of Cysteine and Alkyl Cysteines to Dehydroalanine on Protein Surfaces: Versatile and Switchable Access to Functionalized Proteins",
+        "authors": "Gonçalo J. L. Bernardes, Justin M. Chalker, James C. Errey, Benjamin G. Davis",
+        "journal": "Journal of the American Chemical Society",
+        "year": 2008,
+        "doi": "10.1021/ja800800p",
+        "pmid": "18357986",
+        "openalexId": "W2166771133",
+        "openalexUrl": "https://openalex.org/W2166771133",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/18357986/",
+        "citedByCount": 429,
+        "isRetracted": false,
+        "note": "Landmark 2008 paper introducing mild aqueous conversion of cysteine (and alkyl cysteines) to dehydroalanine (Dha) on intact proteins."
+      },
+      {
+        "role": "protocol",
+        "title": "Chemical Modification of Proteins at Cysteine: Opportunities in Chemistry and Biology",
+        "authors": "Justin M. Chalker, Gonçalo J. L. Bernardes, Yuya A. Lin, Benjamin G. Davis",
+        "journal": "Chemistry - An Asian Journal",
+        "year": 2009,
+        "doi": "10.1002/asia.200800427",
+        "pmid": "19235822",
+        "openalexId": "W1963683058",
+        "openalexUrl": "https://openalex.org/W1963683058",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19235822/",
+        "citedByCount": 794,
+        "isRetracted": false,
+        "note": "Highly cited comprehensive review of cysteine-selective protein modification strategies including Dha, disulfides, and thioethers."
+      },
+      {
+        "role": "protocol",
+        "title": "Methods for converting cysteine to dehydroalanine on peptides and proteins",
+        "authors": "Justin M. Chalker, Smita B. Gunnoo, Omar Boutureira, Stefanie C. Gerstberger, Marta Fernández‐González, Gonçalo J. L. Bernardes, et al.",
+        "journal": "Chemical Science",
+        "year": 2011,
+        "doi": "10.1039/c1sc00185j",
+        "pmid": null,
+        "openalexId": "W2167023708",
+        "openalexUrl": "https://openalex.org/W2167023708",
+        "pubmedUrl": null,
+        "citedByCount": 428,
+        "isRetracted": false,
+        "note": "Systematic benchmark introducing 2,5-dibromohexanediamide (DBHDA) as the cleanest, most selective reagent for Cys→Dha conversion."
+      }
+    ],
+    "protocol": {
+      "overview": "Two-step DBHDA-mediated Cys→Dha conversion and thio-Michael glycoconjugation protocol (<strong>Justin M. Chalker</strong> et al., 2011; <strong>Gonçalo J. L. Bernardes</strong> / <strong>Benjamin G. Davis</strong> lineage) for installing defined glycosyl thiols onto single-Cys engineered proteins.",
+      "scale": "0.5-10 mg single-Cys engineered protein (e.g., SBL-S156C, histone, or carrier scaffold); excess glycosyl thiol",
+      "duration": "4-12 h (DBHDA elimination 1-2 h; desalting; Michael addition 1-4 h; desalting)",
+      "materials": [
+        "Purified recombinant protein bearing a single accessible engineered Cys (NO competing free Cys; endogenous disulfides buried/oxidized)",
+        "2,5-Dibromohexanediamide (DBHDA, freshly prepared stock in DMF; store dry at -20 °C)",
+        "Unprotected anomeric glycosyl thiol (e.g., 1-thio-β-D-glucose or 1-thio-GlcNAc, kept under N2/Ar to prevent disulfide oxidation)",
+        "Buffer: 50 mM sodium phosphate, pH 8.0 (degassed)",
+        "Desalting spin columns (e.g., PD-10 / Zeba, 7-10 kDa MWCO)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Verify single reduced Cys before elimination",
+          "details": "Optionally reduce any mixed/dimeric engineered Cys gently with TCEP (1-2 eq) and immediately remove TCEP on a desalting column into degassed 50 mM sodium phosphate (pH 8.0). Verify exact mass (+0 Da monomer, no disulfide dimer) by intact LC-MS.",
+          "conditions": "pH 8.0, degassed, RT"
+        },
+        {
+          "step": 2,
+          "title": "Selective Cys → Dha conversion using DBHDA",
+          "details": "Add DBHDA (typically 20-50 molar eq from a concentrated DMF stock; keep final DMF <= 5-10% v/v) to the protein (1-5 mg/mL) in 50 mM sodium phosphate (pH 8.0). Incubate with gentle shaking at 37 °C for 1-2 h (note: reaction rate depends on Cys accessibility; avoid over-heating or prolonged time to minimize His/Lys side-alkylation). Monitor clean -34 Da mass shift (loss of H2S equivalent from Cys to Dha) by intact LC-MS.",
+          "conditions": "pH 8.0, 37 °C, 1-2 h; monitor -34 Da shift"
+        },
+        {
+          "step": 3,
+          "title": "Removal of excess DBHDA",
+          "details": "Immediately pass the Dha-protein through a desalting column (or UF/DF) equilibrated in 50 mM sodium phosphate (pH 7.5-8.0) to eliminate excess DBHDA (which would otherwise immediately react with incoming glycosyl thiol!). Confirm -34 Da intact Dha-protein mass by LC-MS.",
+          "conditions": "pH 7.5-8.0, 4 °C; complete DBHDA removal"
+        },
+        {
+          "step": 4,
+          "title": "Thio-Michael addition of glycosyl thiol",
+          "details": "Add a large excess of freshly prepared unprotected glycosyl thiol (typically 50-500 molar eq depending on glycan size; keep low-volume under Ar/N2 to suppress sugar-thiol dimerization) to the Dha-protein at pH 7.5-8.0. Incubate at 20-37 °C for 1-4 h until LC-MS confirms quantitative conversion (+MW of glycosyl thiol). Note: this produces a Cα epimeric mixture (D/L stereoisomers). Desalt into PBS (pH 7.2) for storage.",
+          "conditions": "pH 7.5-8.0, 20-37 °C, 1-4 h; desalt into PBS"
+        }
+      ],
+      "purification": [
+        "Intermediate desalting (PD-10/Zeba) strictly required between steps 2 and 3 to clear excess DBHDA",
+        "Final desalting/SEC into PBS pH 7.2 to remove unreacted glycosyl thiol and any minor sugar disulfide"
+      ],
+      "characterization": [
+        "Intact ESI-MS / LC-MS tracking exact -34 Da (Cys→Dha) and +Δmass (Dha→glycoconjugate) transitions",
+        "Trypsin/chymotrypsin LC-MS/MS peptide mapping confirming modification occurs strictly at the engineered Cys site",
+        "NMR or chiral amino-acid hydrolysis (for mechanistic studies) documenting the D/L epimeric ratio at Cα",
+        "CD spectroscopy / functional assay confirming folded protein retention"
+      ],
+      "criticalControls": [
+        "Wild-type (Cys-free) protein + DBHDA + glycosyl thiol negative control to rule out off-target Lys/His alkylation",
+        "Ellman's assay before step 2 proving Cys is reduced and accessible (disulfides resist DBHDA unless reduced)",
+        "Intermediate LC-MS (-34 Da) verifying cyclic tetrahydrothiophene sulfonium elimination went to completion (rather than stalling as mono-alkylated intermediate)",
+        "Glycosyl thiol oxidation check (MS/Ellman's) ruling out inactive glycosyl-disulfide dimers"
+      ]
+    },
+    "pros": [
+      "Aqueous, metal-free, site-specific installation of virtually any glycosyl thiol with exact 1:1 stoichiometry.",
+      "Hydrolytically stable thioether linkage (more stable than disulfide mimics; orthogonal to reducing intracellular environments).",
+      "Avoids complex amber-suppression genetic-code-expansion machinery — uses standard single-Cys mutagenesis.",
+      "Completely orthogonal to reducing-end glucose and internal sugar hydroxyls."
+    ],
+    "cons": [
+      "Generates non-native D/L diastereomeric mixtures at Cα (inherently racemizing the amino-acid backbone stereocenter).",
+      "Incompatible with carrier proteins containing essential surface-exposed free cysteines or sensitive reduction-labile disulfides (e.g., careful control needed on CRM197, which has two conserved disulfide bridges).",
+      "Requires high excess of synthetic glycosyl thiol; poor efficiency with bulky high-MW bacterial CPS.",
+      "DBHDA elimination can produce minor off-target alkylation on accessible His/Lys residues if pushed too hard."
+    ],
+    "caveats": "Dha 'tag-and-modify' chemistry is extraordinary for precision academic glycoproteins, histones, and small synthetic oligosaccharide probes (including β-D-glucose mimics). However, its Cα epimerization, high thiol-excess requirement, and poor coupling efficiency to megadalton CPS limit its near-term use in clinical bacterial conjugate vaccines."
+  },
+  {
+    "id": "tyr-plp",
+    "name": "Tyrosine-Selective (Diazonium / PTAD) & N-Terminal PLP Transamination Glycoconjugation",
+    "shortName": "Tyr (PTAD) & N-Term PLP",
+    "categoryId": "site-selective",
+    "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
+    "tier": 3,
+    "tierLabel": "Tier 3: Preclinically Validated & Specialized",
+    "clinicalStatus": "Preclinically validated in model glycoconjugate vaccines (e.g., CRM197 Tyr-directed anti-<em>Candida</em> and GBS candidates) and protein bioconjugation; no licensed vaccines yet.",
+    "yearInvented": 2004,
+    "glycoconjugateYear": 2013,
+    "inventors": [
+      {
+        "name": "Matthew B. Francis",
+        "affiliation": "University of California, Berkeley, USA",
+        "year": 2004,
+        "contribution": "With <strong>Jacob M. Hooker</strong> and <strong>Ernest W. Kovacs</strong> (2004), pioneered selective tyrosine diazonium modification of bacteriophage MS2; with <strong>Joshua M. Gilmore</strong> and coworkers (2006), invented biomimetic N-terminal PLP-mediated transamination to install unique ketone/aldehyde handles."
+      },
+      {
+        "name": "Carlos F. Barbas III",
+        "affiliation": "The Scripps Research Institute, La Jolla, USA",
+        "year": 2010,
+        "contribution": "With <strong>Hitoshi Ban</strong> and <strong>Julia I. Gavrilyuk</strong>, invented aqueous ene-like click modification of tyrosine phenols using 4-phenyl-3H-1,2,4-triazole-3,5(4H)-dione (PTAD)."
+      },
+      {
+        "name": "Qi-Ying Hu",
+        "affiliation": "Novartis Institutes for BioMedical Research / Novartis Vaccines, USA",
+        "year": 2013,
+        "contribution": "With <strong>Martin Allan</strong>, <strong>Roberto Adamo</strong>, <strong>Francesco Berti</strong>, and colleagues (2013, 2014), demonstrated selective tyrosine modification of native CRM197 (bypassing lysine heterogeneity and T-cell epitopes) to construct well-defined glycoconjugate vaccines."
+      }
+    ],
+    "summary": "Whereas Lys residues number ~39 on CRM197 (many inside key T-cell epitopes), solvent-exposed tyrosine residues and the single N-terminus are far rarer — offering site-selective chemical handles on wild-type unmodified carrier proteins without mutagenesis! <strong>Matthew B. Francis</strong>'s lab unlocked both avenues: selective aryl-diazonium coupling onto buried/accessible Tyr (<strong>Jacob M. Hooker</strong> et al., 2004) and biomimetic pyridoxal 5'-phosphate (PLP) transamination converting the N-terminal α-amine into a reactive ketone/aldehyde for oxime ligation (<strong>Joshua M. Gilmore</strong> et al., 2006). Subsequently, <strong>Hitoshi Ban</strong>, <strong>Julia I. Gavrilyuk</strong>, and <strong>Carlos F. Barbas III</strong> (2010) introduced rapid aqueous ene-like Tyr bioconjugation using 4-phenyl-3H-1,2,4-triazole-3,5(4H)-dione (PTAD). Crucially for vaccines, <strong>Qi-Ying Hu</strong>, <strong>Roberto Adamo</strong>, <strong>Francesco Berti</strong>, and colleagues (2013; follow-up by <strong>Alberto Nilo</strong> et al., 2014) harnessed Tyr-selective modification of native CRM197 coupled to copper-free click chemistry to produce structurally defined anti-<em>Candida</em> β-(1,3)-glucan and large-glycan vaccines that matched random lysine conjugates despite lower carbohydrate loading.",
+    "mechanism": {
+      "linkageType": "Tyr route: C-N ortho-phenol adduct (PTAD/triazolidinedione) or azo bond (diazonium), typically linked via a click handle to glycan. N-terminal PLP route: N-terminal α-ketoamide/aldehyde → oxime bond.",
+      "reactiveGroups": "Tyr phenol (ortho position) + PTAD (ene-like electrophile) or diazonium salt; OR N-terminal α-amine + PLP (transamination) → ketone/aldehyde + aminooxy-glycan",
+      "stoichiometryControl": "High on native wild-type proteins (targets only a handful of solvent-exposed Tyr sites, e.g., 2-4 specific Tyr on CRM197, or the single N-terminus with PLP) — zero genetic engineering required.",
+      "reducingEndConstraint": "Fully orthogonal to sugar hydroxyls and glucose reducing ends because protein activation occurs first, followed by oxime or click coupling to a pre-functionalized glycan bearing an orthogonal handle.",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "PTAD Tyr coupling runs rapidly at neutral pH 7.0-7.4 in Tris buffer (Tris is CRITICAL to scavenge aqueous-decomposition isocyanate byproducts that otherwise hit Lys!). PLP transamination runs at pH 6.5 (37 °C, 12-24 h) — gentle for most proteins and sugars, preserving base-labile O-acetyl esters.",
+      "diagramKey": "tyr-plp"
+    },
+    "citationMetrics": {
+      "seminalCitations": 528,
+      "glycoconjugateLandmarkCitations": 141,
+      "glycoconjugateCorpusCount": 13170,
+      "corpusQuery": "(pyridoxal OR PLP OR PTAD OR \"tyrosine-selective\") AND (glycoconjugate OR glycoprotein OR CRM197 OR \"conjugate vaccine\")",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Interior Surface Modification of Bacteriophage MS2",
+        "authors": "Jacob M. Hooker, Ernest W. Kovacs, Matthew B. Francis",
+        "journal": "Journal of the American Chemical Society",
+        "year": 2004,
+        "doi": "10.1021/ja031790q",
+        "pmid": "15038717",
+        "openalexId": "W2025747013",
+        "openalexUrl": "https://openalex.org/W2025747013",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15038717/",
+        "citedByCount": 391,
+        "isRetracted": false,
+        "note": "Landmark 2004 <em>J. Am. Chem. Soc.</em> demonstration of selective tyrosine diazonium modification inside bacteriophage MS2 capsids."
+      },
+      {
+        "role": "seminal",
+        "title": "N‐Terminal Protein Modification through a Biomimetic Transamination Reaction",
+        "authors": "Joshua M. Gilmore, Rebecca A. Scheck, Aaron Palmer Esser-Kahn, Neel S. Joshi, Matthew B. Francis",
+        "journal": "Angewandte Chemie International Edition",
+        "year": 2006,
+        "doi": "10.1002/anie.200600368",
+        "pmid": "16847857",
+        "openalexId": "W2060746246",
+        "openalexUrl": "https://openalex.org/W2060746246",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16847857/",
+        "citedByCount": 465,
+        "isRetracted": false,
+        "note": "Foundational 2006 discovery of biomimetic N-terminal PLP transamination enabling single-site ketone/aldehyde installation on wild-type proteins."
+      },
+      {
+        "role": "seminal",
+        "title": "Tyrosine Bioconjugation through Aqueous Ene-Type Reactions: A Click-Like Reaction for Tyrosine",
+        "authors": "Hitoshi Ban, Julia I. Gavrilyuk, Carlos F. Barbas",
+        "journal": "Journal of the American Chemical Society",
+        "year": 2010,
+        "doi": "10.1021/ja909062q",
+        "pmid": "20067259",
+        "openalexId": "W1980491680",
+        "openalexUrl": "https://openalex.org/W1980491680",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/20067259/",
+        "citedByCount": 528,
+        "isRetracted": false,
+        "note": "Invention of click-like aqueous tyrosine bioconjugation using PTAD (triazolidinedione ene-type reaction)."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Synthesis of a well-defined glycoconjugate vaccine by a tyrosine-selective conjugation strategy",
+        "authors": "Qiying Hu, Martin Allan, Roberto Adamo, Douglas Quinn, Huili Zhai, Guangxiang Wu, et al.",
+        "journal": "Chemical Science",
+        "year": 2013,
+        "doi": "10.1039/c3sc51694f",
+        "pmid": null,
+        "openalexId": "W2148413579",
+        "openalexUrl": "https://openalex.org/W2148413579",
+        "pubmedUrl": null,
+        "citedByCount": 141,
+        "isRetracted": false,
+        "note": "Landmark 2013 Novartis study synthesizing a well-defined anti-<em>Candida</em> glycoconjugate vaccine via tyrosine-selective modification of native CRM197."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Tyrosine-Directed Conjugation of Large Glycans to Proteins via Copper-Free Click Chemistry",
+        "authors": "Alberto Nilo, Martin Allan, Barbara Brogioni, Daniela Proietti, Vittorio Cattaneo, Stefano Crotti, et al.",
+        "journal": "Bioconjugate Chemistry",
+        "year": 2014,
+        "doi": "10.1021/bc500438h",
+        "pmid": "25415860",
+        "openalexId": "W1982659689",
+        "openalexUrl": "https://openalex.org/W1982659689",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/25415860/",
+        "citedByCount": 64,
+        "isRetracted": false,
+        "note": "Follow-up 2014 study extending Tyr-directed copper-free click conjugation on CRM197 to large bacterial polysaccharides."
+      }
+    ],
+    "protocol": {
+      "overview": "PTAD-alkyne/azide tyrosine-selective tagging of native CRM197 followed by click conjugation (<strong>Carlos F. Barbas III</strong> / <strong>Qi-Ying Hu</strong> / <strong>Roberto Adamo</strong> lineage), alongside concise conditions for N-terminal PLP transamination.",
+      "scale": "1-10 mg wild-type CRM197 (or target carrier protein); functionalized glycan",
+      "duration": "1-2 days (PTAD tagging ~30 min + desalting; click conjugation 4-16 h; PLP variant takes 18-36 h)",
+      "materials": [
+        "Native wild-type CRM197 (or carrier protein with solvent-exposed Tyr or compatible N-terminus)",
+        "PTAD-azide or PTAD-alkyne/DBCO reagent (freshly dissolved in anhydrous MeCN or DMF; unstable in water!)",
+        "Tris buffer: 50-100 mM Tris·HCl, 150 mM NaCl, pH 7.0-7.4 (REQUIRED as isocyanate scavenger!)",
+        "PLP alternative reagents: pyridoxal 5'-phosphate (10 mM) in 25 mM sodium phosphate, pH 6.5; aminooxy-glycan for subsequent oxime ligation"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Prepare protein in Tris scavenger buffer (PTAD route)",
+          "details": "Buffer-exchange native CRM197 (1-2 mg/mL, ~17-34 µM) into 50-100 mM Tris·HCl (pH 7.4). Do NOT use phosphate buffer alone without Tris: PTAD decomposes rapidly in water to form reactive phenylisocyanates that promiscuously modify lysine ε-amines; Tris acts as a sacrificial primary-amine scavenger to guarantee clean Tyr selectivity.",
+          "conditions": "pH 7.4, 50-100 mM Tris (critical scavenger)"
+        },
+        {
+          "step": 2,
+          "title": "Portion-wise PTAD Tyr tagging",
+          "details": "Prepare fresh PTAD-click reagent in dry MeCN (10-50 mM). Add small aliquots (e.g., 2-5 molar eq per addition, totaling 5-15 eq; keep MeCN <= 5-10% v/v) at RT over 15-30 min with gentle vortexing. Because PTAD hydrolyzes within minutes, portion-wise addition dramatically improves Tyr yield over a single bolus. Confirm modification count (typically 2-4 Tyr sites on CRM197) by intact LC-MS.",
+          "conditions": "pH 7.4, RT, 15-30 min (portion-wise addition)"
+        },
+        {
+          "step": 3,
+          "title": "Desalt tagged protein and conjugate glycan",
+          "details": "Remove decomposed PTAD/Tris-urea adducts by desalting SEC into PBS (pH 7.2). Conjugate the complementary functionalized glycan (azido-/DBCO-oligosaccharide or CPS) via SPAAC (4-16 h, RT) or CuAAC (if non-clinical). (Alternative N-terminal PLP route: incubate protein with 10 mM PLP at pH 6.5, 37 °C, 18-24 h — optimal for N-terminal Gly/Ala/Asp/Glu/Met — desalt, then couple aminooxy-glycan with aniline catalysis.)",
+          "conditions": "PBS pH 7.2, RT, 4-16 h (PLP: pH 6.5, 37 °C, 18-24 h)"
+        },
+        {
+          "step": 4,
+          "title": "Purification and regioselectivity mapping",
+          "details": "Purify the resulting defined glycoconjugate by SEC or UF/DF into PBS (pH 7.2). Perform tryptic digestion + LC-MS/MS peptide mapping to verify exact modified Tyr residues (e.g., CRM197 Tyr27/46/358/380 hotspots) and confirm negligible Lys isocyanate labeling.",
+          "conditions": "PBS pH 7.2, 4 °C"
+        }
+      ],
+      "purification": [
+        "Desalting SEC (Zeba/PD-10) after PTAD step to eliminate Tris-isocyanate scavenger adducts",
+        "Preparative SEC to separate well-defined glycoconjugate from unreacted monomer and free glycan"
+      ],
+      "characterization": [
+        "Intact ESI-MS / LC-MS after step 2 quantifying exact PTAD modification stoichiometry",
+        "LC-MS/MS tryptic peptide mapping proving selective Tyr modification (and checking absence of +isocyanate Lys artifacts!)",
+        "SEC-MALS, saccharide:protein ratio, and free saccharide assay for final conjugate",
+        "Anti-glycan ELISA / murine immunogenicity comparison vs. random Lys-CRM197 controls"
+      ],
+      "criticalControls": [
+        "Phosphate-only vs. Tris-buffered PTAD control verifying Tris effectively prevents Lys-isocyanate side modification",
+        "Pre-hydrolyzed PTAD (incubated 15 min in water prior to CRM197 addition) negative control confirming zero unspecific covalent coupling",
+        "N-terminal sequence compatibility check before PLP transamination (Pro, Val, Ile, Ser, Thr, Cys, His, and Trp frequently give poor yields or unwanted PLP-adduct side reactions)"
+      ]
+    },
+    "pros": [
+      "Targets rare surface residues (Tyr or N-terminus) on wild-type native CRM197 — zero mutagenesis or cell-free expression needed.",
+      "Bypasses CRM197 lysine heterogeneity and preserves key T-cell epitopes (demonstrated in vivo by <strong>Qi-Ying Hu</strong> / <strong>Roberto Adamo</strong>).",
+      "Mild aqueous pH (6.5-7.4) compatible with glucose reducing ends and O-acetylated polysaccharides.",
+      "PTAD reactions complete in minutes at ambient temperature."
+    ],
+    "cons": [
+      "PTAD hydrolyzes rapidly in water, generating electrophilic isocyanates that react with lysines unless rigorously scavenged by Tris (or replaced with safer diazodicarboxamide/luminol analogs).",
+      "PLP transamination strongly depends on N-terminal amino acid identity, suffers from incomplete conversion or stable aldol/PLP covalent adducts, and needs long 37 °C incubation.",
+      "Still yields multi-site mixtures across 2-4 accessible Tyr residues rather than true 1-site homogeneity.",
+      "Has not yet advanced to late-stage clinical vaccine trials."
+    ],
+    "caveats": "Always include Tris buffer during PTAD reactions — omitting it leads to rampant off-target lysine modification disguised as apparent 'tyrosine click' loading. In PLP transamination, verify the N-terminal sequence (Ala/Gly/Asp/Glu/Met preferred) and inspect intact MS carefully for stable +231/+247 Da PLP-derived covalent adducts."
+  },
+  {
+    "id": "iedda",
+    "name": "IEDDA (Tetrazine-TCO) Bioorthogonal Glycoconjugation",
+    "shortName": "IEDDA (Tz-TCO)",
+    "categoryId": "site-selective",
+    "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
+    "tier": 3,
+    "tierLabel": "Tier 3: Preclinically Validated & Specialized",
+    "clinicalStatus": "Preclinically validated for ultra-fast site-specific glycoprotein labeling, pretargeted PET glycoconjugate imaging, and injectable polysaccharide hydrogels; early-stage for vaccines.",
+    "yearInvented": 2008,
+    "glycoconjugateYear": 2015,
+    "inventors": [
+      {
+        "name": "Joseph M. Fox",
+        "affiliation": "University of Delaware, USA",
+        "year": 2008,
+        "contribution": "With <strong>Melissa L. Blackman</strong> and <strong>Maksim Royzen</strong>, invented the catalyst-free inverse-electron-demand Diels-Alder (IEDDA) tetrazine-<em>trans</em>-cyclooctene (TCO) ligation, establishing the fastest known bioorthogonal reaction."
+      },
+      {
+        "name": "Nicolas Winssinger",
+        "affiliation": "University of Geneva, Switzerland",
+        "year": 2015,
+        "contribution": "With <strong>Takuya Machida</strong>, <strong>Kathrin Lang</strong>, <strong>Lin Xue</strong>, and <strong>Jason W. Chin</strong>, demonstrated rapid site-specific glycoconjugation of proteins carrying genetically encoded TCO or BCN amino acids using tetrazine-derivatized glycans."
+      }
+    ],
+    "summary": "The inverse-electron-demand Diels-Alder (IEDDA) cycloaddition between electron-deficient 1,2,4,5-tetrazines (Tz) and strained dienophiles — principally <em>trans</em>-cyclooctene (TCO) — was introduced by <strong>Melissa L. Blackman</strong>, <strong>Maksim Royzen</strong>, and <strong>Joseph M. Fox</strong> (2008). With second-order rate constants reaching 10³–10⁶ M⁻¹ s⁻¹ (orders of magnitude faster than SPAAC or oxime ligation), zero metal catalysts, and release of only benign N2 gas, IEDDA runs quantitatively even at nanomolar-to-low-micromolar concentrations in physiological buffers or living organisms. In glycobiology, <strong>Takuya Machida</strong>, <strong>Kathrin Lang</strong>, <strong>Jason W. Chin</strong>, and <strong>Nicolas Winssinger</strong> (2015) achieved rapid, site-specific glycoprotein synthesis via genetically encoded TCO amino acids clicked to tetrazine-glycans, while newer studies leverage Tz-TCO for pretargeted PET glycoconjugate imaging (<strong>Tatsiana Auchynnikava</strong> et al., 2023) and injectable polysaccharide hydrogels (<strong>Linying Yan</strong> et al., 2024). Its main hurdles for conjugate vaccines are TCO <em>trans</em>-to-<em>cis</em> isomerization/hydrophobicity and the bulky dihydropyridazine linker scar.",
+    "mechanism": {
+      "linkageType": "Dihydropyridazine (which may oxidize/tautomerize to aromatic pyridazine) formed with extrusion of N2 gas",
+      "reactiveGroups": "1,2,4,5-Tetrazine (Tz) + strained <em>trans</em>-cyclooctene (TCO) (or bicyclononyne [BCN] / methylcyclopropene alternative)",
+      "stoichiometryControl": "Very high (near-stoichiometric 1:1 coupling completes in seconds to minutes even at sub-micromolar concentrations; site specificity set by ncAA or enzymatic/chemical handle placement).",
+      "reducingEndConstraint": "Completely orthogonal to all carbohydrate hydroxyls, amines, thiols, and glucose reducing ends when Tz/TCO handles are installed via defined aglycone linkers or metabolic/enzymatic tags.",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Optimal at neutral physiological pH (6.5-7.5, 4-37 °C) — ultra-gentle and preserves both base-labile O-acetyl esters and acid-labile sialic acids/ketals completely. Note: highly electron-deficient tetrazines slowly hydrolyze at basic pH (>8.5) or degrade in strong thiols; TCO can slowly isomerize to unreactive <em>cis</em>-cyclooctene via thiols/copper/light.",
+      "diagramKey": "iedda"
+    },
+    "citationMetrics": {
+      "seminalCitations": 2089,
+      "glycoconjugateLandmarkCitations": 55,
+      "glycoconjugateCorpusCount": 1068,
+      "corpusQuery": "(tetrazine OR IEDDA OR \"inverse-electron-demand\") AND (\"trans-cyclooctene\" OR TCO) AND (glycoconjugate OR glycoprotein OR glycan OR polysaccharide)",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Tetrazine Ligation: Fast Bioconjugation Based on Inverse-Electron-Demand Diels−Alder Reactivity",
+        "authors": "Melissa L. Blackman, Maksim Royzen, Joseph M. Fox",
+        "journal": "Journal of the American Chemical Society",
+        "year": 2008,
+        "doi": "10.1021/ja8053805",
+        "pmid": "18798613",
+        "openalexId": "W2062524026",
+        "openalexUrl": "https://openalex.org/W2062524026",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/18798613/",
+        "citedByCount": 2089,
+        "isRetracted": false,
+        "note": "Foundational 2008 <em>J. Am. Chem. Soc.</em> invention of ultra-fast, catalyst-free tetrazine-TCO IEDDA bioorthogonal ligation."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Site-Specific Glycoconjugation of Protein via Bioorthogonal Tetrazine Cycloaddition with a Genetically Encoded trans -Cyclooctene or Bicyclononyne",
+        "authors": "Takuya Machida, Kathrin Lang, Lin Xue, Jason W. Chin, Nicolas Winssinger",
+        "journal": "Bioconjugate Chemistry",
+        "year": 2015,
+        "doi": "10.1021/acs.bioconjchem.5b00101",
+        "pmid": "25897481",
+        "openalexId": "W2105490688",
+        "openalexUrl": "https://openalex.org/W2105490688",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/25897481/",
+        "citedByCount": 55,
+        "isRetracted": false,
+        "note": "Landmark demonstration of site-specific protein glycoconjugation via IEDDA reaction between tetrazine-glycans and genetically encoded TCO/BCN."
+      },
+      {
+        "role": "protocol",
+        "title": "Tetrazine Glycoconjugate for Pretargeted Positron Emission Tomography Imaging of trans-Cyclooctene-Functionalized Molecular Spherical Nucleic Acids",
+        "authors": "Tatsiana Auchynnikava, Antti Äärelä, Heidi Liljenbäck, Juulia Järvinen, Putri Andriana, Luciana Kovacs, et al.",
+        "journal": "ACS Omega",
+        "year": 2023,
+        "doi": "10.1021/acsomega.3c04041",
+        "pmid": "38075748",
+        "openalexId": "W4388977058",
+        "openalexUrl": "https://openalex.org/W4388977058",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38075748/",
+        "citedByCount": 8,
+        "isRetracted": false,
+        "note": "Pretargeted PET imaging application using a radiolabeled tetrazine glycoconjugate engaging TCO in vivo."
+      },
+      {
+        "role": "clinical",
+        "title": "Tetrazine–trans-cyclooctene ligation: Unveiling the chemistry and applications within the human body",
+        "authors": "Elisabetta Grazia Tomarchio, Rita Turnaturi, Erika Saccullo, Vincenzo Patamia, Giuseppe Floresta, Chiara Zagni, et al.",
+        "journal": "Bioorganic Chemistry",
+        "year": 2024,
+        "doi": "10.1016/j.bioorg.2024.107573",
+        "pmid": "38905885",
+        "openalexId": "W4399770799",
+        "openalexUrl": "https://openalex.org/W4399770799",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38905885/",
+        "citedByCount": 45,
+        "isRetracted": false,
+        "note": "Comprehensive 2024 review covering TCO-tetrazine chemistry, stability, cleavage strategies, and translational biomedical applications."
+      },
+      {
+        "role": "protocol",
+        "title": "The inverse electron demand diels-alder (IEDDA): A facile bioorthogonal click reaction for development of injectable polysaccharide-based hydrogels for biomedical applications",
+        "authors": "Linying Yan, Zhenzhen Zhao, Yuqian Liu, Seyed Hossein Hosseini, Chengcheng Li, Yang Huang, et al.",
+        "journal": "Carbohydrate Polymers",
+        "year": 2024,
+        "doi": "10.1016/j.carbpol.2024.123142",
+        "pmid": "39843051",
+        "openalexId": "W4405618245",
+        "openalexUrl": "https://openalex.org/W4405618245",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39843051/",
+        "citedByCount": 19,
+        "isRetracted": false,
+        "note": "Recent 2024/2025 review of IEDDA click chemistry applied to injectable polysaccharide-based biomedical hydrogels."
+      }
+    ],
+    "protocol": {
+      "overview": "Site-specific protein-glycan IEDDA conjugation workflow (adapted from <strong>Takuya Machida</strong> / <strong>Nicolas Winssinger</strong> et al., 2015) reacting a TCO-bearing protein with a tetrazine-functionalized carbohydrate at low micromolar concentration.",
+      "scale": "0.5-10 mg TCO-tagged protein; stoichiometric to 3 eq tetrazine-glycan",
+      "duration": "30 min to 3 h (reaction finishes in 5-30 min; desalting/SEC completes same day)",
+      "materials": [
+        "Carrier protein displaying site-specific TCO (via genetic-code-expansion TCO-Lys, engineered Cys + TCO-maleimide, or Lys + TCO-NHS)",
+        "Tetrazine-functionalized glycan (prefer methyl-tetrazine [MeTz] for superior aqueous hydrolytic stability vs. H-tetrazine, though slightly slower)",
+        "Neutral buffer: PBS or 50 mM sodium phosphate, pH 7.0-7.4 (protected from strong light and free copper ions)",
+        "Desalting column (Zeba/PD-10) or SEC column"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Confirm TCO integrity and shield from isomerization",
+          "details": "Store TCO-modified protein/linkers strictly at -20/-80 °C in the dark, avoiding free thiols (DTT/GSH), transition metals (Cu2+), and prolonged UV/room light, all of which catalyze deactivation to <em>cis</em>-cyclooctene. Confirm intact mass and active TCO fraction by titrating a tiny analytical aliquot with excess MeTz probe (UV bleaching at ~520 nm).",
+          "conditions": "pH 7.0-7.4, dark, thiol-free, 4 °C"
+        },
+        {
+          "step": 2,
+          "title": "Rapid catalyst-free IEDDA ligation",
+          "details": "Mix TCO-protein (even as dilute as 1-20 µM!) with tetrazine-glycan (1.2-3.0 molar eq) in PBS (pH 7.2) at 20-25 °C (or 4 °C for fragile proteins). Track instant disappearance of the characteristic pink/magenta tetrazine absorbance (~515-530 nm) and microbubble N2 release; typical reaction finishes in 5-30 min (allow 1 h for sterically bulky oligosaccharides/polysaccharides).",
+          "conditions": "pH 7.2, 20-25 °C, 5-60 min (metal- and catalyst-free)"
+        },
+        {
+          "step": 3,
+          "title": "Post-ligation tautomerization note and purification",
+          "details": "Purify immediately by desalting SEC or UF/DF into PBS (pH 7.2) to remove excess tetrazine-glycan. Note that the initial 4,5-dihydropyridazine product gradually tautomerizes/oxidizes to the stable aromatic pyridazine (+0/-2 Da mass window by LC-MS) over hours to days — this is expected and normal.",
+          "conditions": "PBS pH 7.2, 4 °C"
+        },
+        {
+          "step": 4,
+          "title": "Analytical verification",
+          "details": "Confirm quantitative conversion and intact glycan/O-acetyl preservation by intact ESI-MS/LC-MS and SEC-MALS (check for hydrophobic TCO/Tz-driven dimerization/aggregation).",
+          "conditions": "Ambient / 4 °C LC-MS & SEC-MALS"
+        }
+      ],
+      "purification": [
+        "Simple desalting spin column / UF-DF (10-30 kDa MWCO) into PBS to eliminate small excess of tetrazine-glycan",
+        "Preparative SEC to remove trace aggregates caused by hydrophobic TCO/tetrazine linkers"
+      ],
+      "characterization": [
+        "UV-Vis bleaching of the ~520 nm tetrazine band confirming rapid IEDDA consumption",
+        "Intact ESI-MS / LC-MS confirming quantitative adduct formation (accounting for -28 Da N2 loss and optional -2 Da pyridazine aromatization)",
+        "SEC-MALS / DLS assessing monomeric purity and absence of hydrophobic aggregation",
+        "1H NMR (on model oligosaccharide adducts) verifying intact carbohydrate and O-acetyl signals"
+      ],
+      "criticalControls": [
+        "Active-TCO titration control (reacting TCO-protein with fluorophore- or small-molecule MeTz) distinguishing unreacted TCO from <em>cis</em>-cyclooctene isomerized dead reagent",
+        "Non-TCO carrier + tetrazine-glycan negative control verifying zero non-specific reaction or sticking",
+        "Thiol-/light-exclusion verification confirming stability of TCO stock over storage"
+      ]
+    },
+    "pros": [
+      "Unmatched bioorthogonal reaction speed (10³–10⁶ M⁻¹ s⁻¹): completes cleanly in minutes even at nanomolar-to-micromolar dilution (huge advantage for bulky, low-concentration CPS or precious proteins!).",
+      "Zero metal catalyst, zero reductant, neutral pH, ambient temperature — preserves O-acetyl esters, sialic acids, and glucose reducing ends effortlessly.",
+      "Real-time visual/UV-Vis tracking via disappearance of magenta tetrazine peak (~520 nm)."
+    ],
+    "cons": [
+      "TCO suffers from slow <em>trans</em>-to-<em>cis</em> isomerization/deactivation under thiols, light, and trace metals, and both TCO/Tz are hydrophobic (aggregation risk at high loading).",
+      "Relatively bulky dihydropyridazine/pyridazine linker scar may elicit anti-linker antibodies in prophylactic vaccine settings.",
+      "Expensive specialized reagents and ncAA/genetic-code-expansion upstream costs; no licensed glycoconjugate vaccines yet."
+    ],
+    "caveats": "IEDDA's extraordinary kinetics make it potentially ideal for conjugating dilute, ultra-high-molecular-weight bacterial polysaccharides where SPAAC becomes sluggish. However, always choose methyl-tetrazine (MeTz) over unsubstituted H-tetrazine for aqueous stability during longer workflows, store TCO strictly shielded from thiols/light/copper, and evaluate anti-linker immunogenicity carefully in preclinical vaccine studies."
+  },
+  {
+    "id": "thiol-ene-radical",
+    "name": "Photoinduced Thiol-Ene & Visible-Light Photoredox Radical C-Glycosylation on Dha",
+    "shortName": "Thiol-Ene & Photoredox Dha",
+    "categoryId": "site-selective",
+    "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
+    "tier": 4,
+    "tierLabel": "Tier 4: Emerging, Early Proof-of-Concept & Contested",
+    "clinicalStatus": "Emerging proof-of-concept methodology (academic chemical biology / synthetic PTM mimics); zero clinical programs or GMP precedent to date.",
+    "yearInvented": 2009,
+    "glycoconjugateYear": 2016,
+    "inventors": [
+      {
+        "name": "Alessandro Dondoni",
+        "affiliation": "University of Ferrara, Italy",
+        "year": 2009,
+        "contribution": "With <strong>Alessandro Massi</strong>, <strong>Paolo Nanni</strong>, and <strong>Aldo Roda</strong>, demonstrated photoinduced radical thiol-ene coupling (TEC) for attaching alkene-functionalized sugars directly to cysteine residues of peptides and intact proteins."
+      },
+      {
+        "name": "Benjamin G. Davis",
+        "affiliation": "University of Oxford, UK",
+        "year": 2016,
+        "contribution": "With <strong>Tom H. Wright</strong>, <strong>Ben J. Bower</strong>, <strong>Justin M. Chalker</strong>, and colleagues, achieved 'posttranslational mutagenesis' — visible-light-free/aqueous radical C-C bond formation on dehydroalanine (Dha) using alkyl halides and NaBH4 (and related photoredox variants) to forge authentic C-linked protein modifications including glycans."
+      },
+      {
+        "name": "Hee-Sung Park",
+        "affiliation": "KAIST, Daejeon, Republic of Korea",
+        "year": 2016,
+        "contribution": "With <strong>Aerin Yang</strong>, <strong>Sura Ha</strong>, <strong>Jihye Ahn</strong>, and colleagues, published a companion <em>Science</em> strategy generating site-specific authentic protein modifications via visible-light/Zn-mediated radical C-C conjugate addition onto dehydroalanine."
+      }
+    ],
+    "summary": "Radical glycosylation strategies push past ionic heterolinkages to build ultra-stable thioether (C-S) or non-hydrolyzable C-linked (C-C) protein glycoconjugates. First, <strong>Alessandro Dondoni</strong>, <strong>Alessandro Massi</strong>, <strong>Paolo Nanni</strong>, and <strong>Aldo Roda</strong> (2009) introduced UV-photoinduced thiol-ene coupling (TEC), adding alkene-tethered glycosides to protein cysteines under mild aqueous illumination. Subsequently, in twin landmark 2016 <em>Science</em> papers, <strong>Tom H. Wright</strong>, <strong>Benjamin G. Davis</strong>, and colleagues — alongside <strong>Aerin Yang</strong>, <strong>Hee-Sung Park</strong>, and colleagues — unveiled 'posttranslational mutagenesis' via radical C-C bond formation onto dehydroalanine (Dha), installing authentic, hydrolytically indestructible carbon-linked side chains and PTM/sugar mimics directly on folded proteins in water. Despite breathtaking chemical ingenuity, this entry sits firmly in Tier 4 because free-radical conditions risk oxidative Trp/Tyr/Met damage and disulfide scrambling, Cα addition produces diastereomeric D/L epimeric mixtures, yields drop sharply with bulky polysaccharides, and there is zero clinical manufacturing precedent.",
+    "mechanism": {
+      "linkageType": "Thiol-ene: anti-Markovnikov thioether (C-S). Radical Dha: non-hydrolyzable carbon-carbon bond (Cβ-C, forming authentic C-linked glycan/amino-acid mimics).",
+      "reactiveGroups": "Thiol-ene: protein Cys thiol + terminal alkene-glycoside + photoinitiator (DPAP/LAP, UV 365 nm). Radical Dha: Dha α,β-unsaturated carbonyl + carbon-centered radical generated from glycosyl/alkyl halide (NaBH4/Zn or visible-light photoredox Ru/Ir catalyst).",
+      "stoichiometryControl": "Site-specific in principle (set by engineered Cys/Dha); however, radical addition to planar Dha yields D/L epimers at Cα, and competing oxidative side-reactions erode uniform product purity.",
+      "reducingEndConstraint": "Fully orthogonal to sugar hydroxyls and glucose reducing ends when an alkene aglycone or glycosyl radical precursor is pre-synthesized; requires no periodate oxidation or reducing-end opening.",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Typically runs near neutral pH (6.5-8.0, aqueous buffer or mild organic cosolvent), avoiding harsh acid/base hydrolysis of O-acetyl esters — though radical intermediates and UV exposure introduce oxidative stress independent of pH.",
+      "diagramKey": "thiol-ene-radical"
+    },
+    "citationMetrics": {
+      "seminalCitations": 166,
+      "glycoconjugateLandmarkCitations": 339,
+      "glycoconjugateCorpusCount": 3250,
+      "corpusQuery": "(\"thiol-ene\" OR photoredox) AND (dehydroalanine OR glycosylation OR glycoconjugation OR glycoprotein)",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "A New Ligation Strategy for Peptide and Protein Glycosylation: Photoinduced Thiol–Ene Coupling",
+        "authors": "Alessandro Dondoni, Alessandro Massi, Paolo Nanni, Aldo Roda",
+        "journal": "Chemistry - A European Journal",
+        "year": 2009,
+        "doi": "10.1002/chem.200901746",
+        "pmid": "19798718",
+        "openalexId": "W2033357569",
+        "openalexUrl": "https://openalex.org/W2033357569",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19798718/",
+        "citedByCount": 166,
+        "isRetracted": false,
+        "note": "Pioneering 2009 <em>Chem. Eur. J.</em> introduction of photoinduced thiol-ene coupling (TEC) for peptide and protein glycosylation."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Posttranslational mutagenesis: A chemical strategy for exploring protein side-chain diversity",
+        "authors": "Tom H. Wright, Ben J. Bower, Justin M. Chalker, Gonçalo J. L. Bernardes, Rafal P. Wiewiora, Wai‐Lung Ng, et al.",
+        "journal": "Science",
+        "year": 2016,
+        "doi": "10.1126/science.aag1465",
+        "pmid": "27708059",
+        "openalexId": "W2523580724",
+        "openalexUrl": "https://openalex.org/W2523580724",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27708059/",
+        "citedByCount": 339,
+        "isRetracted": false,
+        "note": "Landmark 2016 <em>Science</em> 'posttranslational mutagenesis' strategy installing authentic C-C-linked modifications onto Dha in intact proteins."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "A chemical biology route to site-specific authentic protein modifications",
+        "authors": "Aerin Yang, Sura Ha, Jihye Ahn, Rira Kim, Sungyoon Kim, Younghoon Lee, et al.",
+        "journal": "Science",
+        "year": 2016,
+        "doi": "10.1126/science.aah4428",
+        "pmid": "27708052",
+        "openalexId": "W2527322609",
+        "openalexUrl": "https://openalex.org/W2527322609",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27708052/",
+        "citedByCount": 243,
+        "isRetracted": false,
+        "note": "Companion 2016 <em>Science</em> study achieving site-specific authentic protein modifications via radical conjugate addition onto dehydroalanine."
+      }
+    ],
+    "protocol": {
+      "overview": "Representative aqueous photoinduced thiol-ene / radical Dha C-C modification outline (adapted from <strong>Alessandro Dondoni</strong> et al., 2009 and <strong>Tom H. Wright</strong> / <strong>Benjamin G. Davis</strong> et al., 2016) — strictly intended for exploratory research on robust small-to-medium proteins.",
+      "scale": "0.1-2 mg robust Cys- or Dha-engineered model protein; large molar excess radical precursor/alkene",
+      "duration": "1-6 h (strictly degassed setup; short irradiation/radical step; immediate quenching and desalting)",
+      "materials": [
+        "Engineered single-Cys protein (TEC) or purified Dha-protein prepared via DBHDA (radical C-C route)",
+        "TEC: allyl/pentenyl glycoside (50-200 eq) + water-soluble photoinitiator (LAP or DPAP, 0.5-5 mM)",
+        "Radical Dha: alkyl/glycosyl iodide or bromide radical precursor (100-500 eq) + NaBH4 (or Zn/NH4Cl, or visible-light photocatalyst such as Ru(bpy)3Cl2)",
+        "Degassed aqueous buffer (50 mM sodium phosphate, pH 7.0-7.4; oxygen strictly excluded!)",
+        "365 nm UV LED (TEC) or blue visible-light LED (photoredox); Schlenk/Ar glovebox setup"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Rigorous deoxygenation",
+          "details": "Sparge protein buffer and reagent stocks thoroughly with Ar or N2 (molecular oxygen quenches carbon- and thiyl-centered radicals and generates damaging reactive oxygen species / peroxides!). Keep solutions on ice in sealed vials.",
+          "conditions": "pH 7.0-7.4, strictly anaerobic (Ar/N2)"
+        },
+        {
+          "step": 2,
+          "title": "Radical initiation (TEC or Dha C-C route)",
+          "details": "For thiol-ene (TEC): add alkene-glycoside (50-200 eq) and water-soluble photoinitiator (e.g., LAP, 1-2 mM) to reduced Cys-protein and irradiate with narrow-band 365 nm LED for 15-60 min at RT. For radical Dha C-C addition (Davis 2016): add alkyl/glycosyl halide precursor (excess) and freshly prepared NaBH4 (or Zn/visible-light photocatalyst) to Dha-protein in degassed pH 7.0-7.4 buffer at 4-25 °C for 30-180 min.",
+          "conditions": "TEC: 365 nm, 15-60 min; Dha: 4-25 °C, 0.5-3 h (Ar)"
+        },
+        {
+          "step": 3,
+          "title": "Quenching and rapid cleanup",
+          "details": "Turn off illumination and immediately desalt the reaction via Zeba/PD-10 spin column into PBS (pH 7.2) to stop further radical oxidation/polymerization and remove excess photoinitiator, transition metals, or small-molecule precursors.",
+          "conditions": "PBS pH 7.2, 4 °C"
+        },
+        {
+          "step": 4,
+          "title": "Extensive oxidative-damage & epimer QC",
+          "details": "Analyze intact ESI-MS carefully for target adduct PLUS +16/+32 Da peaks (Met/Trp/Tyr oxidation) and unreacted Dha/protein dimerization. Run tryptic LC-MS/MS to confirm site integrity and screen for disulfide scrambling or backbone cleavage.",
+          "conditions": "High-res LC-MS & MS/MS peptide mapping"
+        }
+      ],
+      "purification": [
+        "Immediate desalting SEC (Zeba/PD-10) to remove radical initiators, photocatalysts (Ru/Ir), and excess precursors",
+        "Preparative RP-HPLC or IEX often required to separate desired conjugate from oxidized (+16 Da) and unreacted side-products"
+      ],
+      "characterization": [
+        "High-resolution intact LC-MS checking both desired product mass and oxidative +16/+32 Da side products",
+        "LC-MS/MS peptide mapping verifying site selectivity and checking Trp/Tyr/Met oxidation",
+        "CD spectroscopy / activity assay confirming tertiary fold survival after UV/radical exposure",
+        "Epimer analysis (chiral LC/NMR on model peptides) quantifying D/L ratio at Cα (for Dha radical additions)"
+      ],
+      "criticalControls": [
+        "Dark / no-initiator control proving modification is genuinely radical/photo-mediated",
+        "Wild-type (Cys-/Dha-free) protein exposed to identical UV/radical cocktail quantifying background oxidative damage (+16/+32 Da) and Trp/Met destruction",
+        "Air-exposed vs. degassed control verifying strict O2-exclusion efficiency"
+      ]
+    },
+    "pros": [
+      "Creates unique, hydrolytically indestructible C-C-linked (non-hydrolyzable) glycoprotein mimics inaccessible by classical ionic conjugation.",
+      "Operates in aqueous neutral buffer with complete orthogonality to sugar hydroxyls and glucose reducing ends.",
+      "Valuable discovery tool for probing authentic post-translational modifications and enzyme/lectin recognition."
+    ],
+    "cons": [
+      "Produces D/L diastereomeric mixtures at Cα on Dha (not truly stereochemically homogeneous without specialized chiral reagents/enzymes).",
+      "Radical/UV conditions cause oxidation of Trp/Tyr/Met, disulfide scrambling, and protein fragmentation (poor tolerance on fragile carrier proteins like CRM197).",
+      "Very large reagent excesses required; fails or yields poorly with high-MW bacterial CPS.",
+      "Zero GMP/regulatory precedent; metal photocatalysts (Ru/Ir) raise purification and toxicology barriers."
+    ],
+    "caveats": "Classify strictly as Tier 4 (Emerging / Proof-of-Concept): while <strong>Benjamin G. Davis</strong> and <strong>Hee-Sung Park</strong>'s 2016 <em>Science</em> papers are landmark chemical-biology achievements (and later extensions explored photoredox catalysts to soften conditions), diastereomeric Cα scrambling, oxidative damage, high reagent excess, and strict anaerobic handling keep radical Dha C-glycosylation far from clinical vaccine manufacturing."
+  }
+]

@@ -1,0 +1,17 @@
+OpenAlex Literature Search License & Terms Acknowledgment
+=========================================================
+Skill: literature_search_openalex
+Date / Timestamp: 2026-12-25 (2026-12-25T01:13:26Z)
+Project: Glycoconjugate Protocols Atlas
+
+Terms & Documentation URL:
+- https://help.openalex.org/
+
+Notification Recorded:
+Users and automated workflows using OpenAlex data should review the terms and
+policies at https://help.openalex.org/ and always check the individual license
+of each retrieved scholarly work/paper for any reuse or redistribution
+restrictions. OpenAlex metadata is used here strictly for bibliographic
+verification (DOIs, PMIDs, OpenAlex IDs, publication years, citation counts,
+corpus counts, and retraction flags) with source URLs attributed in
+data/sources.json and data/protocols.json.

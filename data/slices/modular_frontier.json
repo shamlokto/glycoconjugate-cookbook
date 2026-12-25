@@ -1,0 +1,1405 @@
+[
+  {
+    "id": "synthetic-oligosaccharide-aga",
+    "name": "Synthetic Oligosaccharide Conjugates & Automated Glycan Assembly (AGA / Quimi-Hib)",
+    "shortName": "Synthetic Oligosaccharides / AGA",
+    "categoryId": "modular-frontier",
+    "categoryLabel": "Modular, Nanoparticle & Frontier Platforms",
+    "tier": 1,
+    "tierLabel": "Tier 1: Clinically Validated Gold Standard",
+    "clinicalStatus": "Licensed human vaccine (Quimi-Hib for Haemophilus influenzae type b, approved in Cuba 2003, WHO-prequalified 2011); semisynthetic Streptococcus pneumoniae serotype 3, 5, and 8 candidates in preclinical/early translational development",
+    "yearInvented": 2001,
+    "glycoconjugateYear": 2004,
+    "inventors": [
+      {
+        "name": "Obadiah J. Plante",
+        "affiliation": "Massachusetts Institute of Technology",
+        "year": 2001,
+        "contribution": "Co-developed the first automated solid-phase oligosaccharide synthesizer demonstrating iterative glycosyl phosphate coupling on polymer support under <strong>Peter H. Seeberger</strong>."
+      },
+      {
+        "name": "Peter H. Seeberger",
+        "affiliation": "Massachusetts Institute of Technology / Max Planck Institute of Colloids and Interfaces",
+        "year": 2001,
+        "contribution": "Pioneered automated glycan assembly (AGA) and led semisynthetic <em>Streptococcus pneumoniae</em> serotype 3, 5, and 8 oligosaccharide conjugate vaccine programs."
+      },
+      {
+        "name": "Vicente G. Vérez-Bencomo",
+        "affiliation": "University of Havana (Center for the Study of Synthetic Antigens)",
+        "year": 2004,
+        "contribution": "Directed large-scale chemical synthesis of the polyribosylribitol phosphate (PRP) oligomer and clinical translation of Quimi-Hib, the first licensed synthetic glycoconjugate vaccine against <em>Haemophilus influenzae</em> type b."
+      },
+      {
+        "name": "René Roy",
+        "affiliation": "University of Ottawa / Université du Québec à Montréal",
+        "year": 2004,
+        "contribution": "Collaborated on synthetic carbohydrate antigen design and conjugation strategy supporting the landmark Quimi-Hib vaccine against <em>Haemophilus influenzae</em> type b."
+      },
+      {
+        "name": "Benjamin Schumann",
+        "affiliation": "Max Planck Institute of Colloids and Interfaces",
+        "year": 2017,
+        "contribution": "Assembled protective semisynthetic <em>Streptococcus pneumoniae</em> serotype 8 tetrasaccharide conjugates via AGA and evaluated them alongside native capsular polysaccharide conjugates."
+      }
+    ],
+    "summary": "Chemical synthesis replaces heterogeneous, fermentation-derived bacterial capsular polysaccharides (CPSs) with single-structure oligosaccharides bearing a pre-installed, orthogonal reducing-end linker. In 2001, <strong>Obadiah J. Plante</strong>, <strong>Emma R. Palmacci</strong>, and <strong>Peter H. Seeberger</strong> introduced automated solid-phase oligosaccharide synthesis (automated glycan assembly, AGA), and in 2004 <strong>Vicente G. Vérez-Bencomo</strong>, <strong>René Roy</strong>, and colleagues delivered Quimi-Hib, the first licensed human vaccine built from a fully synthetic <em>Haemophilus influenzae</em> type b polyribosylribitol phosphate (PRP) antigen coupled to tetanus toxoid. Later work from the <strong>Peter H. Seeberger</strong> group extended AGA-derived conjugates to recalcitrant <em>Streptococcus pneumoniae</em> serotypes 3, 5, and 8—including designs that install minimal protective epitopes free of fermentation impurities and labile modification drift.",
+    "mechanism": {
+      "linkageType": "Covalent amide, thioether, or squarate/adipic spacer linkage from a pre-installed reducing-end aminoalkyl or thiol linker to carrier protein lysines (e.g., CRM197, tetanus toxoid)",
+      "reactiveGroups": "Synthetic reducing-end primary amine or maleimide/thiol linker paired with NHS-ester, p-nitrophenyl adipate (PNP), diethyl squarate, or maleimide-activated carrier lysines",
+      "stoichiometryControl": "High — single-length, monodisperse oligosaccharide enables reproducible glycan-to-protein molar ratios (typically 5–30 glycans per CRM197 or 10–40 per TT) verified directly by MALDI-TOF MS",
+      "reducingEndConstraint": "None inherently imposed by the sugar identity — the reducing-end glycoside is capped with a synthetic linker (e.g., 5-aminopentanol or 6-aminohexanol) during automated assembly, fixing the anomeric configuration and eliminating reliance on free reducing ends or vicinal diol cleavage",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Moderate during deprotection and conjugation; final global deprotection (often Zemplén NaOMe/MeOH or Birch/Pd hydrogenation) must avoid unintended cleavage of base-labile O-acetyl or pyruvate esters if those substituents are retained as protective epitopes; conjugation at pH 6.8–7.8 preserves O-acetyl groups in final aqueous steps",
+      "diagramKey": "aga-synthetic"
+    },
+    "citationMetrics": {
+      "seminalCitations": 1056,
+      "glycoconjugateLandmarkCitations": 550,
+      "glycoconjugateCorpusCount": 296,
+      "corpusQuery": "title_and_abstract.search:(\"automated glycan assembly\" OR (\"synthetic oligosaccharide\" AND (vaccine OR glycoconjugate)))",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Automated Solid-Phase Synthesis of Oligosaccharides",
+        "authors": "Obadiah J. Plante, Emma R. Palmacci, Peter H. Seeberger",
+        "journal": "Science",
+        "year": 2001,
+        "doi": "10.1126/science.1057324",
+        "pmid": "11222853",
+        "openalexId": "W2035669154",
+        "openalexUrl": "https://openalex.org/W2035669154",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/11222853/",
+        "citedByCount": 1056,
+        "isRetracted": false,
+        "note": "First demonstration of automated solid-phase oligosaccharide synthesis (AGA) on a polymer support."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "A Synthetic Conjugate Polysaccharide Vaccine Against Haemophilus influenzae Type b",
+        "authors": "Vicente G. Vérez-Bencomo, Violeta Fernández-Santana, Eugenio Hardy, ... René Roy",
+        "journal": "Science",
+        "year": 2004,
+        "doi": "10.1126/science.1095209",
+        "pmid": "15273395",
+        "openalexId": "W2143873194",
+        "openalexUrl": "https://openalex.org/W2143873194",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15273395/",
+        "citedByCount": 550,
+        "isRetracted": false,
+        "note": "Landmark Quimi-Hib vaccine — first licensed synthetic carbohydrate conjugate vaccine in humans (Haemophilus influenzae type b)."
+      },
+      {
+        "role": "protocol",
+        "title": "A Semi-synthetic Oligosaccharide Conjugate Vaccine Candidate Confers Protection against Streptococcus pneumoniae Serotype 3 Infection",
+        "authors": "Sharavathi G. Parameswarappa, Katrin Reppe, Andreas Geissner, ... Peter H. Seeberger",
+        "journal": "Cell chemical biology",
+        "year": 2016,
+        "doi": "10.1016/j.chembiol.2016.09.016",
+        "pmid": "27818299",
+        "openalexId": "W2547196559",
+        "openalexUrl": "https://openalex.org/W2547196559",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27818299/",
+        "citedByCount": 61,
+        "isRetracted": false,
+        "note": "AGA-based semisynthetic tetrasaccharide conjugate protecting against Streptococcus pneumoniae serotype 3."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "A semisynthetic Streptococcus pneumoniae serotype 8 glycoconjugate vaccine",
+        "authors": "Benjamin Schumann, Heung Sik Hahm, Sharavathi G. Parameswarappa, ... Peter H. Seeberger",
+        "journal": "Science Translational Medicine",
+        "year": 2017,
+        "doi": "10.1126/scitranslmed.aaf5347",
+        "pmid": "28275152",
+        "openalexId": "W2592211706",
+        "openalexUrl": "https://openalex.org/W2592211706",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28275152/",
+        "citedByCount": 95,
+        "isRetracted": false,
+        "note": "Protective semisynthetic Streptococcus pneumoniae serotype 8 tetrasaccharide conjugate vaccine candidate."
+      },
+      {
+        "role": "protocol",
+        "title": "Semisynthetic glycoconjugate vaccine candidate against Streptococcus pneumoniae serotype 5",
+        "authors": "Marilda P. Lisboa, Naeem Khan, Christopher E. Martin, ... Peter H. Seeberger",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "year": 2017,
+        "doi": "10.1073/pnas.1706875114",
+        "pmid": "28973947",
+        "openalexId": "W2760873341",
+        "openalexUrl": "https://openalex.org/W2760873341",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28973947/",
+        "citedByCount": 58,
+        "isRetracted": false,
+        "note": "Semisynthetic Streptococcus pneumoniae serotype 5 conjugate overcoming Pneumosugar (PneV) keto-sugar degradation."
+      }
+    ],
+    "protocol": {
+      "overview": "Solid-phase automated glycan assembly of a defined bacterial oligosaccharide equipped with a reducing-end aminoalkyl linker (compatible with glucose reducing ends such as <em>Streptococcus pneumoniae</em> serotypes 3, 5, and 8), followed by mild aqueous conjugation to CRM197 using a bis-active ester spacer (e.g., di-<em>p</em>-nitrophenyl adipate, PNP) or maleimide-thiol coupling.",
+      "scale": "10–100 mg oligosaccharide; 1–20 mg conjugated glycoprotein (scalable to kilogram synthesis as demonstrated for Quimi-Hib)",
+      "duration": "1–2 days automated synthesis + 2–3 days cleavage/deprotection/HPLC + 1 day conjugation and purification",
+      "materials": [
+        "Photolabile- or ester-linker-functionalized Merrifield polystyrene resin containing protected aminoalkyl reducing-end spacer",
+        "Protected glycosyl phosphate or thioglycoside monosaccharide building blocks (including glucose donors for <em>Streptococcus pneumoniae</em> CPS mimics)",
+        "Activators (TMSOTf for glycosyl phosphates or NIS/TfOH for thioglycosides), capping reagents, and Fmoc-deprotection solution (piperidine/DMF)",
+        "Palladium on carbon (Pd/C) and H2 for hydrogenolysis, plus NaOMe/MeOH for ester deprotection (omit if retaining <em>O</em>-acetyl epitopes)",
+        "Heterobifunctional or homobifunctional spacer (e.g., di-<em>p</em>-nitrophenyl adipate in DMSO or Sulfo-SMCC) and recombinant CRM197 carrier protein",
+        "10–30 kDa MWCO centrifugal ultrafiltration devices or preparative SEC column (Superdex 200)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Iterative Automated Solid-Phase Glycosylation",
+          "details": "Load protected monosaccharide building blocks onto the automated synthesizer with a resin bearing the reducing-end aminoalkyl linker. Execute repeated cycles of activation (glycosyl phosphate + TMSOTf or thioglycoside + NIS/TfOH), acidic wash, optional acetylation capping of unreacted hydroxyls, and temporary protecting-group removal (Fmoc or Lev).",
+          "conditions": "Anhydrous CH2Cl2, −30 to 0 °C depending on donor reactivity; 1–2 h per coupling cycle"
+        },
+        {
+          "step": 2,
+          "title": "Resin Cleavage and Orthogonal Deprotection",
+          "details": "Cleave the assembled protected oligomer from the solid support (UV photolysis for nitrobenzyl photocleavable linkers or mild base for ester linkers). Perform global deprotection to expose native hydroxyls and the terminal primary amine. For antigens containing base-labile <em>O</em>-acetyl or keto groups (such as <em>Streptococcus pneumoniae</em> serotype 5 PneV), select protecting groups orthogonal to the native functional group.",
+          "conditions": "Photolysis at 305–365 nm (flow reactor); Pd/C, H2 (1 atm) in THF/MeOH/H2O/AcOH, room temperature, 16–24 h"
+        },
+        {
+          "step": 3,
+          "title": "Preparative Reverse-Phase / HILIC Purification",
+          "details": "Purify the fully deprotected linker-bearing oligosaccharide by preparative C18 or HILIC HPLC and lyophilize to obtain a single-mass, endotoxin-free antigen free of bacterial cell-wall contaminants or residual fermentation polysaccharides.",
+          "conditions": "H2O/CH3CN gradient with 0.1% TFA or 10 mM ammonium formate; verify >95% purity by analytical HPLC and NMR"
+        },
+        {
+          "step": 4,
+          "title": "Linker Activation and Mild Carrier Conjugation",
+          "details": "Activate the terminal primary amine with a 5–10-fold molar excess of di-<em>p</em>-nitrophenyl adipate (PNP) in DMSO/pyridine, precipitate/remove unreacted spacer, and react the isolated active-ester oligosaccharide with CRM197 in neutral phosphate buffer to preserve any synthetic <em>O</em>-acetyl substituents.",
+          "conditions": "Spacer activation: DMSO, RT, 2–3 h; Protein coupling: 100 mM sodium phosphate, pH 7.2–7.6, 20–40:1 glycan:CRM197 molar feed, RT, 16–24 h"
+        },
+        {
+          "step": 5,
+          "title": "Ultrafiltration and Sterile Formulation",
+          "details": "Remove unconjugated oligosaccharide and <em>p</em>-nitrophenol byproduct via exhaustive diafiltration or SEC. Quantify loading density and sterile-filter through a 0.22 μm membrane prior to alum adjuvant formulation.",
+          "conditions": "10–30 kDa MWCO Amicon or Superdex 200 in PBS, pH 7.2; 4 °C storage"
+        }
+      ],
+      "purification": [
+        "Preparative reverse-phase C18 or HILIC HPLC for deprotected synthetic oligosaccharides",
+        "Desalting / solid-phase extraction to remove <em>p</em>-nitrophenol and excess PNP spacer before protein coupling",
+        "Centrifugal ultrafiltration (10–30 kDa MWCO) or Superdex 200 SEC to remove free unreacted glycan from glycoconjugate"
+      ],
+      "characterization": [
+        "1D/2D NMR (1H, 13C, HSQC, HMBC) to confirm stereochemistry of every glycosidic bond, reducing-end linker integrity, and exact <em>O</em>-acetyl regioselectivity",
+        "MALDI-TOF MS (linear mode) of intact conjugate vs. unconjugated CRM197 to calculate exact average glycan-to-protein molar ratio",
+        "SDS-PAGE (band shift toward higher molecular weight) and SEC-MALS to confirm monomeric integrity and absence of aggregates",
+        "ELISA / glycan microarray with serotype-specific monoclonal or typing antisera to verify epitope mimicry of native CPS"
+      ],
+      "criticalControls": [
+        "Stereochemical anomer check on every newly formed linkage (especially challenging 1,2-<em>cis</em> α-glucosidic or β-mannosidic bonds) before conjugation",
+        "Spacer-only mock-conjugated CRM197 control to rule out neo-epitope immunogenicity from the adipate/maleimide linker",
+        "Parallel native CPS–CRM197 comparator in opsonophagocytic killing assays (OPKA) to prove the minimal synthetic repeat protects equivalently",
+        "Free (unconjugated) oligosaccharide assay (<5%) and endotoxin test (<0.1 EU/μg) prior to animal immunization"
+      ]
+    },
+    "pros": [
+      "Clinically proven and licensed in humans (Quimi-Hib for Haemophilus influenzae type b), demonstrating regulatory acceptance of synthetic glycans",
+      "Eliminates bacterial fermentation variability, cell-wall polysaccharide (CWPS) contamination, and batch-to-batch molecular weight polydispersity",
+      "Completely bypasses native reducing-end constraints — compatible with glucose reducing ends (e.g., S. pneumoniae ST3, ST5, ST8) via pre-installed linkers",
+      "Enables exact rational design to retain labile native epitopes (e.g., S. pneumoniae ST5 keto-sugar or defined O-acetyl patterns) without degradative isolation",
+      "Yields single-species conjugates with exact MALDI-TOF mass shifts and superior CMC reproducibility"
+    ],
+    "cons": [
+      "Total synthesis and protecting-group engineering remain labor- and cost-intensive for long or heavily branched heteropolysaccharides",
+      "Identifying the minimal protective epitope (chain length and terminal residue) requires empirical screening across candidate oligomers",
+      "Scale-up of automated solid-phase synthesis for >20-valent pneumococcal vaccines faces resin-cost and solvent-waste hurdles compared to fermentation",
+      "1,2-cis glycosidic linkages (e.g., α-Glc, β-Man) still require specialized donors and careful optimization to prevent anomeric mixtures"
+    ],
+    "caveats": "While Quimi-Hib proved synthetic glycoconjugates can reach licensure at low cost for structurally simple repeating units like <em>Haemophilus influenzae</em> type b PRP, no synthetic pneumococcal vaccine has yet achieved licensure. For complex <em>Streptococcus pneumoniae</em> serotypes such as ST3, ST5, and ST8, short synthetic tetrasaccharides from the <strong>Peter H. Seeberger</strong> laboratory confer protection in mice, but identifying minimal protective lengths that match native multivalent CPS avidity—especially in human infants and elderly cohorts—remains an active translational hurdle. Note also that synthetic global deprotection requires orthogonal protecting groups whenever native <em>O</em>-acetyl or pyruvate esters are essential for protective immunity."
+  },
+  {
+    "id": "maps-affinity-coupling",
+    "name": "MAPS (Multiple Antigen Presenting System — Rhizavidin-Biotin Affinity Coupling)",
+    "shortName": "MAPS (Rhizavidin-Biotin)",
+    "categoryId": "modular-frontier",
+    "categoryLabel": "Modular, Nanoparticle & Frontier Platforms",
+    "tier": 2,
+    "tierLabel": "Tier 2: Broadly Validated & Clinical-Stage",
+    "clinicalStatus": "Clinical-stage (Phase 1/2 completed in adults and toddlers for 24-valent pneumococcal vaccine ASP3772/AFX3772/Pn-MAPS24v; acquired by GSK in 2022 and advancing toward late-stage development)",
+    "yearInvented": 2013,
+    "glycoconjugateYear": 2013,
+    "inventors": [
+      {
+        "name": "Fan Zhang",
+        "affiliation": "Boston Children's Hospital / Harvard Medical School",
+        "year": 2013,
+        "contribution": "Invented the MAPS affinity-complexation architecture pairing biotinylated polysaccharides with rhizavidin-fused pathogen proteins to induce both B-cell antibody and T-cell (Th1/Th17) immunity."
+      },
+      {
+        "name": "Ying-Jie Lu",
+        "affiliation": "Boston Children's Hospital / Harvard Medical School",
+        "year": 2013,
+        "contribution": "Co-developed MAPS formulation, immunological profiling, and multi-serotype pneumococcal and <em>Staphylococcus aureus</em> antigen combinations."
+      },
+      {
+        "name": "Richard Malley",
+        "affiliation": "Boston Children's Hospital / Harvard Medical School",
+        "year": 2013,
+        "contribution": "Led translational development of MAPS and co-founded Affinivax to advance the 24-valent pneumococcal MAPS vaccine (ASP3772/AFX3772) into Phase 1/2 clinical trials."
+      }
+    ],
+    "summary": "MAPS replaces covalent crosslinking between polysaccharides and carrier proteins with ultra-high-affinity non-covalent binding between biotin and rhizavidin (a dimeric biotin-binding protein from <em>Rhizobium etli</em>). Invented by <strong>Fan Zhang</strong>, <strong>Ying-Jie Lu</strong>, and <strong>Richard Malley</strong> in 2013, the platform lightly biotinylates intact bacterial capsular polysaccharides (e.g., via CDAP activation and amine-PEG-biotin or hydrazide-biotin) and mixes them with recombinant pathogen-specific protein antigens fused to rhizavidin. Upon simple mixing, large macromolecular complexes self-assemble spontaneously, generating robust T-cell-dependent anti-polysaccharide antibodies alongside protective Th1/Th17 responses against the conserved fusion proteins—advancing to Phase 1/2 adult and toddler trials as the 24-valent <em>Streptococcus pneumoniae</em> vaccine ASP3772/AFX3772.",
+    "mechanism": {
+      "linkageType": "Non-covalent ultra-high-affinity biotin–rhizavidin complexation (Kd ≈ 10^-15 M; stable against dissociation in physiological buffers and serum) atop a lightly biotinylated polysaccharide backbone",
+      "reactiveGroups": "Primary biotinylation handles installed sparsely along the polysaccharide (via CDAP cyanylation + amine-biotin or light periodate/EDC + hydrazide-biotin) bound by the dimeric rhizavidin domain genetically fused to target protein antigens",
+      "stoichiometryControl": "Tunable — controlled by the degree of polysaccharide biotinylation (typically 2–10 biotins per chain or 1–3% molar repeat-unit modification) and the input protein-to-polysaccharide mass ratio (typically 2:1 to 4:1 w/w)",
+      "reducingEndConstraint": "Independent of reducing-end sugar identity — light random biotinylation proceeds along internal hydroxyls (via CDAP) or carboxyls (via EDC) rather than requiring a specific reducing-end residue",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Mildly alkaline transient pulse (pH 9.0–9.5 for 3–5 min) if CDAP is used for biotinylation; rhizavidin–biotin complexation itself occurs at neutral pH 7.2–7.4 and fully preserves native O-acetyl substituents and protein conformations",
+      "diagramKey": "maps-biotin"
+    },
+    "citationMetrics": {
+      "seminalCitations": 133,
+      "glycoconjugateLandmarkCitations": 133,
+      "glycoconjugateCorpusCount": 23,
+      "corpusQuery": "title_and_abstract.search:(\"multiple antigen presenting system\" AND (vaccine OR pneumococcal OR polysaccharide))",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Multiple antigen-presenting system (MAPS) to induce comprehensive B- and T-cell immunity",
+        "authors": "Fan Zhang, Ying-Jie Lu, Richard Malley",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "year": 2013,
+        "doi": "10.1073/pnas.1307228110",
+        "pmid": "23898212",
+        "openalexId": "W2045853263",
+        "openalexUrl": "https://openalex.org/W2045853263",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/23898212/",
+        "citedByCount": 133,
+        "isRetracted": false,
+        "note": "Original MAPS platform report demonstrating non-covalent biotin–rhizavidin complexation eliciting B- and T-cell immunity (also the landmark glycoconjugate paper)."
+      },
+      {
+        "role": "clinical",
+        "title": "Phase 1/2 study of a novel 24-valent pneumococcal vaccine in healthy adults aged 18 to 64 years and in older adults aged 65 to 85 years",
+        "authors": "Gurunadh Reddy Chichili, Ronald A. Smulders, Vicki Rice Santos, ... Richard Malley",
+        "journal": "Vaccine",
+        "year": 2022,
+        "doi": "10.1016/j.vaccine.2022.05.079",
+        "pmid": "35690500",
+        "openalexId": "W4282934330",
+        "openalexUrl": "https://openalex.org/W4282934330",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35690500/",
+        "citedByCount": 88,
+        "isRetracted": false,
+        "note": "Phase 1/2 randomized trial of 24-valent pneumococcal MAPS vaccine (ASP3772) in healthy adults aged 18–64 and older adults aged 65–85."
+      },
+      {
+        "role": "clinical",
+        "title": "Safety, tolerability and immunogenicity of a novel 24-valent pneumococcal vaccine in toddlers: A phase 1 randomized controlled trial",
+        "authors": "Dorota Borys, Richard E. Rupp, Ronald A. Smulders, ... Shite Sebastian",
+        "journal": "Vaccine",
+        "year": 2024,
+        "doi": "10.1016/j.vaccine.2024.02.001",
+        "pmid": "38360475",
+        "openalexId": "W4391825349",
+        "openalexUrl": "https://openalex.org/W4391825349",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38360475/",
+        "citedByCount": 31,
+        "isRetracted": false,
+        "note": "Phase 1 randomized controlled trial evaluating safety, tolerability, and immunogenicity of 24-valent MAPS pneumococcal vaccine in toddlers."
+      },
+      {
+        "role": "protocol",
+        "title": "Multiple antigen presenting system (MAPS): state of the art and potential applications",
+        "authors": "Richard Malley, Ying-Jie Lu, Shite Sebastian, Fan Zhang, David O. Willer",
+        "journal": "Expert Review of Vaccines",
+        "year": 2024,
+        "doi": "10.1080/14760584.2023.2299384",
+        "pmid": "38174559",
+        "openalexId": "W4390582570",
+        "openalexUrl": "https://openalex.org/W4390582570",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38174559/",
+        "citedByCount": 29,
+        "isRetracted": false,
+        "note": "Comprehensive review of MAPS engineering, multivalent manufacturing, and clinical translation."
+      }
+    ],
+    "protocol": {
+      "overview": "Sparse biotinylation of high-molecular-weight bacterial CPS (e.g., <em>Streptococcus pneumoniae</em> serotypes including glucose reducing-end CPSs) using CDAP chemistry, followed by spontaneous neutral-pH complexation with purified recombinant rhizavidin-antigen fusion proteins expressed in <em>Escherichia coli</em>.",
+      "scale": "10 mg to multi-gram polysaccharide complexation per serotype; scalable modular assembly for 24+ valencies",
+      "duration": "1 day biotinylation and dialysis + 1–2 days complexation, SEC polishing, and formulation (following upstream CPS/protein expression)",
+      "materials": [
+        "Purified bacterial capsular polysaccharide (e.g., <em>Streptococcus pneumoniae</em> CPS, 50–1,000 kDa) with preserved <em>O</em>-acetyl content",
+        "1-Cyano-4-dimethylaminopyridinium tetrafluoroborate (CDAP) and amine-PEG-biotin linker (or EZ-Link biotin-PEG-hydrazide)",
+        "Recombinant rhizavidin (from <em>Rhizobium etli</em>) genetically fused to conserved pathogen protein antigens (e.g., SP1500/SP0785 for <em>S. pneumoniae</em>), purified from <em>Escherichia coli</em>",
+        "0.2 M triethylamine (TEA) or borate buffer (pH 9.0) for brief CDAP activation; PBS (pH 7.2–7.4) for complexation",
+        "30–100 kDa MWCO dialysis/TFF cassettes and preparative SEC column (Sephacryl S-400 or Superose 6)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Sparse Polysaccharide Biotinylation",
+          "details": "Dissolve purified CPS in water or cold saline. Activate internal hydroxyl groups briefly with CDAP (using a low reagent-to-CPS ratio to limit modification to ~1–3% of repeat units) while raising pH briefly with TEA. Immediately quench into excess amine-PEG-biotin linker. Note that CDAP avoids periodate ring-opening and works across glucose reducing-end serotypes.",
+          "conditions": "CDAP at 0.2–0.5 mg per mg CPS; pH 9.0–9.5 for 2.5–3 min at 4–22 °C; amine-biotin coupling pH 8.0–8.5 for 2–4 h"
+        },
+        {
+          "step": 2,
+          "title": "Biotinylated Polysaccharide Purification & Quantification",
+          "details": "Remove unreacted CDAP byproducts and free biotin-linker by extensive dialysis or tangential flow filtration (TFF). Verify exact biotinylation density (HABA assay or LC-MS after acid hydrolysis) and confirm preserved <em>O</em>-acetyl content by 1H NMR.",
+          "conditions": "10–30 kDa MWCO membrane against saline or PBS, 4 °C; target ~1–3 biotins per 100 repeat units"
+        },
+        {
+          "step": 3,
+          "title": "Modular Rhizavidin-Fusion Expression & Refolding Check",
+          "details": "Prepare recombinant rhizavidin-antigen fusion protein (dimeric biotin-binding core avoids the tetramer-driven precipitation sometimes seen with streptavidin). Verify thermal stability and biotin-binding capacity via fluorescence/HABA titration.",
+          "conditions": "Purified in PBS with low endotoxin (<0.1 EU/μg); verify dimeric state by SEC-MALS"
+        },
+        {
+          "step": 4,
+          "title": "Spontaneous Affinity Complexation",
+          "details": "Combine biotinylated CPS with the rhizavidin-fusion protein at the target protein:CPS mass ratio (typically 2:1 to 4:1 w/w) in neutral PBS. Incubate gently with slow rotation to drive self-assembly into soluble, high-molecular-weight MAPS complexes without harsh crosslinking agents.",
+          "conditions": "PBS, pH 7.2–7.4, 4 °C overnight (12–18 h) or 22 °C for 2–4 h; no chemical reductant or denaturant required"
+        },
+        {
+          "step": 5,
+          "title": "Removal of Free Protein and Complex Sizing",
+          "details": "Separate intact high-molecular-weight MAPS complexes from unbound rhizavidin-fusion protein via preparative SEC (Sephacryl S-400 or Superose 6). Sterile-filter (0.22 μm) and pool individual monovalent MAPS complexes before multivalent blending and alum adsorption.",
+          "conditions": "PBS, pH 7.2, 4 °C; monitor elution by UV 280 nm (protein) and refractive index/anthrone (polysaccharide)"
+        }
+      ],
+      "purification": [
+        "TFF or dialysis (10–30 kDa MWCO) after biotinylation to remove free linker and cyanate byproducts",
+        "Preparative SEC (Superose 6 or Sephacryl S-400) to isolate high-MW MAPS complexes away from unbound rhizavidin-fusion protein",
+        "0.22 μm sterile filtration (monitor recovery carefully for very large complexes)"
+      ],
+      "characterization": [
+        "SEC-MALS / dynamic light scattering (DLS) to determine hydrodynamic radius, molecular weight distribution (typically 1–10 MDa), and polydispersity",
+        "Protein (BCA/Lowry) and polysaccharide (anthrone/phenol-sulfuric or HPAEC-PAD) assays to establish exact protein:CPS ratio",
+        "1H NMR of biotinylated CPS prior to complexation to confirm preservation of native <em>O</em>-acetyl substituents and serotype identity",
+        "Stability/dissociation challenge (high temperature, serum incubation, or free biotin competition) verifying negligible complex dissociation"
+      ],
+      "criticalControls": [
+        "Unbiotinylated CPS + rhizavidin-fusion physical mixture control to confirm T-cell-dependent antibody induction strictly requires biotin–rhizavidin complexation",
+        "Biotinylated CPS alone control (without protein) to rule out T-independent baseline immunogenicity",
+        "Anti-rhizavidin host-antibody and cross-reactivity monitoring in preclinical/clinical sera (since rhizavidin is a foreign bacterial protein from <em>Rhizobium etli</em>)",
+        "Free (uncomplexed) polysaccharide and free protein quantification to track batch consistency across all 24 serotypes"
+      ]
+    },
+    "pros": [
+      "Clinically validated through Phase 1/2 in both adults (18–85 y) and toddlers for a 24-valent pneumococcal vaccine (ASP3772/AFX3772)",
+      "Avoids covalent protein–polysaccharide crosslinking, minimizing conformational perturbation of both carrier epitopes and CPS",
+      "Delivers lower-dose protein per valence and allows pathogen-specific proteins to elicit dual antibody plus Th1/Th17 immunity",
+      "Compatible with high-MW polysaccharides regardless of reducing-end sugar identity (including glucose reducing-end S. pneumoniae CPS)",
+      "Highly modular — individual biotinylated CPSs can be mixed with different rhizavidin-fused antigens rapidly without re-optimizing conjugation chemistry"
+    ],
+    "cons": [
+      "Requires a covalent chemical biotinylation step on the CPS (so it is semi-covalent/affinity-coupled rather than completely chemical-free)",
+      "Introduces a non-human bacterial protein domain (rhizavidin) that can itself be immunogenic, requiring careful monitoring for anti-rhizavidin antibodies",
+      "Very large complex assemblies (multi-MDa) can challenge sterile filtration and analytical characterization compared to monomeric conjugates",
+      "Proprietary IP landscape (Affinivax/GSK) limits unrestricted academic or third-party commercial deployment"
+    ],
+    "caveats": "MAPS has achieved impressive Phase 1/2 immunogenicity in adults and toddlers, including robust responses to historically challenging serotypes such as <em>Streptococcus pneumoniae</em> serotype 3, but Phase 3 efficacy and head-to-head durability data against next-generation covalent PCVs (e.g., PCV20/PCV21/VAX-24) are still pending. Because the complex relies on light CDAP biotinylation, brief alkaline exposure (pH 9.0–9.5) must be tightly timed to prevent partial hydrolysis of <em>O</em>-acetylated serotypes (e.g., 9V, 18C, 19A-related modifications). Although non-covalent, the biotin–rhizavidin bond has a dissociation constant near 10^-15 M; nevertheless, regulators require explicit release assays demonstrating absence of complex dissociation and excess free biotin during shelf-life storage."
+  },
+  {
+    "id": "geomv-gmma",
+    "name": "Glycoengineered Outer Membrane Vesicles (geOMVs / GMMA)",
+    "shortName": "geOMVs / GMMA",
+    "categoryId": "modular-frontier",
+    "categoryLabel": "Modular, Nanoparticle & Frontier Platforms",
+    "tier": 2,
+    "tierLabel": "Tier 2: Broadly Validated & Clinical-Stage",
+    "clinicalStatus": "Clinical-stage (Phase 1 and Phase 2b human trials completed for Shigella sonnei 1790GAHB GMMA vaccine; S. flexneri/multivalent GMMA candidates in Phase 1/2; engineered E. coli geOMVs against S. pneumoniae ST14 and others in preclinical stage)",
+    "yearInvented": 2010,
+    "glycoconjugateYear": 2016,
+    "inventors": [
+      {
+        "name": "David J. Chen",
+        "affiliation": "Cornell University",
+        "year": 2010,
+        "contribution": "Demonstrated engineered <em>Escherichia coli</em> outer membrane vesicles (OMVs) as self-adjuvanting delivery vehicles displaying heterologous antigens."
+      },
+      {
+        "name": "Matthew P. DeLisa",
+        "affiliation": "Cornell University",
+        "year": 2010,
+        "contribution": "Co-pioneered engineered OMV vaccine platforms and later combined OMV display with bacterial glycoengineering to produce recombinant geOMVs."
+      },
+      {
+        "name": "David A. Putnam",
+        "affiliation": "Cornell University",
+        "year": 2010,
+        "contribution": "Co-led development of engineered OMV vaccine formulations demonstrating protective humoral responses."
+      },
+      {
+        "name": "Francesco Berlanda Scorza",
+        "affiliation": "Novartis Vaccines Institute for Global Health (GVGH / GSK)",
+        "year": 2012,
+        "contribution": "Established high-yield industrial GMMA (generalized modules for membrane antigens) manufacturing using hypervesiculating <em>tolR</em>-deleted <em>Shigella</em> strains with detoxified lipid A."
+      },
+      {
+        "name": "Christiane Gerke",
+        "affiliation": "Novartis Vaccines Institute for Global Health (GVGH / GSK)",
+        "year": 2012,
+        "contribution": "Co-developed scalable GMMA purification and endotoxin-reduction engineering enabling human clinical trials."
+      },
+      {
+        "name": "Mario Federico Feldman",
+        "affiliation": "University of Alberta / Washington University in St. Louis",
+        "year": 2016,
+        "contribution": "Created glycoengineered <em>Escherichia coli</em> OMVs displaying recombinant <em>Streptococcus pneumoniae</em> serotype 14 CPS directly on lipid A–core, eliciting protective opsonophagocytic immunity in mice."
+      }
+    ],
+    "summary": "Outer membrane vesicles (OMVs) naturally bud from Gram-negative bacteria as 20–200 nm proteoliposomes rich in native membrane proteins and intrinsic TLR agonists. Two complementary streams converged on glycoconjugate vaccines: GMMA (generalized modules for membrane antigens), pioneered by <strong>Francesco Berlanda Scorza</strong>, <strong>Christiane Gerke</strong>, and colleagues in 2012 using hypervesiculating (Δ<em>tolR</em>), lipid-A-detoxified (Δ<em>htrB</em> or Δ<em>pagP</em>/Δ<em>msbB</em>) <em>Shigella</em> strains to display native O-antigens at high yield; and glycoengineered OMVs (geOMVs), evolved from the 2010 engineered OMV work of <strong>David J. Chen</strong>, <strong>Matthew P. DeLisa</strong>, and <strong>David A. Putnam</strong> and extended by <strong>Mario Federico Feldman</strong> and colleagues in 2016 to assemble heterologous bacterial CPSs (such as <em>Streptococcus pneumoniae</em> serotype 14) on non-pathogenic <em>Escherichia coli</em> lipid A–core via the endogenous WaaL ligase. The <em>Shigella sonnei</em> GMMA vaccine (1790GAHB) has been evaluated through Phase 2b human challenge trials.",
+    "mechanism": {
+      "linkageType": "Native lipid A–core–O-antigen (or recombinant CPS–lipid A–core via WaaL ligase) non-covalently anchored in a natural outer-membrane bilayer alongside endogenous outer-membrane proteins (OMPs); optional secondary chemical conjugation to surface lysines for non-native glycans",
+      "reactiveGroups": "In vivo enzymatic transfer of undecaprenyl-pyrophosphate (Und-PP)–linked polysaccharide onto the outer core oligosaccharide of lipid A by WaaL O-antigen ligase (no chemical coupling reagents needed); lipid A typically detoxified via ΔhtrB/ΔmsbB/ΔlpxM deletions",
+      "stoichiometryControl": "Low-to-moderate — glycan density depends on host O-antigen biosynthesis operon flux, WaaL activity, LPS core availability, and vesiculation rate (typically ~0.5–1.5 mg O-antigen per mg total OMV protein, variable between batches)",
+      "reducingEndConstraint": "Conditional — native GMMA O-antigens bypass heterologous constraints; recombinant geOMVs expressed in E. coli rely on host WaaL ligase, which efficiently transfers many Und-PP-linked glycans (including C2-acetamido and S. pneumoniae ST14's Glc-reducing-end repeating unit assembled on a native GlcNAc primer), though certain non-native reducing-end sugars show poor WaaL efficiency",
+      "compatibleWithGlucoseReducingEnd": "conditional",
+      "phSensitivity": "High native stability and near-complete preservation of O-acetyl substituents because the entire assembly occurs in vivo at physiological pH 7.0–7.4 and purification uses gentle TFF at neutral pH — no harsh acid hydrolysis, periodate cleavage, or alkaline activation required",
+      "diagramKey": "geomv-gmma"
+    },
+    "citationMetrics": {
+      "seminalCitations": 338,
+      "glycoconjugateLandmarkCitations": 145,
+      "glycoconjugateCorpusCount": 135,
+      "corpusQuery": "title_and_abstract.search:(\"GMMA\" OR \"glycoengineered outer membrane\" OR \"engineered outer membrane vesicle\") AND (vaccine OR glycoconjugate OR \"O-antigen\")",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Delivery of foreign antigens by engineered outer membrane vesicle vaccines",
+        "authors": "David J. Chen, Nikolaus Osterrieder, Stephan M. Metzger, ... David A. Putnam",
+        "journal": "Proceedings of the National Academy of Sciences",
+        "year": 2010,
+        "doi": "10.1073/pnas.0805532107",
+        "pmid": "20133740",
+        "openalexId": "W2050259218",
+        "openalexUrl": "https://openalex.org/W2050259218",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/20133740/",
+        "citedByCount": 338,
+        "isRetracted": false,
+        "note": "Seminal engineered Escherichia coli OMV vaccine platform delivering foreign antigens without exogenous adjuvant."
+      },
+      {
+        "role": "protocol",
+        "title": "High Yield Production Process for Shigella Outer Membrane Particles",
+        "authors": "Francesco Berlanda Scorza, Anna Maria Colucci, Luana Maggiore, ... Christiane Gerke",
+        "journal": "PLoS ONE",
+        "year": 2012,
+        "doi": "10.1371/journal.pone.0035616",
+        "pmid": "22701551",
+        "openalexId": "W1995386819",
+        "openalexUrl": "https://openalex.org/W1995386819",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22701551/",
+        "citedByCount": 170,
+        "isRetracted": false,
+        "note": "High-yield GMMA manufacturing process in hypervesiculating Shigella strains (ΔtolR) with lipid A detoxification."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Glycoengineered Outer Membrane Vesicles: A Novel Platform for Bacterial Vaccines",
+        "authors": "Nancy L. Price, Guillaume Goyette-Desjardins, Harald Nothaft, ... Mario Federico Feldman",
+        "journal": "Scientific Reports",
+        "year": 2016,
+        "doi": "10.1038/srep24931",
+        "pmid": "27103188",
+        "openalexId": "W2335850096",
+        "openalexUrl": "https://openalex.org/W2335850096",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27103188/",
+        "citedByCount": 145,
+        "isRetracted": false,
+        "note": "Glycoengineered Escherichia coli OMVs displaying Streptococcus pneumoniae serotype 14 CPS eliciting protective opsonophagocytic immunity."
+      },
+      {
+        "role": "clinical",
+        "title": "Booster Vaccination With GVGH Shigella sonnei 1790GAHB GMMA Vaccine Compared to Single Vaccination in Unvaccinated Healthy European Adults: Results From a Phase 1 Clinical Trial",
+        "authors": "Odile Launay, Augustin G. W. Ndiaye, Valentino Conti, ... Audino Podda",
+        "journal": "Frontiers in Immunology",
+        "year": 2019,
+        "doi": "10.3389/fimmu.2019.00335",
+        "pmid": "30906291",
+        "openalexId": "W2921255922",
+        "openalexUrl": "https://openalex.org/W2921255922",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30906291/",
+        "citedByCount": 66,
+        "isRetracted": false,
+        "note": "Phase 1 booster trial of GVGH Shigella sonnei 1790GAHB GMMA vaccine in healthy European adults."
+      },
+      {
+        "role": "clinical",
+        "title": "Efficacy, safety, and immunogenicity of the Shigella sonnei 1790GAHB GMMA candidate vaccine: Results from a phase 2b randomized, placebo-controlled challenge study in adults",
+        "authors": "Robert W. Frenck, Valentino Conti, Pietro Ferruzzi, ... Audino Podda",
+        "journal": "EClinicalMedicine",
+        "year": 2021,
+        "doi": "10.1016/j.eclinm.2021.101076",
+        "pmid": "34430837",
+        "openalexId": "W3194458127",
+        "openalexUrl": "https://openalex.org/W3194458127",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/34430837/",
+        "citedByCount": 71,
+        "isRetracted": false,
+        "note": "Phase 2b randomized, placebo-controlled human challenge study (CHIM) of Shigella sonnei 1790GAHB GMMA vaccine."
+      }
+    ],
+    "protocol": {
+      "overview": "Genetic engineering of hypervesiculating, lipid-A-detoxified Gram-negative bacteria (<em>Shigella</em> for native GMMA or <em>Escherichia coli</em> Δ<em>tolR</em> Δ<em>waaJ</em>/Δ<em>wbbL</em> for recombinant geOMVs) to display bacterial O-antigens or heterologous CPS (such as <em>Streptococcus pneumoniae</em> serotype 14), followed by detergent-free TFF purification.",
+      "scale": "1–100 L fermentation yielding hundreds of milligrams to multi-gram total GMMA protein (~10^5–10^7 human doses/batch at GMMA cost structure)",
+      "duration": "3–5 days fermentation and harvest + 1–2 days tangential flow filtration (TFF) and sterile formulation (after 2–4 weeks strain engineering)",
+      "materials": [
+        "Hypervesiculating bacterial host strain (e.g., <em>Escherichia coli</em> Δ<em>tolR</em> or <em>Shigella sonnei</em> Δ<em>tolR</em> Δ<em>htrB</em> carrying detoxified penta-acylated lipid A)",
+        "Plasmid or chromosomally integrated O-antigen / CPS biosynthesis gene cluster (e.g., <em>Streptococcus pneumoniae</em> <em>cps14</em> locus for geOMVs)",
+        "Chemically defined minimal growth medium (to minimize complex media carryover and maximize OMV yield)",
+        "0.22 μm microfiltration and 100–300 kDa MWCO tangential flow filtration (TFF) cassettes",
+        "Benzonase endonuclease (to digest residual host DNA) and sterile PBS (pH 7.2) formulation buffer"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Host Strain Detoxification & Hypervesiculation Engineering",
+          "details": "Delete <em>tolR</em> (disrupting Tol-Pal outer-membrane linkage) to trigger abundant spontaneous OMV release, and delete acyltransferase genes (e.g., <em>htrB</em>, <em>msbB</em>, or <em>lpxM</em>) to convert hexa-acylated LPS into hypo-reactogenic penta-acylated lipid A. For heterologous geOMVs, eliminate competing native O-antigen synthesis so WaaL transfers only the target glycan.",
+          "conditions": "Standard allelic exchange; verify loss of hexa-acylated lipid A by MALDI-TOF MS and reduced TLR4 activation (monocyte activation test)"
+        },
+        {
+          "step": 2,
+          "title": "Expression of Target Polysaccharide Biosynthesis Operon",
+          "details": "Introduce and induce the desired polysaccharide biosynthetic locus (e.g., <em>S. pneumoniae</em> serotype 14 <em>cps</em> operon) so Und-PP–linked glycan repeat units are synthesized in the cytoplasm, flipped across the inner membrane by Wzx, polymerized by Wzy, and ligated onto lipid A–core by endogenous WaaL at physiological pH.",
+          "conditions": "30–37 °C fermentation in defined medium to late-log/early-stationary phase, pH 7.0–7.2; dissolve O2 >30%"
+        },
+        {
+          "step": 3,
+          "title": "Cell Removal and Endonuclease Treatment",
+          "details": "Clarify culture broth by low-speed centrifugation followed by 0.45/0.22 μm dead-end or cross-flow microfiltration to remove intact bacterial cells completely. Treat cell-free supernatant with Benzonase to reduce residual host genomic DNA below regulatory limits.",
+          "conditions": "PBS/Tris buffer with 1–2 mM MgCl2, 25–37 °C, 1–2 h; confirm sterility by plating aliquots"
+        },
+        {
+          "step": 4,
+          "title": "Detergent-Free Tangential Flow Filtration (TFF)",
+          "details": "Concentrate and buffer-exchange the clarified GMMA/geOMV suspension using 100–300 kDa MWCO TFF membranes, removing soluble periplasmic/media proteins, small molecules, and digested nucleotides while keeping intact membrane vesicles and native <em>O</em>-acetylated glycans untouched.",
+          "conditions": "≥10 diavolumes of PBS or citrate/saline, pH 7.0–7.4, 4–22 °C; low shear transmembrane pressure"
+        },
+        {
+          "step": 5,
+          "title": "Sterile Filtration and Quality Release",
+          "details": "Pass purified vesicles through a 0.22 μm membrane and optionally adsorb onto Alhydrogel (alum) to further temper residual lipid A pyrogenicity and enhance humoral titers.",
+          "conditions": "Storage at 2–8 °C (do not freeze without cryoprotectant to avoid vesicle fusion/aggregation)"
+        }
+      ],
+      "purification": [
+        "0.45/0.22 μm microfiltration to completely remove intact bacterial cells",
+        "Benzonase treatment for residual host cell DNA digestion",
+        "100–300 kDa MWCO tangential flow filtration (detergent-free) or preparative ultracentrifugation (research scale)"
+      ],
+      "characterization": [
+        "Dynamic light scattering (DLS) and nanoparticle tracking analysis (NTA) / cryo-TEM to confirm 30–150 nm intact vesicle morphology and low aggregation",
+        "Silver-stained SDS-PAGE and Western blot with anti-CPS/O-antigen antibodies to confirm display of polymeric glycan attached to lipid A–core",
+        "HPAEC-PAD / anthrone assay plus Lowry/BCA protein assay to measure exact O-antigen:protein ratio; 1H NMR (on released glycan) to verify native <em>O</em>-acetyl preservation",
+        "Monocyte Activation Test (MAT) and lipid A MALDI-TOF MS to confirm endotoxin detoxification and batch-to-batch pyrogenicity safety"
+      ],
+      "criticalControls": [
+        "Empty-vector (non-glycoengineered) parent OMV control to separate anti-glycan immunity from baseline responses against endogenous bacterial OMPs",
+        "Detoxified vs. wild-type lipid A reactogenicity benchmark (human TLR4/MAT assay) — critical because LAL assays alone can mislead on penta-acylated LPS",
+        "Sterility / viable cell clearance assay verifying zero live bacterial carryover post-0.22 μm filtration",
+        "Long-term colloidal stability check and alum-adsorption completeness assay"
+      ]
+    },
+    "pros": [
+      "Exceptionally low manufacturing cost and high volumetric yield — requires zero chemical activation, linker reagents, or separate carrier protein purification",
+      "Intrinsic multi-pathway adjuvanticity from native outer-membrane lipoproteins and detoxified lipid A (TLR2/TLR4 stimulation)",
+      "Preserves native O-acetylated epitopes and conformations completely because assembly and purification occur at physiological pH 7.0–7.4",
+      "Clinical proof-of-concept established in human Phase 1 and Phase 2b challenge trials (Shigella sonnei 1790GAHB)",
+      "Avoids carrier-induced epitopic suppression associated with repeated CRM197/TT dosing"
+    ],
+    "cons": [
+      "Phase 2b CHIM trial of Shigella sonnei 1790GAHB did not meet its primary efficacy endpoint against shigellosis, highlighting the need to optimize O-antigen dose/content and booster regimens",
+      "Residual lipid A reactogenicity remains a narrow safety-margin constraint — requires genetic detoxification and alum adsorption",
+      "Heterologous geOMV expression in E. coli depends on WaaL ligase compatibility and can yield lower or variable glycan densities than native GMMA",
+      "High compositional complexity (hundreds of endogenous OMPs, phospholipids, and LPS variants) complicates CMC characterization relative to defined conjugates"
+    ],
+    "caveats": "Although GMMA vaccines are safe and immunogenic in humans and offer unmatched cost-of-goods for low- and middle-income countries, the <em>Shigella sonnei</em> 1790GAHB Phase 2b human challenge trial (<strong>Robert W. Frenck</strong> et al., 2021) did not demonstrate significant vaccine efficacy, likely linked to insufficient O-antigen dose (1.5 μg) and suboptimal baseline serostatus effects; next-generation higher-O-antigen multivalent GMMA formulations are now in clinical testing. For heterologous geOMVs displaying <em>Streptococcus pneumoniae</em> CPS, compatibility with glucose reducing ends is conditional: while <strong>Mario Federico Feldman</strong> and colleagues succeeded with ST14 (which initiates on a permissive GlcNAc primer in <em>E. coli</em> or uses compatible WaaL transfer), expanding to all 20+ pneumococcal serotypes faces biosynthetic operon bottlenecks and host WaaL specificity limits."
+  },
+  {
+    "id": "vlp-protein-nanoparticle",
+    "name": "Self-Assembling VLP & Protein Nanoparticle Glycoconjugates (Qβ, SpyCatcher-AP205/mi3, Nano-B5)",
+    "shortName": "VLPs & Protein Nanoparticles",
+    "categoryId": "modular-frontier",
+    "categoryLabel": "Modular, Nanoparticle & Frontier Platforms",
+    "tier": 3,
+    "tierLabel": "Tier 3: Preclinically Validated & Specialized",
+    "clinicalStatus": "Preclinical for most glycoconjugate formulations (SpyCatcher-AP205/mi3 platforms advancing clinically for protein antigens such as malaria and SARS-CoV-2; Qβ-TACA and Nano-B5 glycoconjugates remain preclinical)",
+    "yearInvented": 2007,
+    "glycoconjugateYear": 2020,
+    "inventors": [
+      {
+        "name": "Eiton Kaltgrad",
+        "affiliation": "The Scripps Research Institute",
+        "year": 2007,
+        "contribution": "Co-demonstrated polyvalent carbohydrate display on viral capsid scaffolds using bioorthogonal click chemistry to elicit anti-glycan antibodies."
+      },
+      {
+        "name": "M. G. Finn",
+        "affiliation": "The Scripps Research Institute / Georgia Institute of Technology",
+        "year": 2007,
+        "contribution": "Co-pioneered bacteriophage Qβ and plant viral capsid glycoconjugates (with <strong>Ola Blixt</strong> and <strong>Chi-Huey Wong</strong>) revealing multivalent geometry rules for anti-carbohydrate immunity."
+      },
+      {
+        "name": "Xuefei Huang",
+        "affiliation": "Michigan State University",
+        "year": 2013,
+        "contribution": "Engineered high-density Qβ bacteriophage conjugates carrying weak tumor-associated carbohydrate antigens (TACAs) and MUC1 glycopeptides, breaking self-tolerance in mice."
+      },
+      {
+        "name": "Mark R. Howarth",
+        "affiliation": "University of Oxford / University of Cambridge",
+        "year": 2016,
+        "contribution": "Developed the modular SpyCatcher–AP205 VLP and engineered SpyCatcher–mi3 icosahedral nanoscaffold enabling irreversible isopeptide 'plug-and-display' antigen coupling."
+      },
+      {
+        "name": "Chao Pan",
+        "affiliation": "Beijing Institute of Biotechnology",
+        "year": 2020,
+        "contribution": "Lead author of the Nano-B5 self-assembled proteinaceous bioconjugate nanoparticle platform combining in vivo bacterial <em>O</em>-glycosylation with AB5 toxin pentamer assembly."
+      },
+      {
+        "name": "Hengliang Wang",
+        "affiliation": "Beijing Institute of Biotechnology",
+        "year": 2020,
+        "contribution": "Senior investigator behind Nano-B5, producing homogeneous, self-assembling glycoconjugate nanoparticles directly inside engineered <em>Escherichia coli</em>."
+      }
+    ],
+    "summary": "Virus-like particles (VLPs) and computationally designed protein nanoparticles (20–60 nm) present glycans in dense, geometrically ordered repetitive arrays that potently crosslink B-cell receptors while maintaining strong T-cell help. In 2007, <strong>Eiton Kaltgrad</strong>, <strong>M. G. Finn</strong>, <strong>Ola Blixt</strong>, and colleagues showed that polyvalent carbohydrate display on viral capsids elicits robust anti-glycan antibodies, and <strong>Xuefei Huang</strong> and coworkers (2013) demonstrated that bacteriophage Qβ capsids overcome tolerance to weakly immunogenic tumor-associated carbohydrates. In 2016–2018, <strong>Karl D. Brune</strong>, <strong>Theodora U. J. Bruun</strong>, and <strong>Mark R. Howarth</strong> created modular SpyCatcher–AP205 and SpyCatcher–mi3 'plug-and-display' cages joined by spontaneous isopeptide bonds. Taking self-assembly fully in vivo, <strong>Chao Pan</strong>, <strong>Hengliang Wang</strong>, and colleagues (2020) introduced Nano-B5, fusing a trimeric coiled-coil peptide to a bacterial AB5 toxin pentamer bearing a PglL <em>O</em>-glycosylation sequon to biosynthesize self-assembled polysaccharide nanoparticles directly inside <em>Escherichia coli</em>.",
+    "mechanism": {
+      "linkageType": "Either (a) covalent chemical triazole/amide/thioether display on Qβ capsid lysines (CuAAC/NHS), (b) spontaneous covalent isopeptide bond (SpyTag–SpyCatcher on AP205/mi3), or (c) in vivo enzymatic O-glycosylation via PglL onto AB5 toxin B-subunit pentamers that self-assemble into ~25–30 nm Nano-B5 nanoparticles",
+      "reactiveGroups": "Qβ: surface lysines converted to alkynes/azides coupled via CuAAC; AP205/mi3: genetically encoded SpyCatcher Lys–Asp spontaneous isopeptide bond with SpyTag; Nano-B5: PglL oligosaccharyltransferase transferring Und-PP-glycan onto a specific Ser/Thr sequon in CTB/LTB pentamers",
+      "stoichiometryControl": "Very high — Qβ carries up to ~180–540 addressable sites per capsid (180 subunits); mi3 displays exactly 60 subunits; Nano-B5 assembles ordered icosahedral/dodecahedral cages with defined glycan-per-subunit ratios controlled by sequon copy number",
+      "reducingEndConstraint": "Conditional — chemical VLP display (Qβ/AP205/mi3) imposes no reducing-end constraint when paired with synthetic or pre-functionalized glycans (compatible with glucose reducing ends); in vivo Nano-B5 powered by PglL exhibits broad O-antigen tolerance though efficiency varies with specific heterologous CPS structures",
+      "compatibleWithGlucoseReducingEnd": "conditional",
+      "phSensitivity": "High stability at neutral pH 6.8–7.6 (CuAAC and SpyTag–SpyCatcher reactions proceed smoothly at pH 7.0–7.5, preserving O-acetyl groups; Nano-B5 forms inside E. coli at physiological pH 7.2); avoid prolonged pH <5 or >9 which can disassemble certain non-covalent capsids",
+      "diagramKey": "vlp-nanoparticle"
+    },
+    "citationMetrics": {
+      "seminalCitations": 95,
+      "glycoconjugateLandmarkCitations": 93,
+      "glycoconjugateCorpusCount": 230,
+      "corpusQuery": "title_and_abstract.search:(\"virus-like particle\" OR VLP OR Qbeta OR \"Qβ\" OR AP205 OR mi3 OR \"Nano-B5\" OR SpyCatcher) AND (glycoconjugate OR carbohydrate OR glycan OR polysaccharide) AND vaccine",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Anti‐Carbohydrate Antibodies Elicited by Polyvalent Display on a Viral Scaffold",
+        "authors": "Eiton Kaltgrad, Sayam Sen Gupta, Sreenivas Punna, ... Ola Blixt",
+        "journal": "ChemBioChem",
+        "year": 2007,
+        "doi": "10.1002/cbic.200700225",
+        "pmid": "17676704",
+        "openalexId": "W2054822993",
+        "openalexUrl": "https://openalex.org/W2054822993",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17676704/",
+        "citedByCount": 95,
+        "isRetracted": false,
+        "note": "Seminal demonstration of anti-carbohydrate antibodies elicited by polyvalent glycan display on a viral capsid scaffold."
+      },
+      {
+        "role": "protocol",
+        "title": "Boosting Immunity to Small Tumor-Associated Carbohydrates with Bacteriophage Qβ Capsids",
+        "authors": "Zhaojun Yin, Marta Comellas-Aragonès, Sudipa Chowdhury, ... Xuefei Huang",
+        "journal": "ACS Chemical Biology",
+        "year": 2013,
+        "doi": "10.1021/cb400060x",
+        "pmid": "23505965",
+        "openalexId": "W2021878803",
+        "openalexUrl": "https://openalex.org/W2021878803",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/23505965/",
+        "citedByCount": 118,
+        "isRetracted": false,
+        "note": "Bacteriophage Qβ capsid glycoconjugates boosting IgG immunity against small tumor-associated carbohydrates."
+      },
+      {
+        "role": "protocol",
+        "title": "Plug-and-Display: decoration of Virus-Like Particles via isopeptide bonds for modular immunization",
+        "authors": "Karl D. Brune, Darren B. Leneghan, Iona Jennifer Taylor, ... Mark R. Howarth",
+        "journal": "Scientific Reports",
+        "year": 2016,
+        "doi": "10.1038/srep19234",
+        "pmid": "26781591",
+        "openalexId": "W2440721038",
+        "openalexUrl": "https://openalex.org/W2440721038",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26781591/",
+        "citedByCount": 471,
+        "isRetracted": false,
+        "note": "SpyCatcher–AP205 VLP 'Plug-and-Display' system using spontaneous isopeptide bonds for modular vaccine assembly."
+      },
+      {
+        "role": "protocol",
+        "title": "Engineering a Rugged Nanoscaffold To Enhance Plug-and-Display Vaccination",
+        "authors": "Theodora U. J. Bruun, Anne-Marie Carola Andersson, Simon J. Draper, Mark R. Howarth",
+        "journal": "ACS Nano",
+        "year": 2018,
+        "doi": "10.1021/acsnano.8b02805",
+        "pmid": "30028591",
+        "openalexId": "W2884027472",
+        "openalexUrl": "https://openalex.org/W2884027472",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30028591/",
+        "citedByCount": 292,
+        "isRetracted": false,
+        "note": "Engineered rugged icosahedral SpyCatcher–mi3 60-mer nanoscaffold for scalable modular vaccination."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Biosynthesis of Self‐Assembled Proteinaceous Nanoparticles for Vaccination",
+        "authors": "Chao Pan, Jun Wu, Shuang Qing, ... Hengliang Wang",
+        "journal": "Advanced Materials",
+        "year": 2020,
+        "doi": "10.1002/adma.202002940",
+        "pmid": "32881121",
+        "openalexId": "W3082074638",
+        "openalexUrl": "https://openalex.org/W3082074638",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32881121/",
+        "citedByCount": 93,
+        "isRetracted": false,
+        "note": "Nano-B5 platform — in vivo biosynthesis of self-assembled proteinaceous bioconjugate nanoparticles displaying bacterial polysaccharides."
+      }
+    ],
+    "protocol": {
+      "overview": "Two representative assembly routes are illustrated: (A) modular chemical/isopeptide decoration of purified Qβ or SpyCatcher-mi3/AP205 capsids with linker-bearing synthetic oligosaccharides (fully compatible with glucose reducing ends); and (B) one-step in vivo biosynthesis of Nano-B5 polysaccharide nanoparticles in engineered <em>Escherichia coli</em> co-expressing PglL and the targeted CPS/O-antigen operon.",
+      "scale": "1–50 mg purified nanoparticle conjugate at lab scale (up to gram scale for mi3/Qβ/Nano-B5 fermentation)",
+      "duration": "1 day conjugation + SEC for Qβ/SpyCatcher-VLP; 2–3 days fermentation + affinity/SEC purification for Nano-B5",
+      "materials": [
+        "Purified bacteriophage Qβ VLPs (180-mer), SpyCatcher–AP205 VLPs, or SpyCatcher–mi3 60-mer nanoscaffolds in neutral PBS",
+        "For chemical route (Qβ): alkyne-NHS linker, azido-oligosaccharide, CuSO4, THPTA ligand, aminoguanidine, and sodium ascorbate",
+        "For modular SpyCatcher route: SpyTag-fused glycosylated carrier domain or SpyTag-peptide bearing defined glycan",
+        "For Nano-B5 route: engineered <em>Escherichia coli</em> co-expressing PglL oligosaccharyltransferase, target O-antigen/CPS operon (e.g., <em>Shigella</em> or <em>Klebsiella</em>), and CTB/LTB-trimer fusion with C-terminal <em>O</em>-glycosylation sequon",
+        "Superose 6 Increase or Sephacryl S-500 SEC columns, 100 kDa MWCO concentrators, and Ni-NTA resin (if His-tagged Nano-B5)"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Scaffold Preparation (Ex Vivo VLP or In Vivo Nano-B5 Expression)",
+          "details": "For Qβ/AP205/mi3, express and purify assembled monodisperse capsids by SEC and verify absence of unassembled monomers by DLS. For Nano-B5, induce co-expression of the AB5-pentamer–trimeric-peptide fusion, PglL, and the bacterial polysaccharide cluster in <em>Escherichia coli</em> so glycosylation and nanoparticle assembly occur spontaneously inside the periplasm/cell.",
+          "conditions": "PBS pH 7.2–7.4 for purified VLPs; 25–30 °C induction (16–20 h) for Nano-B5 to promote proper self-assembly"
+        },
+        {
+          "step": 2,
+          "title": "Site-Specific Handle Installation (Qβ Only)",
+          "details": "React Qβ surface lysines (and N-termini) with a controlled molar excess of NHS-PEG-alkyne (or NHS-azide) to target the desired loading density (typically 100–350 handles per capsid). Desalt immediately to remove hydrolyzed ester.",
+          "conditions": "100 mM potassium phosphate, pH 7.0–7.4, RT, 2 h; purify via 100 kDa MWCO spin filter"
+        },
+        {
+          "step": 3,
+          "title": "Glycan Conjugation via CuAAC or SpyTag–SpyCatcher",
+          "details": "For Qβ–alkyne, couple azido-oligosaccharides using CuSO4/THPTA/sodium ascorbate in the presence of aminoguanidine (suppressing oxidative capsid damage). For SpyCatcher–AP205/mi3, simply mix SpyTag-glycopeptide/glycoprotein with scaffold at 1.5–3:1 molar ratio to form spontaneous irreversible isopeptide bonds at neutral pH—fully preserving labile <em>O</em>-acetyl groups.",
+          "conditions": "CuAAC: pH 7.0, 22 °C, 2–4 h (quench with EDTA); SpyTag–SpyCatcher: PBS pH 7.2–7.4, 4–22 °C, 1–16 h"
+        },
+        {
+          "step": 4,
+          "title": "Particle Purification and Unreacted Glycan Removal",
+          "details": "Isolate intact decorated VLPs or Nano-B5 nanoparticles (20–60 nm) via preparative SEC (Superose 6 or Sephacryl S-500) or ultracentrifugation, removing excess monomeric SpyTag-glycan, small-molecule copper/ligand catalysts, or unincorporated host proteins.",
+          "conditions": "PBS, pH 7.2, 4 °C; collect void/nanoparticle peak verified by DLS and SDS-PAGE"
+        },
+        {
+          "step": 5,
+          "title": "Biophysical Verification and Formulation",
+          "details": "Confirm uniform nanoparticle size distribution, remove residual copper (<1 ppm for CuAAC route) or endotoxin (<0.1 EU/μg for <em>E. coli</em>-derived VLPs/Nano-B5), and sterile-filter through 0.22 μm membrane.",
+          "conditions": "Store at 4 °C in PBS (add 10% sucrose/trehalose if lyophilizing mi3/AP205)"
+        }
+      ],
+      "purification": [
+        "Desalting / EDTA wash (for CuAAC Qβ conjugates) to strip residual copper ions",
+        "Ni-NTA affinity capture (optional His-tagged Nano-B5) followed by endotoxin removal (Triton X-114 or EndoTrap)",
+        "Preparative SEC (Superose 6 / Sephacryl S-500) or sucrose-cushion ultracentrifugation to isolate intact 20–60 nm particles"
+      ],
+      "characterization": [
+        "DLS and negative-stain TEM / cryo-EM to verify homogeneous 20–60 nm particle geometry and absence of disassembly or aggregates",
+        "LC-MS / MALDI-TOF MS (of dissociated Qβ coat protein monomers) or SDS-PAGE band-shift densitometry to quantify exact glycan occupancy per capsid subunit",
+        "Western blot (anti-glycan + anti-scaffold) for Nano-B5 to verify covalent glycan attachment to the AB5 nanoparticle core",
+        "ICP-MS (residual Cu check for CuAAC Qβ) and ELISA / flow cytometry for anti-glycan antibody titer and avidity"
+      ],
+      "criticalControls": [
+        "Unconjugated empty VLP/nanoparticle + free glycan physical mixture control to isolate the immunogenicity benefit of repetitive covalent display",
+        "Pre-existing/anti-carrier antibody evaluation (anti-Qβ, anti-SpyCatcher, or anti-CTB/LTB) to assess potential epitopic suppression on boosting",
+        "Subunit integrity check verifying no oxidative fragmentation (especially during CuAAC) or premature capsid dissociation",
+        "Endotoxin removal confirmation (<0.1–1 EU/μg depending on route) for all <em>Escherichia coli</em>-expressed scaffolds"
+      ]
+    },
+    "pros": [
+      "Ultra-high repetitive antigen density (60–540 copies per 20–60 nm particle) drives strong BCR crosslinking and potent IgG switching even for weak self-like glycans (e.g., TACAs)",
+      "Rapid lymph-node drainage inherent to the 20–50 nm nanoparticle size window boosts germinal center responses",
+      "Modular SpyCatcher–AP205/mi3 and Qβ platforms preserve labile O-acetyl groups at neutral pH and accept synthetic glucose-reducing-end oligosaccharides",
+      "Nano-B5 integrates polysaccharide conjugation and nanoparticle self-assembly into a single in vivo bacterial fermentation step"
+    ],
+    "cons": [
+      "No VLP- or Nano-B5-based glycoconjugate vaccine has yet received human licensure (most remain preclinical)",
+      "High anti-scaffold antibody responses (e.g., anti-Qβ, anti-SpyCatcher, anti-CTB) can trigger carrier suppression after repeated dosing or multivalent blending",
+      "For Qβ/AP205 chemical display, an extra step is required to attach synthetic linker-bearing glycans or SpyTag domains",
+      "Encapsulated host RNA inside E. coli-expressed Qβ/AP205 VLPs provides uncontrolled TLR7/8 stimulation that requires tight regulatory definition"
+    ],
+    "caveats": "While SpyCatcher-AP205 and mi3 scaffolds have entered human clinical trials carrying protein antigens (malaria, SARS-CoV-2), VLP-displayed and Nano-B5 <em>glycoconjugate</em> vaccines remain largely preclinical. When using bacteriophage Qβ with CuAAC, residual Cu(I)/reactive oxygen species can degrade sensitive glycan epitopes or crosslink capsid subunits unless THPTA and aminoguanidine scavengers are strictly maintained. For in vivo Nano-B5, glycan scope is bounded by the bacterial host's biosynthetic pathway and PglL oligosaccharyltransferase substrate tolerance, so compatibility with challenging <em>Streptococcus pneumoniae</em> glucose-reducing-end CPSs must be verified serotype by serotype."
+  },
+  {
+    "id": "self-adjuvanting-glycolipid",
+    "name": "Fully Synthetic Self-Adjuvanting Glycolipid / Three-Component Glycoconjugates (Pam3Cys / MPLA-Glycan)",
+    "shortName": "Self-Adjuvanting Glycolipids",
+    "categoryId": "modular-frontier",
+    "categoryLabel": "Modular, Nanoparticle & Frontier Platforms",
+    "tier": 4,
+    "tierLabel": "Tier 4: Emerging, Early Proof-of-Concept & Contested",
+    "clinicalStatus": "Preclinical (multiple tumor-associated carbohydrate and antibacterial proof-of-concept studies in mice; no licensed human vaccine or late-stage clinical product)",
+    "yearInvented": 2005,
+    "glycoconjugateYear": 2005,
+    "inventors": [
+      {
+        "name": "Therese Buskas",
+        "affiliation": "University of Georgia (Complex Carbohydrate Research Center)",
+        "year": 2005,
+        "contribution": "Synthesized the landmark Pam3CysSK4-linked Tn glycopeptide three-component cancer vaccine construct eliciting IgG responses without external adjuvant."
+      },
+      {
+        "name": "Sampat Ingale",
+        "affiliation": "University of Georgia (Complex Carbohydrate Research Center)",
+        "year": 2007,
+        "contribution": "Constructed the fully synthetic liposomal three-component vaccine (MUC1-Tn + polio T-helper peptide + Pam3CysSK4) breaking immune tolerance in mice."
+      },
+      {
+        "name": "Geert-Jan Boons",
+        "affiliation": "University of Georgia (Complex Carbohydrate Research Center) / Utrecht University",
+        "year": 2005,
+        "contribution": "Pioneered fully synthetic self-adjuvanting three-component carbohydrate vaccines uniting B-cell glycan, helper T-cell peptide, and TLR2 agonist lipopeptide in a single chemically defined molecule."
+      },
+      {
+        "name": "Zhongwu Guo",
+        "affiliation": "Wayne State University / University of Florida",
+        "year": 2012,
+        "contribution": "Developed covalent carbohydrate–monophosphoryl lipid A (MPLA) TLR4-agonist conjugates eliciting robust T-cell-dependent IgG responses without a protein carrier or external adjuvant."
+      }
+    ],
+    "summary": "To eliminate heterogeneous carrier proteins and carrier-induced epitopic suppression altogether, fully synthetic self-adjuvanting glycoconjugates covalently unite a defined carbohydrate B-cell epitope, an optional minimal CD4+ T-helper peptide (e.g., polio or PADRE), and a molecularly defined innate-immune agonist—such as the TLR2 lipopeptide Pam3CysSK4 or the TLR4 agonist monophosphoryl lipid A (MPLA)—into a single amphiphilic molecule. In 2005, <strong>Therese Buskas</strong>, <strong>Sampat Ingale</strong>, and <strong>Geert-Jan Boons</strong> synthesized a lipidated Tn-antigen immunogen, followed in 2007 by their landmark three-component MUC1–T-helper–Pam3CysSK4 vaccine that broke tolerance in mice. In parallel, <strong>Qianli Wang</strong>, <strong>Zhifang Zhou</strong>, <strong>Shouchu Tang</strong>, and <strong>Zhongwu Guo</strong> (2011 Epub / 2012 print) covalently coupled tumor-associated glycans (GM3, sTn) directly to synthetic MPLA, eliciting strong class-switched IgG responses in mice without an external adjuvant or macromolecular protein carrier.",
+    "mechanism": {
+      "linkageType": "Covalent amide, native chemical ligation, or lipophilic spacer linkage uniting (1) synthetic glycan/glycopeptide, (2) optional CD4+ T-helper peptide, and (3) synthetic TLR2 (Pam3CysSK4) or TLR4 (MPLA) glycolipid",
+      "reactiveGroups": "Solid-phase peptide/glycopeptide thioester + N-terminal Cys (NCL) or amine + NHS-active ester/maleimide-thiol coupling; amphiphilic products self-assemble into micelles or insert into phospholipid liposomes",
+      "stoichiometryControl": "Absolute (1:1:1 exact molecular stoichiometry) — every component is synthesized and coupled as a single structurally homogeneous chemical entity verifiable by high-resolution MS and NMR",
+      "reducingEndConstraint": "None inherently imposed by the sugar — glycans are chemically synthesized with pre-installed reducing-end linkers or linked as O-glycosylated Ser/Thr amino acids (e.g., Tn/sTn), making the approach compatible with any reducing-end sugar including glucose",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Moderate — assembly via native chemical ligation (pH 7.0–7.4) or mild NHS coupling preserves O-acetyl groups; avoid strong base during late-stage deprotection to protect MPLA acyl chains and any synthetic O-acetyl esters on the glycan",
+      "diagramKey": "glycolipid-self-adj"
+    },
+    "citationMetrics": {
+      "seminalCitations": 165,
+      "glycoconjugateLandmarkCitations": 376,
+      "glycoconjugateCorpusCount": 82,
+      "corpusQuery": "title_and_abstract.search:((\"self-adjuvanting\" OR \"three-component\") AND (glycoconjugate OR \"carbohydrate vaccine\" OR \"glycan vaccine\" OR \"MUC1\"))",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Towards a Fully Synthetic Carbohydrate‐Based Anticancer Vaccine: Synthesis and Immunological Evaluation of a Lipidated Glycopeptide Containing the Tumor‐Associated Tn Antigen",
+        "authors": "Therese Buskas, Sampat Ingale, Geert-Jan Boons",
+        "journal": "Angewandte Chemie International Edition",
+        "year": 2005,
+        "doi": "10.1002/anie.200501818",
+        "pmid": "16108081",
+        "openalexId": "W2167991675",
+        "openalexUrl": "https://openalex.org/W2167991675",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16108081/",
+        "citedByCount": 165,
+        "isRetracted": false,
+        "note": "Fully synthetic self-adjuvanting Pam3CysSK4-lipidated glycopeptide carrying the tumor-associated Tn antigen."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Robust immune responses elicited by a fully synthetic three-component vaccine",
+        "authors": "Sampat Ingale, Margreet A. Wolfert, Jidnyasa Gaekwad, Therese Buskas, Geert-Jan Boons",
+        "journal": "Nature Chemical Biology",
+        "year": 2007,
+        "doi": "10.1038/nchembio.2007.25",
+        "pmid": "17767155",
+        "openalexId": "W2037466942",
+        "openalexUrl": "https://openalex.org/W2037466942",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17767155/",
+        "citedByCount": 376,
+        "isRetracted": false,
+        "note": "Landmark fully synthetic three-component vaccine (MUC1-Tn + T-helper peptide + Pam3CysSK4) eliciting robust IgG responses in mice."
+      },
+      {
+        "role": "protocol",
+        "title": "Carbohydrate-Monophosphoryl Lipid A Conjugates Are Fully Synthetic Self-Adjuvanting Cancer Vaccines Eliciting Robust Immune Responses in the Mouse",
+        "authors": "Qianli Wang, Zhifang Zhou, Shouchu Tang, Zhongwu Guo",
+        "journal": "ACS Chemical Biology",
+        "year": 2011,
+        "doi": "10.1021/cb200358r",
+        "pmid": "22013921",
+        "openalexId": "W2019479596",
+        "openalexUrl": "https://openalex.org/W2019479596",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22013921/",
+        "citedByCount": 124,
+        "isRetracted": false,
+        "note": "Carbohydrate–MPLA conjugates (GM3/sTn–MPLA) as fully synthetic self-adjuvanting vaccines (OpenAlex publication_year 2011; print issue Jan 2012)."
+      }
+    ],
+    "protocol": {
+      "overview": "Modular convergent synthesis of a three-component self-adjuvanting vaccine (defined synthetic glycan/glycopeptide + CD4+ T-helper peptide + Pam3CysSK4) via liposome-assisted native chemical ligation (NCL), followed by formulation into phospholipid liposomes (SUVs/MLVs) for efficient antigen-presenting cell uptake.",
+      "scale": "1–25 mg fully synthetic amphiphilic conjugate (research/preclinical scale)",
+      "duration": "3–5 days SPPS/glycan coupling + 1 day liposomal NCL + 1–2 days HPLC/liposome extrusion",
+      "materials": [
+        "Synthetic glycosylated B-cell epitope carrying a C-terminal thioester or orthogonal amine/thiol linker (e.g., MUC1-Tn or <em>S. pneumoniae</em> synthetic oligosaccharide)",
+        "CD4+ T-helper peptide epitope (e.g., polio KLFAVWKITYKDT or universal PADRE) bearing an N-terminal Cys",
+        "Synthetic Pam3CysSK4 lipopeptide (or synthetic 4′-O-monophosphoryl lipid A, MPLA, derivative with linker handle)",
+        "4-Mercaptophenylacetic acid (MPAA) or thiophenol, TCEP, and dodecylphosphocholine (DPC) / phospholipid detergents to solubilize lipidated segments",
+        "Phospholipids (DPPC, cholesterol, or DMPC) for liposomal formulation and 100 nm polycarbonate extrusion membranes"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Synthesis of Individual Modular Building Blocks",
+          "details": "Prepare (a) the protected/deprotected glycopeptide or linker-bearing oligosaccharide (compatible with glucose reducing ends via synthetic anomeric spacer), (b) the CD4+ T-helper peptide carrying a masked or free N-terminal cysteine, and (c) the lipophilic TLR agonist (Pam3CysSK4 or MPLA-amine/carboxyl). Purify each fragment separately by RP-HPLC.",
+          "conditions": "Fmoc-SPPS with mild acid cleavage (e.g., 2% TFA or Reagent K); keep base-sensitive <em>O</em>-acetyls and MPLA esters protected until orthogonal final release"
+        },
+        {
+          "step": 2,
+          "title": "Convergent Liposome-Assisted Native Chemical Ligation (or Amide Coupling)",
+          "details": "Incorporate the poorly water-soluble Pam3CysSK4-peptide (or MPLA-spacer) into DPC micelles or phospholipid vesicles and react sequentially with the glycopeptide thioester via NCL (or active-ester amide coupling for MPLA-glycans). Use TCEP to maintain reduced thiols during ligation.",
+          "conditions": "100–200 mM sodium phosphate, pH 7.2–7.4, 20–50 mM TCEP, MPAA/MESNa catalyst, 37 °C, 12–24 h (under argon)"
+        },
+        {
+          "step": 3,
+          "title": "HPLC Purification and Exact Mass Verification",
+          "details": "Isolate the intact amphiphilic three-component construct using a C4 or C8 semi-preparative column (less retentive than C18 for tri-palmitoyl/MPLA lipids) with isopropanol/acetonitrile gradients. Lyophilize cleanly.",
+          "conditions": "H2O/CH3CN/iPrOH gradient (0.1% TFA); monitor at 214 nm and confirm single peak by ESI/MALDI-TOF MS"
+        },
+        {
+          "step": 4,
+          "title": "Liposomal Reconstitution & Sizing",
+          "details": "Co-dissolve the purified glycolipid conjugate with helper phospholipids (e.g., DPPC/cholesterol or DMPC/DMPG) in organic solvent, evaporate to form a thin lipid film, hydrate in sterile PBS, and extrude through 100–200 nm polycarbonate membranes to present the glycan multivalently on a uniform bilayer surface.",
+          "conditions": "Hydration above lipid phase transition temperature (45–55 °C for DPPC); 11–21 passes through 100 nm extruder"
+        }
+      ],
+      "purification": [
+        "Semi-preparative C4/C8 RP-HPLC with organic co-solvents (CH3CN/isopropanol) to resolve amphiphilic lipidated conjugates",
+        "Sephadex LH-20 or silica chromatography for uncharged protected MPLA–glycan intermediates",
+        "SEC (Sephadex G-50 / Sepharose CL-4B) post-liposome extrusion to verify absence of unincorporated micellar drug"
+      ],
+      "characterization": [
+        "High-resolution ESI-MS or MALDI-TOF MS confirming exact 1:1:1 molecular formula and absence of truncated peptides or deacylated TLR lipids",
+        "1H/13C/31P NMR confirming intact MPLA phosphate/acyl structure and preserved glycan stereochemistry/<em>O</em>-acetylation",
+        "DLS / zeta potential / cryo-TEM confirming liposome diameter (100–200 nm), polydispersity (<0.2), and colloidal stability",
+        "In vitro TLR2 (HEK-Blue hTLR2) or TLR4 (HEK-Blue hTLR4) reporter assay confirming retained innate agonist potency post-conjugation"
+      ],
+      "criticalControls": [
+        "Non-covalent physical mixture control (unlinked glycan + T-helper peptide + Pam3CysSK4/MPLA) — essential to prove covalent co-delivery drives superior IgG class-switching",
+        "Two-component control omitting the TLR agonist (glycan–T-helper alone) and omitting the T-helper peptide (glycan–MPLA/Pam3Cys alone) to verify necessity of each module",
+        "Pre-formulation stereochemical purity check of Pam3Cys (R vs. S glyceryl isomer dramatically affects TLR2 potency)",
+        "Evaluation of potential antibody distraction against the lipid/spacer linker and comparison against a standard CRM197/KLH conjugate benchmark"
+      ]
+    },
+    "pros": [
+      "100% chemically defined, single-molecule architecture with exact 1:1:1 stoichiometry — eliminates biological variability and batch drift",
+      "Bypasses protein carriers entirely, completely avoiding carrier-induced epitopic suppression",
+      "Co-delivers B-cell glycan, T-cell helper epitope, and innate TLR2/TLR4 agonist to the exact same antigen-presenting cell",
+      "Compatible with any synthetic reducing-end sugar (including glucose reducing ends) via pre-installed linkers"
+    ],
+    "cons": [
+      "Remains strictly preclinical — no human clinical efficacy or regulatory approval pathway established for three-component synthetic vaccines",
+      "Amphiphilic lipid conjugates suffer severe solubility, aggregation, and C18-HPLC purification challenges, limiting large-scale GMP manufacturability",
+      "Immunogenicity against large polymeric bacterial CPSs typically trails high-valency carrier-protein conjugates in durability and avidity",
+      "HLA restriction of single minimal CD4+ T-helper peptides complicates universal coverage across genetically diverse human populations (compared to full proteins like CRM197)"
+    ],
+    "caveats": "While conceptually elegant as chemically pure vaccines, fully synthetic Pam3CysSK4 and MPLA three-component glycoconjugates remain Tier 4 preclinical platforms. Two key translational hurdles persist: (1) a single minimal T-helper peptide risks poor HLA-II binding across diverse human populations unless broad promiscuous epitopes (e.g., PADRE) are pooled; and (2) absolute antibody titers and memory durability against bacterial CPSs rarely match multivalent protein conjugates or VLPs without co-formulation into liposomes. Careful control of MPLA acyl-chain integrity and Pam3Cys <em>R</em>/<em>S</em> stereochemistry is required, as trace hydrolysis or epimerization collapses TLR agonist potency."
+  },
+  {
+    "id": "leps-liposomal",
+    "name": "LEPS (Liposomal Encapsulation of Polysaccharides with Surface-Displayed Carrier Proteins)",
+    "shortName": "LEPS (Liposomal)",
+    "categoryId": "modular-frontier",
+    "categoryLabel": "Modular, Nanoparticle & Frontier Platforms",
+    "tier": 4,
+    "tierLabel": "Tier 4: Emerging, Early Proof-of-Concept & Contested",
+    "clinicalStatus": "Preclinical (evaluated across multivalent Streptococcus pneumoniae serotypes in adult and aged mouse models; no human clinical trials reported yet)",
+    "yearInvented": 2017,
+    "glycoconjugateYear": 2017,
+    "inventors": [
+      {
+        "name": "Charles H. Jones",
+        "affiliation": "Abcombi Biosciences / University at Buffalo, SUNY",
+        "year": 2017,
+        "contribution": "Co-invented the LEPS liposomal co-delivery platform combining non-covalently encapsulated bacterial CPS with surface-displayed carrier and virulence proteins."
+      },
+      {
+        "name": "Blaine A. Pfeifer",
+        "affiliation": "University at Buffalo, SUNY",
+        "year": 2017,
+        "contribution": "Senior investigator leading development and multivalent engineering of LEPS vaccines against <em>Streptococcus pneumoniae</em> progression and aged-host disease."
+      },
+      {
+        "name": "Andrew B. Hill",
+        "affiliation": "Abcombi Biosciences / University at Buffalo, SUNY",
+        "year": 2018,
+        "contribution": "Engineered next-generation glycoconjugate-like LEPS formulations incorporating CRM197 and pneumococcal protein antigens for broad serotype coverage."
+      },
+      {
+        "name": "Roozbeh Nayerhoda",
+        "affiliation": "University at Buffalo, SUNY",
+        "year": 2020,
+        "contribution": "Developed analytical quantification methods for CPS encapsulation efficiency and retention within LEPS liposomes."
+      }
+    ],
+    "summary": "LEPS (Liposomal Encapsulation of Polysaccharides) mimics the immunological co-delivery of a classical glycoconjugate without forming any covalent bond between carbohydrate and protein. Introduced by <strong>Charles H. Jones</strong>, <strong>Blaine A. Pfeifer</strong>, and colleagues in 2017, the platform physically encapsulates intact, unmodified bacterial capsular polysaccharides inside phospholipid liposomes while non-covalently anchoring His-tagged carrier proteins (e.g., CRM197 or pneumococcal virulence proteins such as PspA and GlpO) onto the exterior membrane via metal-chelating lipids (e.g., DOGS-NTA-Ni). Co-localized internalization by antigen-presenting cells triggers T-cell-dependent class switching, IgG memory, and protection against <em>Streptococcus pneumoniae</em> in both young and aged mice—offering a potentially low-cost, chemistry-free path to expanded serotype valency.",
+    "mechanism": {
+      "linkageType": "Non-covalent physical co-assembly — unmodified CPS is entrapped inside the aqueous liposomal lumen while His-tagged carrier/virulence proteins (e.g., CRM197, PspA, GlpO) bind exterior Ni-NTA-functionalized lipid headgroups",
+      "reactiveGroups": "No covalent sugar-activation or crosslinking chemistry required; relies on passive aqueous encapsulation of CPS and metal-affinity coordination between polyhistidine (6xHis) protein tags and DOGS-NTA-Ni lipids embedded in the bilayer",
+      "stoichiometryControl": "Low-to-moderate — governed by passive CPS encapsulation efficiency (typically 20–60% depending on CPS MW/viscosity and charge) and Ni-NTA lipid mole fraction on the outer leaflet",
+      "reducingEndConstraint": "None — polysaccharides are entrapped completely intact and unmodified, eliminating any dependence on reducing-end sugar identity or vicinal diol cleavage",
+      "compatibleWithGlucoseReducingEnd": true,
+      "phSensitivity": "Minimal — entire thin-film hydration, extrusion, and Ni-NTA protein attachment take place in neutral PBS (pH 7.0–7.4), completely preserving labile O-acetyl, pyruvate, and phosphate substituents across all CPS serotypes",
+      "diagramKey": "leps-liposome"
+    },
+    "citationMetrics": {
+      "seminalCitations": 32,
+      "glycoconjugateLandmarkCitations": 32,
+      "glycoconjugateCorpusCount": 6,
+      "corpusQuery": "title_and_abstract.search:(\"liposomal encapsulation of polysaccharides\" OR (\"LEPS\" AND polysaccharide AND vaccine))",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "Comprehensive vaccine design for commensal disease progression",
+        "authors": "Charles H. Jones, Guojian Zhang, Roozbeh Nayerhoda, ... Blaine A. Pfeifer",
+        "journal": "Science Advances",
+        "year": 2017,
+        "doi": "10.1126/sciadv.1701797",
+        "pmid": "29057325",
+        "openalexId": "W2766920391",
+        "openalexUrl": "https://openalex.org/W2766920391",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29057325/",
+        "citedByCount": 32,
+        "isRetracted": false,
+        "note": "Original LEPS study demonstrating comprehensive pneumococcal vaccination via liposomal CPS encapsulation plus surface-displayed virulence proteins (also the landmark glycoconjugate paper)."
+      },
+      {
+        "role": "protocol",
+        "title": "Engineering a Next-Generation Glycoconjugate-Like Streptococcus pneumoniae Vaccine",
+        "authors": "Andrew B. Hill, Marie Beitelshees, Roozbeh Nayerhoda, Blaine A. Pfeifer, Charles H. Jones",
+        "journal": "ACS Infectious Diseases",
+        "year": 2018,
+        "doi": "10.1021/acsinfecdis.8b00100",
+        "pmid": "30180541",
+        "openalexId": "W2891982289",
+        "openalexUrl": "https://openalex.org/W2891982289",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30180541/",
+        "citedByCount": 21,
+        "isRetracted": false,
+        "note": "Next-generation glycoconjugate-like LEPS vaccine engineering comparing CRM197 surface display with classical PCVs."
+      },
+      {
+        "role": "protocol",
+        "title": "Extended Polysaccharide Analysis within the Liposomal Encapsulation of Polysaccharides System",
+        "authors": "Roozbeh Nayerhoda, Dongwon Park, Charles H. Jones, Elsa N. Bou Ghanem, Blaine A. Pfeifer",
+        "journal": "Materials",
+        "year": 2020,
+        "doi": "10.3390/ma13153320",
+        "pmid": "32722578",
+        "openalexId": "W3043860716",
+        "openalexUrl": "https://openalex.org/W3043860716",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32722578/",
+        "citedByCount": 3,
+        "isRetracted": false,
+        "note": "Analytical methods for extended CPS quantification, stability, and retention inside LEPS liposomal carriers."
+      },
+      {
+        "role": "protocol",
+        "title": "Liposomal Encapsulation of Polysaccharides (LEPS) as an Effective Vaccine Strategy to Protect Aged Hosts Against S. pneumoniae Infection",
+        "authors": "Manmeet Bhalla, Roozbeh Nayerhoda, Essi Y. I. Tchalla, ... Elsa N. Bou Ghanem",
+        "journal": "Frontiers in Aging",
+        "year": 2021,
+        "doi": "10.3389/fragi.2021.798868",
+        "pmid": "35291600",
+        "openalexId": "W4225516613",
+        "openalexUrl": "https://openalex.org/W4225516613",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35291600/",
+        "citedByCount": 8,
+        "isRetracted": false,
+        "note": "Preclinical aged-host efficacy showing LEPS protection against Streptococcus pneumoniae challenge in older mice."
+      }
+    ],
+    "protocol": {
+      "overview": "Preparation of LEPS particles by thin-film hydration with unmodified <em>Streptococcus pneumoniae</em> CPS, polycarbonate extrusion/sizing, removal of unencapsulated CPS, and ambient-temperature surface attachment of His-tagged CRM197 (or pneumococcal protein antigens) via DOGS-NTA-Ni chelation.",
+      "scale": "1–20 mg total lipid/CPS formulation (lab/preclinical scale; amenable to microfluidic scalable production)",
+      "duration": "1–2 days including lipid film drying, hydration, extrusion, dialysis, and protein attachment",
+      "materials": [
+        "Phospholipids: 1,2-dioleoyl-<em>sn</em>-glycero-3-phosphocholine (DOPC), cholesterol, 1,2-dioleoyl-<em>sn</em>-glycero-3-[(N-(5-amino-1-carboxypentyl)iminodiacetic acid)succinyl] nickel salt (DOGS-NTA-Ni), and optional MPLA adjuvant lipid",
+        "Unmodified purified bacterial CPS (e.g., <em>Streptococcus pneumoniae</em> serotypes 3, 4, 14, 19F, etc.)",
+        "Purified recombinant 6xHis-tagged carrier protein (CRM197) or conserved pneumococcal virulence proteins (e.g., PspA, GlpO)",
+        "Sterile PBS (pH 7.4), 100–400 nm polycarbonate extrusion membranes, and mini-extruder",
+        "300 kDa–1,000 kDa MWCO dialysis membranes or tangential flow filtration (TFF) units"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Thin Lipid Film Formation",
+          "details": "Dissolve DOPC, cholesterol, DOGS-NTA-Ni (typically 5–10 mol%), and optional trace MPLA in chloroform in a round-bottom flask. Evaporate solvent under reduced pressure and dry thoroughly under high vacuum to produce a uniform solvent-free thin lipid film.",
+          "conditions": "Rotary evaporation at 35–40 °C, followed by high vacuum overnight (12–16 h)"
+        },
+        {
+          "step": 2,
+          "title": "Hydration with Unmodified CPS Solution",
+          "details": "Hydrate the dried lipid film directly with an aqueous solution of unmodified, full-length CPS in PBS (neutral pH 7.4). Vortex intermittently and optionally apply freeze–thaw cycles to boost aqueous encapsulation efficiency without shearing or chemically altering the glycan or its <em>O</em>-acetyl groups.",
+          "conditions": "PBS, pH 7.4, 45 °C (above lipid Tm), 30–60 min hydration + 3–5 liquid N2/45 °C freeze–thaw cycles"
+        },
+        {
+          "step": 3,
+          "title": "Liposome Extrusion and Removal of Free CPS",
+          "details": "Extrude the multilamellar suspension repeatedly through 200 nm (or 400 nm) polycarbonate membranes to produce uniform vesicles. Remove unencapsulated external CPS by dialysis, SEC, or TFF against PBS.",
+          "conditions": "11–21 passes through extruder at RT–45 °C; dialysis/TFF with 300 kDa–1 MDa MWCO at 4 °C"
+        },
+        {
+          "step": 4,
+          "title": "Surface Attachment of His-Tagged Carrier Proteins",
+          "details": "Add purified 6xHis-tagged CRM197 (or pneumococcal virulence proteins such as PspA/GlpO) directly to the CPS-loaded liposomes containing surface-exposed DOGS-NTA-Ni lipids. Incubate gently to allow chelation-driven exterior display; remove unbound protein by SEC or ultracentrifugation.",
+          "conditions": "PBS, pH 7.4 (no EDTA or imidazole), 4 °C or 22 °C, 1–2 h gentle mixing"
+        }
+      ],
+      "purification": [
+        "High-MWCO dialysis (300 kDa–1 MDa) or TFF to separate unencapsulated high-MW CPS from liposomes",
+        "Preparative SEC (Sepharose CL-4B) or ultracentrifugation to remove unbound His-tagged carrier protein",
+        "0.22–0.45 μm sterile filtration (monitor vesicle loss carefully for >200 nm formulations)"
+      ],
+      "characterization": [
+        "DLS / zeta potential / cryo-TEM to determine vesicle diameter (150–300 nm), polydispersity index, and structural integrity",
+        "Phenol-sulfuric acid / anthrone or HPAEC-PAD assay (post-Triton X-100 lysis) to quantify encapsulated CPS concentration and encapsulation efficiency",
+        "BCA / fluorescence assay to confirm surface-bound protein loading and rule out premature protein dissociation",
+        "1H NMR of extracted CPS confirming complete preservation of native <em>O</em>-acetyl and pyruvate groups"
+      ],
+      "criticalControls": [
+        "Empty liposomes + surface protein (no CPS) and CPS-loaded liposomes (no protein) controls to verify T-dependent class-switching requires co-encapsulated/co-displayed cargo",
+        "In vitro serum stability / nickel-leaching assay (competitive histidine/EDTA challenge) measuring protein shedding from DOGS-NTA-Ni",
+        "Physical mixture control of free CPS + free CRM197 + blank liposomes to rule out nonspecific adjuvant effects",
+        "Residual nickel ion quantification and long-term liposome leakage monitoring during 4 °C storage"
+      ]
+    },
+    "pros": [
+      "Zero covalent carbohydrate chemistry — completely preserves native CPS molecular weight, conformation, and labile O-acetyl substituents",
+      "Universally compatible with every reducing-end sugar including Streptococcus pneumoniae glucose reducing-end CPS",
+      "Rapid modular expansion to high valency and ability to co-display conserved virulence proteins alongside CRM197",
+      "Demonstrated protective immunity against S. pneumoniae in both adult and aged mouse models"
+    ],
+    "cons": [
+      "Strictly preclinical with a very small independent literature footprint (most published data originate from a single originating lab/spin-out)",
+      "Non-covalent Ni-NTA–His6 protein tethering raises concerns about in vivo shedding in serum (abundant free histidine/metals), nickel toxicity, and regulatory acceptability",
+      "Passive encapsulation of large viscous CPS chains suffers variable encapsulation efficiency and potential leakage over shelf life",
+      "Independent validation demonstrating equivalence or superiority to covalent PCV20/PCV21/VAX-24 in non-human primates or humans is lacking"
+    ],
+    "caveats": "LEPS represents an intriguing chemistry-free co-delivery hypothesis, but it remains Tier 4 due to limited independent replication (corpus count of 6 in targeted OpenAlex search) and the absence of non-human primate or human clinical data. Regulators scrutinize non-covalent DOGS-NTA-Ni–His6 anchoring closely because serum amino acids (especially histidine) and divalent cations can displace His-tagged proteins in vivo, breaking the physical link required for linked-recognition T-cell help—potentially collapsing responses back to T-independent IgM. Next-generation covalent lipid-maleimide protein anchors may be necessary to resolve in vivo shedding before clinical entry."
+  },
+  {
+    "id": "ribosomal-incorporation-gce-fit",
+    "name": "Direct Ribosomal Incorporation of Glycosylated Amino Acids (GCE & Flexizyme/FIT Cell-Free Translation)",
+    "shortName": "Ribosomal GCE / Flexizyme-FIT",
+    "categoryId": "modular-frontier",
+    "categoryLabel": "Modular, Nanoparticle & Frontier Platforms",
+    "tier": 4,
+    "tierLabel": "Tier 4: Emerging, Early Proof-of-Concept & Contested",
+    "clinicalStatus": "Early discovery / foundational proof-of-concept (2004 in vivo GCE claim RETRACTED in 2009; modern cell-free Flexizyme/FIT cyclic glycopeptide translation & mRNA display emerging in 2017–2026, not yet near clinic)",
+    "yearInvented": 2004,
+    "glycoconjugateYear": 2026,
+    "inventors": [
+      {
+        "name": "Peter G. Schultz",
+        "affiliation": "The Scripps Research Institute",
+        "year": 2004,
+        "contribution": "Led the 2004 <em>Science</em> report claiming in vivo amber-suppression incorporation of β-GlcNAc-Ser in <em>Escherichia coli</em> (RETRACTED in 2009 due to non-reproducibility)."
+      },
+      {
+        "name": "Chi-Huey Wong",
+        "affiliation": "The Scripps Research Institute",
+        "year": 2004,
+        "contribution": "Co-led the retracted 2004 <em>Science</em> study on direct genetic code expansion with glycosylated amino acids."
+      },
+      {
+        "name": "Hiroaki Suga",
+        "affiliation": "The University of Tokyo",
+        "year": 2006,
+        "contribution": "Invented flexizymes (artificial ribozymes for tRNA acylation) and the reconstituted FIT (Flexible In-vitro Translation) system enabling cell-free genetic code reprogramming, later adapted for linker-free carbohydrate incorporation (2017)."
+      },
+      {
+        "name": "Seino A. K. Jongkees",
+        "affiliation": "The University of Tokyo / Utrecht University",
+        "year": 2017,
+        "contribution": "Demonstrated linker-free post-translational carbohydrate installation into FIT-translated macrocyclic peptides via cysteine-to-dehydroalanine elimination and thiol-sugar conjugate addition."
+      },
+      {
+        "name": "Richard J. Payne",
+        "affiliation": "The University of Sydney",
+        "year": 2026,
+        "contribution": "Led the 2026 <em>J. Am. Chem. Soc.</em> breakthrough achieving direct ribosomal incorporation of glycosyl-dipeptides via flexizyme-mediated AUG initiation codon reprogramming coupled to mRNA display selection of cyclic glycopeptides."
+      }
+    ],
+    "summary": "Direct ribosomal incorporation of intact glycosylated amino acids is the ultimate bottom-up vision for defined glycoproteins—bypassing post-translational transferases entirely—but its history carries a critical cautionary lesson. In 2004, <strong>Zhiwen Zhang</strong>, <strong>Chi-Huey Wong</strong>, <strong>Peter G. Schultz</strong>, and colleagues published a landmark <em>Science</em> paper claiming in vivo amber-codon incorporation of a β-GlcNAc-serine amino acid in <em>Escherichia coli</em> via an evolved orthogonal tRNA/synthetase pair; that paper was formally <strong>RETRACTED in November 2009</strong> after neither the authors nor independent groups could reproduce the results. By contrast, cell-free genetic code reprogramming using the <strong>Hiroaki Suga</strong> laboratory's flexizyme ribozymes (2006) and FIT system avoids in vivo aminoacyl-tRNA synthetase bottlenecks and cellular membrane barriers. Building on linker-free post-translational carbohydrate installation into FIT-translated peptides (<strong>Seino A. K. Jongkees</strong>, <strong>Shiori Umemoto</strong>, and <strong>Hiroaki Suga</strong>, 2017), <strong>Jason Johansen-Leete</strong>, <strong>Richard J. Payne</strong>, and colleagues (2026) achieved bona fide direct ribosomal incorporation of glycosyl-dipeptides via flexizyme-mediated initiation codon reprogramming coupled with mRNA display to discover α-L-fucosylated and β-D-GalNAc cyclic glycopeptides.",
+    "mechanism": {
+      "linkageType": "Direct ribosomal peptide-bond formation incorporating a pre-glycosylated amino acid (or glycosyl-dipeptide) charged onto initiator tRNA (fMet-codon AUG reprogramming) in cell-free FIT translation; orthogonal alternative: post-translational Cys → dehydroalanine (Dha) → thiol-sugar thioether",
+      "reactiveGroups": "Flexizyme-catalyzed acyl transfer of a 3,5-dinitrobenzyl (DBE) or cyanomethyl (CME) ester–activated glycosyl-dipeptide onto initiator tRNA^fMet_CAU (reprogrammed AUG codon), forming native O-glycosidic peptide linkages inside the peptide exit tunnel; historical retracted 2004 claim proposed an evolved M. jannaschii TyrRS/tRNA^CUA pair",
+      "stoichiometryControl": "Absolute (1:1 single-site genetic encoding at the initiating AUG codon in current validated systems; multi-site elongation with bulky glycans remains severely constrained by EF-Tu and ribosome exit-tunnel sterics)",
+      "reducingEndConstraint": "None in the sugar-recognition sense because the glycosidic bond (e.g., α-L-Fuc, β-D-GalNAc, O-GlcNAc) is pre-formed chemically on the amino acid/dipeptide prior to translation — however, total glycan SIZE is sharply restricted (monosaccharides and small glycans pass initiation; large bacterial CPS polysaccharides cannot traverse the ribosomal tunnel)",
+      "compatibleWithGlucoseReducingEnd": "conditional",
+      "phSensitivity": "Very mild — flexizyme acylation (pH 7.5, 0 °C) and cell-free PURE/FIT translation (pH 7.2–7.6, 37 °C) operate under gentle physiological conditions that fully preserve O-acetyl esters and acid/base-labile glycosidic bonds (including fucosyl and sialyl linkages)",
+      "diagramKey": "ribosomal-gce"
+    },
+    "citationMetrics": {
+      "seminalCitations": 170,
+      "glycoconjugateLandmarkCitations": 4,
+      "glycoconjugateCorpusCount": 24,
+      "corpusQuery": "title_and_abstract.search:((flexizyme OR \"genetic code reprogramming\" OR \"genetic code expansion\" OR \"ribosomal incorporation\") AND (glycopeptide OR glycoprotein OR glycosyl OR glycosylated OR carbohydrate))",
+      "retrievedDate": "2026-12-25",
+      "source": "OpenAlex"
+    },
+    "papers": [
+      {
+        "role": "seminal",
+        "title": "A New Strategy for the Synthesis of Glycoproteins",
+        "authors": "Zhiwen Zhang, Jeffrey C. Gildersleeve, Yuying Yang, ... Peter G. Schultz",
+        "journal": "Science",
+        "year": 2004,
+        "doi": "10.1126/science.1089509",
+        "pmid": "14726590",
+        "openalexId": "W2055504740",
+        "openalexUrl": "https://openalex.org/W2055504740",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/14726590/",
+        "citedByCount": 170,
+        "isRetracted": true,
+        "note": "RETRACTED (Nov 2009) — Historical claim of in vivo amber-suppression incorporation of β-GlcNAc-Ser in E. coli; verified isRetracted=true in OpenAlex and PubMed."
+      },
+      {
+        "role": "retraction_note",
+        "title": "Retraction",
+        "authors": "Zhiwen Zhang, Jeffrey C. Gildersleeve, Yuying Yang, ... Peter G. Schultz",
+        "journal": "Science",
+        "year": 2009,
+        "doi": "10.1126/science.326.5957.1187-a",
+        "pmid": "19965450",
+        "openalexId": "W4238807903",
+        "openalexUrl": "https://openalex.org/W4238807903",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19965450/",
+        "citedByCount": 16,
+        "isRetracted": false,
+        "note": "Official Science retraction notice (Vol. 326, p. 1187, Nov 27, 2009) retracting Zhang et al. (2004, doi:10.1126/science.1089509) due to inability to reproduce results."
+      },
+      {
+        "role": "protocol",
+        "title": "A highly flexible tRNA acylation method for non-natural polypeptide synthesis",
+        "authors": "Hiroshi Murakami, Atsushi Ohta, Hiroshi Ashigai, Hiroaki Suga",
+        "journal": "Nature Methods",
+        "year": 2006,
+        "doi": "10.1038/nmeth877",
+        "pmid": "16628205",
+        "openalexId": "W2015887575",
+        "openalexUrl": "https://openalex.org/W2015887575",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16628205/",
+        "citedByCount": 529,
+        "isRetracted": false,
+        "note": "Foundational Flexizyme ribozyme tRNA acylation method enabling cell-free genetic code reprogramming (FIT system)."
+      },
+      {
+        "role": "protocol",
+        "title": "Linker-free incorporation of carbohydrates into in vitro displayed macrocyclic peptides",
+        "authors": "Seino A. K. Jongkees, Shiori Umemoto, Hiroaki Suga",
+        "journal": "Chemical Science",
+        "year": 2017,
+        "doi": "10.1039/c6sc04381j",
+        "pmid": "28572907",
+        "openalexId": "W2537828836",
+        "openalexUrl": "https://openalex.org/W2537828836",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28572907/",
+        "citedByCount": 31,
+        "isRetracted": false,
+        "note": "Linker-free post-translational carbohydrate installation into FIT-translated macrocyclic peptides via dehydroalanine and thiol sugars."
+      },
+      {
+        "role": "glycoconjugate_landmark",
+        "title": "Ribosomal Translation and Display Selection of Cyclic Glycopeptides through Genetic Reprogramming",
+        "authors": "Jason Johansen-Leete, Yichen Zhong, Beiyuan Cui, ... Richard J. Payne",
+        "journal": "Journal of the American Chemical Society",
+        "year": 2026,
+        "doi": "10.1021/jacs.5c22682",
+        "pmid": "41779940",
+        "openalexId": "W7133520838",
+        "openalexUrl": "https://openalex.org/W7133520838",
+        "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41779940/",
+        "citedByCount": 4,
+        "isRetracted": false,
+        "note": "Verified direct ribosomal incorporation of glycosyl-dipeptides via flexizyme initiation codon reprogramming coupled with mRNA display (RaPID) selection of α-L-fucosylated and β-D-GalNAc cyclic glycopeptides."
+      }
+    ],
+    "protocol": {
+      "overview": "Cell-free ribosomal synthesis of site-specifically glycosylated macrocyclic peptides via flexizyme-mediated initiation codon (AUG) reprogramming inside a methionine-deficient FIT (reconstituted <em>Escherichia coli</em>) translation system—using an activated glycosyl-dipeptide ester (e.g., α-L-fucosyl- or β-D-GalNAc-containing dipeptide) rather than an unverified in vivo amber-suppression synthetase.",
+      "scale": "Analytical / discovery scale (5–100 μL translation reactions producing picomole-to-nanomole peptide libraries for mRNA display; NOT a bulk vaccine manufacturing scale)",
+      "duration": "1–2 h flexizyme tRNA acylation + 30–60 min cell-free translation + MALDI-TOF MS verification (preceded by chemical synthesis of activated glycosyl-dipeptide ester)",
+      "materials": [
+        "Chemically synthesized activated glycosyl-dipeptide ester (e.g., 3,5-dinitrobenzyl ester [DBE] or 4-chlorobenzyl thioester [CBT] carrying α-L-Fuc-Thr, β-D-GalNAc-Ser, or O-GlcNAc-Ser, with intact free hydroxyls or protected as validated)",
+        "In vitro-transcribed flexizyme ribozyme (eFx or dFx) and initiator tRNA^fMet_CAU (minus fMet)",
+        "Methionine-free reconstituted FIT / PURE cell-free translation mixture (<em>Escherichia coli</em> ribosomes, initiation/elongation factors, tRNA mix, energy regeneration system)",
+        "Synthetic DNA/mRNA template starting with AUG (reprogrammed to glycosyl-dipeptide) and terminating with a downstream Cys for spontaneous/chloroacetamide macrocyclization",
+        "MALDI-TOF MS (CHCA matrix), ZipTip C18 desalting tips, and optional puromycin-linker mRNA display reagents"
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "title": "Synthesis & Activation of Glycosyl-Dipeptide Donor",
+          "details": "Synthesize the target <em>O</em>-glycosylated amino acid (or <em>N</em>-acyl glycosyl-dipeptide, which dramatically boosts initiator-tRNA accommodation and translation yield compared to bulky monosaccharide amino acids) bearing a leaving group recognized by eFx (CME) or dFx (DBE) flexizyme. Confirm complete purity and intact anomeric stereochemistry by NMR and HRMS.",
+          "conditions": "Anhydrous organic synthesis; store lyophilized activated ester aliquots at −80 °C to prevent spontaneous hydrolysis"
+        },
+        {
+          "step": 2,
+          "title": "Flexizyme-Catalyzed Initiator tRNA Acylation",
+          "details": "Anneal flexizyme (dFx or eFx) with initiator tRNA^fMet_CAU, add MgCl2, and react with the activated glycosyl-dipeptide ester (in DMSO co-solvent) on ice. Ethanol-precipitate the charged glycosyl-dipeptidyl-tRNA^fMet_CAU cleanly and remove excess unacylated ester. Verify acylation efficiency by acidic PAGE or MALDI-TOF MS.",
+          "conditions": "50 mM HEPES-KOH (pH 7.5), 600 mM MgCl2, 20% DMSO, 0 °C (on ice), 2–12 h depending on substrate bulk"
+        },
+        {
+          "step": 3,
+          "title": "Cell-Free Translation in Methionine-Free FIT System",
+          "details": "Add the purified glycosyl-dipeptidyl-tRNA^fMet_CAU (25–50 μM) directly into a reconstituted FIT reaction lacking methionine (preventing competing fMet initiation) and supplemented with the mRNA template. Translation initiates cleanly with the intact glycosylated building block at the peptide N-terminus and elongates with natural amino acids.",
+          "conditions": "pH 7.2–7.6, 37 °C, 30–60 min; optional mRNA-puromycin fusion for RaPID display selection"
+        },
+        {
+          "step": 4,
+          "title": "MS Confirmation & Optional Macrocyclization / Display Selection",
+          "details": "Desalt the crude translation product with C18 ZipTips and acquire high-resolution MALDI-TOF MS confirming the exact calculated mass of the intact glycosylated peptide (and checking for zero deglycosylation or competing fMet-initiated byproduct). For cyclic libraries, incorporate an N-terminal chloroacetyl handle on the initiating glycosyl-dipeptide to react spontaneously with a downstream Cys.",
+          "conditions": "CHCA matrix in 50% CH3CN / 0.1% TFA; linear/reflectron mode calibrated on internal peptide standards"
+        }
+      ],
+      "purification": [
+        "Ethanol precipitation with 0.3 M sodium acetate (pH 5.2) to isolate aminoacyl-tRNA away from free ester and DMSO",
+        "C18 ZipTip / micro-SPE desalting for analytical MALDI-TOF MS",
+        "Anti-FLAG / His-tag affinity beads or reverse-phase HPLC (for scaled-up peptide hits; mRNA display uses magnetic-bead target panning)"
+      ],
+      "characterization": [
+        "Acidic urea-PAGE shift or MALDI-TOF MS of flexizyme reaction verifying ≥20–60% acylation of initiator tRNA^fMet_CAU",
+        "High-resolution MALDI-TOF MS / LC-MS/MS of translated peptide confirming intact glycosidic bond, exact mass of the sugar moiety, and absence of unglycosylated readthrough/bypass products",
+        "Orthogonal lectin binding or target-receptor functional assay (e.g., P-selectin inhibition or ASGPR binding) confirming biological activity of the displayed glycan"
+      ],
+      "criticalControls": [
+        "Minus-aminoacyl-tRNA negative control (Met-free FIT without charged tRNA) to confirm zero background methionine/fMet contamination or spurious mass peaks",
+        "Unacylated/non-glycosylated peptide control (e.g., initiating with unmodified Ser/Thr or fMet) verifying that binding/function strictly requires the ribosomal glycan",
+        "LC-MS/MS fragmentation mapping — essential lesson from the retracted 2004 <em>Science</em> paper: intact MS alone can be confounded by endogenous modifications or co-eluting impurities; site-specific MS/MS plus independent reproducibility is mandatory",
+        "Chemical authentic-standard co-elution (SPPS-synthesized glycopeptide standard) verifying identical retention time and MS/MS spectrum"
+      ]
+    },
+    "pros": [
+      "Modern cell-free flexizyme/FIT reprogramming enables genuine, reproducible, single-site incorporation of chemically defined glycosyl-amino acids at physiological pH (preserving O-acetyl and fucosyl/sialyl bonds)",
+      "Pairs directly with mRNA display (RaPID) to generate and evolve trillion-member cyclic glycopeptide libraries against lectins, selectins, and glycan-binding receptors",
+      "Bypasses cellular membrane uptake barriers and aminoacyl-tRNA synthetase active-site editing limitations that plagued early in vivo GCE claims"
+    ],
+    "cons": [
+      "Historically compromised by the high-profile retraction of Zhang, Wong & Schultz (2004, Science; retracted 2009) — in vivo amber-suppression incorporation of intact glycosylated amino acids remains unvalidated in bacteria",
+      "Strictly limited to small sugars (monosaccharides / small glycosyl-dipeptides) and tiny peptide discovery scales (picomole–nanomole); cannot incorporate bacterial CPS polysaccharides or produce gram-scale vaccines",
+      "Ribosome exit-tunnel and EF-Tu steric constraints strongly restrict internal (elongation-site) incorporation of bulky glycosyl amino acids compared to AUG initiation reprogramming",
+      "Requires delicate chemical synthesis of activated glycosyl-dipeptide esters and specialized purified PURE/FIT translation extracts"
+    ],
+    "caveats": "IMPORTANT HISTORICAL & SCIENTIFIC DISTINCTION: <strong>Zhiwen Zhang</strong>, <strong>Chi-Huey Wong</strong>, and <strong>Peter G. Schultz</strong> (2004, <em>Science</em>, doi:10.1126/science.1089509; PMID 14726590; isRetracted: true in OpenAlex and PubMed) claimed in vivo amber-suppression incorporation of β-GlcNAc-Ser into proteins in <em>Escherichia coli</em>, but that paper was formally retracted on November 27, 2009 (<em>Science</em> 326:1187, doi:10.1126/science.326.5957.1187-a; PMID 19965450) because the authors and independent researchers could not reproduce the findings. Its 170 OpenAlex citations include both pre-retraction papers and post-retraction cautionary citations and must NOT be cited as validated evidence for in vivo ribosomal glycoprotein synthesis. By contrast, modern cell-free flexizyme/FIT genetic code reprogramming (<strong>Hiroaki Suga</strong>, 2006/2017; <strong>Jason Johansen-Leete</strong> and <strong>Richard J. Payne</strong>, 2026) bypasses evolved in vivo synthetases entirely, charges initiator tRNA directly with chemically verified glycosyl-dipeptides, and verifies incorporation via high-resolution MS and authentic chemical/functional controls. Even so, modern FIT ribosomal glycopeptide translation is strictly a discovery-scale platform for small sugars on peptides—not a replacement for chemical, chemoenzymatic, or PGCT conjugate vaccine production of polymeric bacterial polysaccharides."
+  }
+]

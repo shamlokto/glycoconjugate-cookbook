@@ -1,0 +1,7 @@
+.DS_Store
+tmp_bio/
+tmp_chem/
+tmp_frontier/
+__pycache__/
+*.pyc
+.env

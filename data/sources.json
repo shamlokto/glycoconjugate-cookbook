@@ -1,0 +1,3309 @@
+[
+  {
+    "title": "A Stepwise Huisgen Cycloaddition Process: Copper(I)-Catalyzed Regioselective “Ligation” of Azides and Terminal Alkynes",
+    "authors": "Vsevolod V. Rostovtsev, Luke G. Green, Valery V. Fokin, Karl Barry Sharpless",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2002,
+    "doi": "10.1002/1521-3773(20020715)41:14<2596::aid-anie2596>3.0.co;2-4",
+    "pmid": "12203546",
+    "openalexId": "W2145662716",
+    "openalexUrl": "https://openalex.org/W2145662716",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/12203546/",
+    "citedByCount": 14020,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "click-cuaac-spaac"
+    ],
+    "notes": [
+      "Canonical 2002 Sharpless/Fokin discovery of Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC)."
+    ]
+  },
+  {
+    "title": "Peptidotriazoles on Solid Phase: [1,2,3]-Triazoles by Regiospecific Copper(I)-Catalyzed 1,3-Dipolar Cycloadditions of Terminal Alkynes to Azides",
+    "authors": "Christian Wenzel Tornøe, Caspar Elo Christensen, Morten Meldal",
+    "journal": "The Journal of Organic Chemistry",
+    "year": 2002,
+    "doi": "10.1021/jo011148j",
+    "pmid": "11975567",
+    "openalexId": "W1968652549",
+    "openalexUrl": "https://openalex.org/W1968652549",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/11975567/",
+    "citedByCount": 10163,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "click-cuaac-spaac"
+    ],
+    "notes": [
+      "Independent 2002 Meldal discovery of Cu(I)-catalyzed 1,2,3-triazole click ligation on solid-phase peptides."
+    ]
+  },
+  {
+    "title": "Synthesis of Proteins by Native Chemical Ligation",
+    "authors": "Philip E. Dawson, Tom W. Muir, Ian Clark‐Lewis, Stephen B. H. Kent",
+    "journal": "Science",
+    "year": 1994,
+    "doi": "10.1126/science.7973629",
+    "pmid": "7973629",
+    "openalexId": "W4213262935",
+    "openalexUrl": "https://openalex.org/W4213262935",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/7973629/",
+    "citedByCount": 4810,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "ncl-epl"
+    ],
+    "notes": [
+      "Iconic 1994 <em>Science</em> paper inventing Native Chemical Ligation (NCL) of unprotected peptide segments."
+    ]
+  },
+  {
+    "title": "A Strain-Promoted [3 + 2] Azide−Alkyne Cycloaddition for Covalent Modification of Biomolecules in Living Systems",
+    "authors": "Nicholas J. Agard, Jennifer A. Prescher, Carolyn Ruth Bertozzi",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2004,
+    "doi": "10.1021/ja044996f",
+    "pmid": "15547999",
+    "openalexId": "W1968222033",
+    "openalexUrl": "https://openalex.org/W1968222033",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15547999/",
+    "citedByCount": 3812,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "click-cuaac-spaac"
+    ],
+    "notes": [
+      "Foundational 2004 Bertozzi paper inventing copper-free strain-promoted azide-alkyne cycloaddition (SPAAC)."
+    ]
+  },
+  {
+    "title": "Chemical Coupling of Peptides and Proteins to Polysaccharides by Means of Cyanogen Halides",
+    "authors": "Rolf Axén, Jerker O. Porath, Sverker Ernback",
+    "journal": "Nature",
+    "year": 1967,
+    "doi": "10.1038/2141302a0",
+    "pmid": "6056841",
+    "openalexId": "W2080779467",
+    "openalexUrl": "https://openalex.org/W2080779467",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/6056841/",
+    "citedByCount": 2191,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "cnbr-adh"
+    ],
+    "notes": [
+      "Foundational 1967 <em>Nature</em> paper describing CNBr activation of polysaccharides for covalent coupling of peptides and proteins."
+    ]
+  },
+  {
+    "title": "Tetrazine Ligation: Fast Bioconjugation Based on Inverse-Electron-Demand Diels−Alder Reactivity",
+    "authors": "Melissa L. Blackman, Maksim Royzen, Joseph M. Fox",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2008,
+    "doi": "10.1021/ja8053805",
+    "pmid": "18798613",
+    "openalexId": "W2062524026",
+    "openalexUrl": "https://openalex.org/W2062524026",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/18798613/",
+    "citedByCount": 2089,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "iedda"
+    ],
+    "notes": [
+      "Foundational 2008 <em>J. Am. Chem. Soc.</em> invention of ultra-fast, catalyst-free tetrazine-TCO IEDDA bioorthogonal ligation."
+    ]
+  },
+  {
+    "title": "A New Method of Forming Peptide Bonds",
+    "authors": "John Clark Sheehan, George P. Hess",
+    "journal": "Journal of the American Chemical Society",
+    "year": 1955,
+    "doi": "10.1021/ja01609a099",
+    "pmid": null,
+    "openalexId": "W1986094359",
+    "openalexUrl": "https://openalex.org/W1986094359",
+    "pubmedUrl": null,
+    "citedByCount": 1732,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "carbodiimide-edc"
+    ],
+    "notes": [
+      "Classic 1955 <em>J. Am. Chem. Soc.</em> discovery of carbodiimide-mediated amide bond formation."
+    ]
+  },
+  {
+    "title": "Expressed protein ligation: A general method for protein engineering",
+    "authors": "Tom W. Muir, Dolan Sondhi, Philip A. Cole",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 1998,
+    "doi": "10.1073/pnas.95.12.6705",
+    "pmid": "9618476",
+    "openalexId": "W2076845200",
+    "openalexUrl": "https://openalex.org/W2076845200",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/9618476/",
+    "citedByCount": 1384,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "ncl-epl"
+    ],
+    "notes": [
+      "Foundational 1998 <em>PNAS</em> paper establishing Expressed Protein Ligation (EPL) using recombinant intein-derived thioesters."
+    ]
+  },
+  {
+    "title": "Enhancement by N-hydroxysulfosuccinimide of water-soluble carbodiimide-mediated coupling reactions",
+    "authors": "James V. Staros, Rick W. Wright, Deborah M. Swingle",
+    "journal": "Analytical Biochemistry",
+    "year": 1986,
+    "doi": "10.1016/0003-2697(86)90176-4",
+    "pmid": "3740412",
+    "openalexId": "W2071764404",
+    "openalexUrl": "https://openalex.org/W2071764404",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/3740412/",
+    "citedByCount": 1091,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "carbodiimide-edc"
+    ],
+    "notes": [
+      "Introduction of Sulfo-NHS co-activation to stabilize EDC intermediates and dramatically increase aqueous bioconjugation yields."
+    ]
+  },
+  {
+    "title": "Automated Solid-Phase Synthesis of Oligosaccharides",
+    "authors": "Obadiah J. Plante, Emma R. Palmacci, Peter H. Seeberger",
+    "journal": "Science",
+    "year": 2001,
+    "doi": "10.1126/science.1057324",
+    "pmid": "11222853",
+    "openalexId": "W2035669154",
+    "openalexUrl": "https://openalex.org/W2035669154",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/11222853/",
+    "citedByCount": 1056,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "synthetic-oligosaccharide-aga"
+    ],
+    "notes": [
+      "First demonstration of automated solid-phase oligosaccharide synthesis (AGA) on a polymer support."
+    ]
+  },
+  {
+    "title": "A Method for the Quantitative Modification and Estimation of Carboxylic Acid Groups in Proteins",
+    "authors": "D. G. Hoare, Daniel E. Koshland",
+    "journal": "Journal of Biological Chemistry",
+    "year": 1967,
+    "doi": "10.1016/s0021-9258(18)95981-8",
+    "pmid": "6026234",
+    "openalexId": "W1576127641",
+    "openalexUrl": "https://openalex.org/W1576127641",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/6026234/",
+    "citedByCount": 1020,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "carbodiimide-edc"
+    ],
+    "notes": [
+      "Foundational aqueous water-soluble carbodiimide modification of protein carboxyl groups."
+    ]
+  },
+  {
+    "title": "N-Linked Glycosylation in Campylobacter jejuni and Its Functional Transfer into E. coli",
+    "authors": "Michael Wacker, Dennis Linton, Paul G. Hitchen, Mihai Nita Lazar, Stuart M. Haslam, Simon J. North, Maria Panico, Howard R. Morris, et al.",
+    "journal": "Science",
+    "year": 2002,
+    "doi": "10.1126/science.298.5599.1790",
+    "pmid": "12459590",
+    "openalexId": "W2161171034",
+    "openalexUrl": "https://openalex.org/W2161171034",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/12459590/",
+    "citedByCount": 934,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "First functional transfer of the <em>Campylobacter jejuni</em> <em>pgl</em> N-glycosylation locus into <em>Escherichia coli</em>."
+    ]
+  },
+  {
+    "title": "Chemical Modification of Proteins at Cysteine: Opportunities in Chemistry and Biology",
+    "authors": "Justin M. Chalker, Gonçalo J. L. Bernardes, Yuya A. Lin, Benjamin G. Davis",
+    "journal": "Chemistry - An Asian Journal",
+    "year": 2009,
+    "doi": "10.1002/asia.200800427",
+    "pmid": "19235822",
+    "openalexId": "W1963683058",
+    "openalexUrl": "https://openalex.org/W1963683058",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19235822/",
+    "citedByCount": 794,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "cysteine-dha"
+    ],
+    "notes": [
+      "Highly cited comprehensive review of cysteine-selective protein modification strategies including Dha, disulfides, and thioethers."
+    ]
+  },
+  {
+    "title": "Site-Specific Antibody-Drug Conjugates: The Nexus of Bioorthogonal Chemistry, Protein Engineering, and Drug Development",
+    "authors": "Paresh Agarwal, Carolyn Ruth Bertozzi",
+    "journal": "Bioconjugate Chemistry",
+    "year": 2014,
+    "doi": "10.1021/bc5004982",
+    "pmid": "25494884",
+    "openalexId": "W1984111577",
+    "openalexUrl": "https://openalex.org/W1984111577",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/25494884/",
+    "citedByCount": 700,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "fge-aldehyde-tag-hips"
+    ],
+    "notes": [
+      "Authoritative 2015 review detailing translation of FGE/HIPS and bioorthogonal chemistries into site-specific antibody-drug conjugates."
+    ]
+  },
+  {
+    "title": "Preparation, characterization, and immunogenicity of Haemophilus influenzae type b polysaccharide-protein conjugates.",
+    "authors": "Rachel Schneerson, O Barrera, A Sutton, John B. Robbins",
+    "journal": "The Journal of Experimental Medicine",
+    "year": 1980,
+    "doi": "10.1084/jem.152.2.361",
+    "pmid": "6967514",
+    "openalexId": "W2169253475",
+    "openalexUrl": "https://openalex.org/W2169253475",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/6967514/",
+    "citedByCount": 693,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "cnbr-adh"
+    ],
+    "notes": [
+      "Landmark NIH study establishing CNBr + ADH-mediated <em>Haemophilus influenzae</em> type b conjugate vaccines capable of inducing T-cell-dependent immunity."
+    ]
+  },
+  {
+    "title": "A general strategy for the evolution of bond-forming enzymes using yeast display",
+    "authors": "Irwin Chen, Brent M. Dorr, David R. Liu",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2011,
+    "doi": "10.1073/pnas.1101046108",
+    "pmid": "21697512",
+    "openalexId": "W2075601360",
+    "openalexUrl": "https://openalex.org/W2075601360",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/21697512/",
+    "citedByCount": 654,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "sortase-a-transpeptidation"
+    ],
+    "notes": [
+      "Yeast-display directed evolution of hyperactive SrtA5* (eSrtA), dramatically accelerating transpeptidation kinetics."
+    ]
+  },
+  {
+    "title": "Sortase-Mediated Protein Ligation: A New Method for Protein Engineering",
+    "authors": "Hongyuan Mao, Scott A. Hart, Amy Schink, Brian A. Pollok",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2004,
+    "doi": "10.1021/ja039915e",
+    "pmid": "14995162",
+    "openalexId": "W2031448311",
+    "openalexUrl": "https://openalex.org/W2031448311",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/14995162/",
+    "citedByCount": 615,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "sortase-a-transpeptidation"
+    ],
+    "notes": [
+      "Seminal introduction of <em>Staphylococcus aureus</em> sortase A-mediated protein ligation (sortagging)."
+    ]
+  },
+  {
+    "title": "Humanization of Yeast to Produce Complex Terminally Sialylated Glycoproteins",
+    "authors": "Stephen R. Hamilton, Robert C. Davidson, Natarajan Sethuraman, Juergen H. Nett, Youwei Jiang, Sandra E. Rios, Piotr Bobrowicz, Terrance A. Stadheim, et al.",
+    "journal": "Science",
+    "year": 2006,
+    "doi": "10.1126/science.1130256",
+    "pmid": "16960007",
+    "openalexId": "W2107632694",
+    "openalexUrl": "https://openalex.org/W2107632694",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16960007/",
+    "citedByCount": 591,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "eukaryotic-host-glycoengineering"
+    ],
+    "notes": [
+      "First production of fully humanized, terminally sialylated complex glycoproteins (functional erythropoietin) in engineered <em>Pichia pastoris</em>."
+    ]
+  },
+  {
+    "title": "Nucleophilic Catalysis of Oxime Ligation",
+    "authors": "Anouk Dirksen, Tilman Mathias Hackeng, Philip E. Dawson",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2006,
+    "doi": "10.1002/anie.200602877",
+    "pmid": "17051631",
+    "openalexId": "W2158381930",
+    "openalexUrl": "https://openalex.org/W2158381930",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17051631/",
+    "citedByCount": 590,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "oxime-hydrazone"
+    ],
+    "notes": [
+      "Breakthrough discovery of aniline nucleophilic catalysis accelerating oxime and hydrazone ligations up to ~400-fold at mild pH."
+    ]
+  },
+  {
+    "title": "A Synthetic Conjugate Polysaccharide Vaccine Against Haemophilus influenzae Type b",
+    "authors": "Vicente G. Vérez-Bencomo, Violeta Fernández-Santana, Eugenio Hardy, ... René Roy",
+    "journal": "Science",
+    "year": 2004,
+    "doi": "10.1126/science.1095209",
+    "pmid": "15273395",
+    "openalexId": "W2143873194",
+    "openalexUrl": "https://openalex.org/W2143873194",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15273395/",
+    "citedByCount": 550,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "synthetic-oligosaccharide-aga"
+    ],
+    "notes": [
+      "Landmark Quimi-Hib vaccine — first licensed synthetic carbohydrate conjugate vaccine in humans (Haemophilus influenzae type b)."
+    ]
+  },
+  {
+    "title": "A highly flexible tRNA acylation method for non-natural polypeptide synthesis",
+    "authors": "Hiroshi Murakami, Atsushi Ohta, Hiroshi Ashigai, Hiroaki Suga",
+    "journal": "Nature Methods",
+    "year": 2006,
+    "doi": "10.1038/nmeth877",
+    "pmid": "16628205",
+    "openalexId": "W2015887575",
+    "openalexUrl": "https://openalex.org/W2015887575",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16628205/",
+    "citedByCount": 529,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "ribosomal-incorporation-gce-fit"
+    ],
+    "notes": [
+      "Foundational Flexizyme ribozyme tRNA acylation method enabling cell-free genetic code reprogramming (FIT system)."
+    ]
+  },
+  {
+    "title": "Tyrosine Bioconjugation through Aqueous Ene-Type Reactions: A Click-Like Reaction for Tyrosine",
+    "authors": "Hitoshi Ban, Julia I. Gavrilyuk, Carlos F. Barbas",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2010,
+    "doi": "10.1021/ja909062q",
+    "pmid": "20067259",
+    "openalexId": "W1980491680",
+    "openalexUrl": "https://openalex.org/W1980491680",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/20067259/",
+    "citedByCount": 528,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "tyr-plp"
+    ],
+    "notes": [
+      "Invention of click-like aqueous tyrosine bioconjugation using PTAD (triazolidinedione ene-type reaction)."
+    ]
+  },
+  {
+    "title": "Introducing genetically encoded aldehydes into proteins",
+    "authors": "Isaac S. Carrico, Brian L. Carlson, Carolyn Ruth Bertozzi",
+    "journal": "Nature Chemical Biology",
+    "year": 2007,
+    "doi": "10.1038/nchembio878",
+    "pmid": "17450134",
+    "openalexId": "W1983639577",
+    "openalexUrl": "https://openalex.org/W1983639577",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17450134/",
+    "citedByCount": 513,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "fge-aldehyde-tag-hips"
+    ],
+    "notes": [
+      "Introduction of the genetically encoded aldehyde tag (CXPXR) converted to fGly by FGE for site-specific protein labeling."
+    ]
+  },
+  {
+    "title": "High-efficiency labeling of sialylated glycoproteins on living cells",
+    "authors": "Ying Zeng, T.N.C. Ramya, Anouk Dirksen, Philip E. Dawson, James C. Paulson",
+    "journal": "Nature Methods",
+    "year": 2009,
+    "doi": "10.1038/nmeth.1305",
+    "pmid": "19234450",
+    "openalexId": "W2065829276",
+    "openalexUrl": "https://openalex.org/W2065829276",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19234450/",
+    "citedByCount": 510,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "oxime-hydrazone"
+    ],
+    "notes": [
+      "Landmark <em>Nature Methods</em> invention of PAL (periodate oxidation + aniline-catalyzed oxime ligation) for high-efficiency live-cell sialylated glycoprotein labeling."
+    ]
+  },
+  {
+    "title": "Engineering N-linked protein glycosylation with diverse O antigen lipopolysaccharide structures in Escherichia coli",
+    "authors": "Mario Federico Feldman, Michael Wacker, Marcela Hernandez, Paul G. Hitchen, Cristina L. Marolda, Michael Kowarik, Howard R. Morris, Anne Dell, et al.",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2005,
+    "doi": "10.1073/pnas.0500044102",
+    "pmid": "15703289",
+    "openalexId": "W1996401266",
+    "openalexUrl": "https://openalex.org/W1996401266",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15703289/",
+    "citedByCount": 486,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Landmark demonstration that PglB transfers diverse heterologous O-antigen polysaccharides onto engineered acceptor proteins in <em>Escherichia coli</em>."
+    ]
+  },
+  {
+    "title": "Butelase 1 is an Asx-specific ligase enabling peptide macrocyclization and synthesis",
+    "authors": "Giang K. T. Nguyen, Shujing Wang, Yibo Qiu, Xinya Hemu, Yilong Lian, James P. Tam",
+    "journal": "Nature Chemical Biology",
+    "year": 2014,
+    "doi": "10.1038/nchembio.1586",
+    "pmid": "25038786",
+    "openalexId": "W2048797519",
+    "openalexUrl": "https://openalex.org/W2048797519",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/25038786/",
+    "citedByCount": 474,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "peptide-asparaginyl-ligase-lpla"
+    ],
+    "notes": [
+      "Discovery of butelase 1 from <em>Clitoria ternatea</em> as an ultra-fast, Asx-specific peptide ligase requiring only the tripeptide NHV motif."
+    ]
+  },
+  {
+    "title": "Plug-and-Display: decoration of Virus-Like Particles via isopeptide bonds for modular immunization",
+    "authors": "Karl D. Brune, Darren B. Leneghan, Iona Jennifer Taylor, ... Mark R. Howarth",
+    "journal": "Scientific Reports",
+    "year": 2016,
+    "doi": "10.1038/srep19234",
+    "pmid": "26781591",
+    "openalexId": "W2440721038",
+    "openalexUrl": "https://openalex.org/W2440721038",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26781591/",
+    "citedByCount": 471,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "vlp-protein-nanoparticle"
+    ],
+    "notes": [
+      "SpyCatcher–AP205 VLP 'Plug-and-Display' system using spontaneous isopeptide bonds for modular vaccine assembly."
+    ]
+  },
+  {
+    "title": "Production of Complex Human Glycoproteins in Yeast",
+    "authors": "Stephen R. Hamilton, Piotr Bobrowicz, Beata Bobrowicz, Robert C. Davidson, Huijuan Li, Teresa Mitchell, Juergen H. Nett, Sebastian Rausch, et al.",
+    "journal": "Science",
+    "year": 2003,
+    "doi": "10.1126/science.1088166",
+    "pmid": "12947202",
+    "openalexId": "W2134566626",
+    "openalexUrl": "https://openalex.org/W2134566626",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/12947202/",
+    "citedByCount": 467,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "eukaryotic-host-glycoengineering"
+    ],
+    "notes": [
+      "Landmark humanization of <em>Pichia pastoris</em> N-glycosylation to secrete complex human-type N-glycans."
+    ]
+  },
+  {
+    "title": "N‐Terminal Protein Modification through a Biomimetic Transamination Reaction",
+    "authors": "Joshua M. Gilmore, Rebecca A. Scheck, Aaron Palmer Esser-Kahn, Neel S. Joshi, Matthew B. Francis",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2006,
+    "doi": "10.1002/anie.200600368",
+    "pmid": "16847857",
+    "openalexId": "W2060746246",
+    "openalexUrl": "https://openalex.org/W2060746246",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16847857/",
+    "citedByCount": 465,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "tyr-plp"
+    ],
+    "notes": [
+      "Foundational 2006 discovery of biomimetic N-terminal PLP transamination enabling single-site ketone/aldehyde installation on wild-type proteins."
+    ]
+  },
+  {
+    "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: II. IMMUNOLOGICAL SPECIFICITY OF SYNTHETIC SUGAR-PROTEIN ANTIGENS",
+    "authors": "Oswald T. Avery, Walther F. Goebel",
+    "journal": "The Journal of Experimental Medicine",
+    "year": 1929,
+    "doi": "10.1084/jem.50.4.533",
+    "pmid": "19869645",
+    "openalexId": "W2002040841",
+    "openalexUrl": "https://openalex.org/W2002040841",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19869645/",
+    "citedByCount": 436,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "diazonium"
+    ],
+    "notes": [
+      "Classic 1929 Rockefeller Institute study proving immunological specificity of synthetic sugar-protein antigens prepared via diazonium coupling."
+    ]
+  },
+  {
+    "title": "Facile Conversion of Cysteine and Alkyl Cysteines to Dehydroalanine on Protein Surfaces: Versatile and Switchable Access to Functionalized Proteins",
+    "authors": "Gonçalo J. L. Bernardes, Justin M. Chalker, James C. Errey, Benjamin G. Davis",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2008,
+    "doi": "10.1021/ja800800p",
+    "pmid": "18357986",
+    "openalexId": "W2166771133",
+    "openalexUrl": "https://openalex.org/W2166771133",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/18357986/",
+    "citedByCount": 429,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "cysteine-dha"
+    ],
+    "notes": [
+      "Landmark 2008 paper introducing mild aqueous conversion of cysteine (and alkyl cysteines) to dehydroalanine (Dha) on intact proteins."
+    ]
+  },
+  {
+    "title": "Methods for converting cysteine to dehydroalanine on peptides and proteins",
+    "authors": "Justin M. Chalker, Smita B. Gunnoo, Omar Boutureira, Stefanie C. Gerstberger, Marta Fernández‐González, Gonçalo J. L. Bernardes, et al.",
+    "journal": "Chemical Science",
+    "year": 2011,
+    "doi": "10.1039/c1sc00185j",
+    "pmid": null,
+    "openalexId": "W2167023708",
+    "openalexUrl": "https://openalex.org/W2167023708",
+    "pubmedUrl": null,
+    "citedByCount": 428,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "cysteine-dha"
+    ],
+    "notes": [
+      "Systematic benchmark introducing 2,5-dibromohexanediamide (DBHDA) as the cleanest, most selective reagent for Cys→Dha conversion."
+    ]
+  },
+  {
+    "title": "X-ray structure of a bacterial oligosaccharyltransferase",
+    "authors": "Christian Lizak, Sabina Gerber, Shin Numao, Markus Aebi, Kaspar P. Locher",
+    "journal": "Nature",
+    "year": 2011,
+    "doi": "10.1038/nature10151",
+    "pmid": "21677752",
+    "openalexId": "W2057487309",
+    "openalexUrl": "https://openalex.org/W2057487309",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/21677752/",
+    "citedByCount": 424,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "First X-ray crystal structure of full-length <em>Campylobacter lari</em> PglB bound to acceptor peptide, explaining the acidic -2 position requirement."
+    ]
+  },
+  {
+    "title": "Fmoc-Based Synthesis of Peptide-αThioesters: Application to the Total Chemical Synthesis of a Glycoprotein by Native Chemical Ligation",
+    "authors": "Youngsook Shin, Katharine A. Winans, Bradley J. Backes, Stephen B. H. Kent, Jonathan A. Ellman, Carolyn Ruth Bertozzi",
+    "journal": "Journal of the American Chemical Society",
+    "year": 1999,
+    "doi": "10.1021/ja992881j",
+    "pmid": null,
+    "openalexId": "W2027163628",
+    "openalexUrl": "https://openalex.org/W2027163628",
+    "pubmedUrl": null,
+    "citedByCount": 419,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "ncl-epl"
+    ],
+    "notes": [
+      "Landmark demonstration of Fmoc-based thioester synthesis enabling total chemical synthesis of a homogeneous glycoprotein via NCL."
+    ]
+  },
+  {
+    "title": "Redirecting lipoic acid ligase for cell surface protein labeling with small-molecule probes",
+    "authors": "Marta Fernández-Suárez, Hemanta Baruah, Laura Martínez-Hernández, Kathleen T. Xie, Jeremy M. Baskin, Carolyn Ruth Bertozzi, Alice Y. Ting",
+    "journal": "Nature Biotechnology",
+    "year": 2007,
+    "doi": "10.1038/nbt1355",
+    "pmid": "18059260",
+    "openalexId": "W2023626818",
+    "openalexUrl": "https://openalex.org/W2023626818",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/18059260/",
+    "citedByCount": 417,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "peptide-asparaginyl-ligase-lpla"
+    ],
+    "notes": [
+      "Landmark redirection of <em>Escherichia coli</em> lipoic acid ligase (LplA) to site-specifically install bioorthogonal azide handles onto LAP-tagged proteins."
+    ]
+  },
+  {
+    "title": "Definition of the bacterial N-glycosylation site consensus sequence",
+    "authors": "Michael Kowarik, Noel Martin Young, Shin Numao, Benjamin Luke Schulz, Isabelle Hug, Nico Callewaert, Dominic C. Mills, David C. Watson, et al.",
+    "journal": "The EMBO Journal",
+    "year": 2006,
+    "doi": "10.1038/sj.emboj.7601087",
+    "pmid": "16619027",
+    "openalexId": "W2088221752",
+    "openalexUrl": "https://openalex.org/W2088221752",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16619027/",
+    "citedByCount": 406,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Defined the extended bacterial N-glycosylation consensus sequon D/E-X1-N-X2-S/T required by PglB."
+    ]
+  },
+  {
+    "title": "Site-Specific and Stoichiometric Modification of Antibodies by Bacterial Transglutaminase",
+    "authors": "Simone Jeger, Kurt Zimmermann, Alain Blanc, Jürgen Grünberg, Michael Honer, Peter E. Hunziker, Harriet Struthers, Roger Schibli",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2010,
+    "doi": "10.1002/anie.201004243",
+    "pmid": "21110357",
+    "openalexId": "W2098577546",
+    "openalexUrl": "https://openalex.org/W2098577546",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/21110357/",
+    "citedByCount": 396,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "microbial-transglutaminase-conjugation"
+    ],
+    "notes": [
+      "Landmark demonstration of strictly site-specific and stoichiometric modification of antibodies (Gln295) using bacterial transglutaminase."
+    ]
+  },
+  {
+    "title": "Interior Surface Modification of Bacteriophage MS2",
+    "authors": "Jacob M. Hooker, Ernest W. Kovacs, Matthew B. Francis",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2004,
+    "doi": "10.1021/ja031790q",
+    "pmid": "15038717",
+    "openalexId": "W2025747013",
+    "openalexUrl": "https://openalex.org/W2025747013",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15038717/",
+    "citedByCount": 391,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "tyr-plp"
+    ],
+    "notes": [
+      "Landmark 2004 <em>J. Am. Chem. Soc.</em> demonstration of selective tyrosine diazonium modification inside bacteriophage MS2 capsids."
+    ]
+  },
+  {
+    "title": "A Multifunctional Pasteurella multocida Sialyltransferase: A Powerful Tool for the Synthesis of Sialoside Libraries",
+    "authors": "Hai Yu, Harshal A. Chokhawala, Rebekah Karpel, Hui Yu, Bingyuan Wu, Jianbo Zhang, Yingxin Zhang, Qiang Jia, et al.",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2005,
+    "doi": "10.1021/ja0561690",
+    "pmid": "16351087",
+    "openalexId": "W1989730031",
+    "openalexUrl": "https://openalex.org/W1989730031",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16351087/",
+    "citedByCount": 382,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Landmark discovery of multifunctional <em>Pasteurella multocida</em> sialyltransferase powering high-yield OPME sialoside synthesis."
+    ]
+  },
+  {
+    "title": "Expanding the diversity of chemical protein modification allows post-translational mimicry",
+    "authors": "Sander Izaak van Kasteren, Holger Kramer, Henrik Helligsø Jensen, Sandra J. Campbell, Joanna M Kirkpatrick, Neil J. Oldham, et al.",
+    "journal": "Nature",
+    "year": 2007,
+    "doi": "10.1038/nature05757",
+    "pmid": "17460675",
+    "openalexId": "W2055712556",
+    "openalexUrl": "https://openalex.org/W2055712556",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17460675/",
+    "citedByCount": 376,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "cysteine-dha"
+    ],
+    "notes": [
+      "Iconic 2007 <em>Nature</em> 'tag-and-modify' demonstration installing dual orthogonal glycosylation and PTM mimics onto a single protein scaffold."
+    ]
+  },
+  {
+    "title": "Robust immune responses elicited by a fully synthetic three-component vaccine",
+    "authors": "Sampat Ingale, Margreet A. Wolfert, Jidnyasa Gaekwad, Therese Buskas, Geert-Jan Boons",
+    "journal": "Nature Chemical Biology",
+    "year": 2007,
+    "doi": "10.1038/nchembio.2007.25",
+    "pmid": "17767155",
+    "openalexId": "W2037466942",
+    "openalexUrl": "https://openalex.org/W2037466942",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17767155/",
+    "citedByCount": 376,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "self-adjuvanting-glycolipid"
+    ],
+    "notes": [
+      "Landmark fully synthetic three-component vaccine (MUC1-Tn + T-helper peptide + Pam3CysSK4) eliciting robust IgG responses in mice."
+    ]
+  },
+  {
+    "title": "2-Imino-2-methoxyethyl 1-thioglycosides: new reagents for attaching sugars to proteins",
+    "authors": "Yuan Chuan Lee, Christopher P. Stowell, Mark J. Krantz",
+    "journal": "Biochemistry",
+    "year": 1976,
+    "doi": "10.1021/bi00663a008",
+    "pmid": "963012",
+    "openalexId": "W2067808410",
+    "openalexUrl": "https://openalex.org/W2067808410",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/963012/",
+    "citedByCount": 368,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "acyl-azide-ime"
+    ],
+    "notes": [
+      "Classic 1976 invention of IME 1-thioglycosides for charge-preserving amidination of proteins to form neoglycoproteins."
+    ]
+  },
+  {
+    "title": "Posttranslational mutagenesis: A chemical strategy for exploring protein side-chain diversity",
+    "authors": "Tom H. Wright, Ben J. Bower, Justin M. Chalker, Gonçalo J. L. Bernardes, Rafal P. Wiewiora, Wai‐Lung Ng, et al.",
+    "journal": "Science",
+    "year": 2016,
+    "doi": "10.1126/science.aag1465",
+    "pmid": "27708059",
+    "openalexId": "W2523580724",
+    "openalexUrl": "https://openalex.org/W2523580724",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27708059/",
+    "citedByCount": 339,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "thiol-ene-radical"
+    ],
+    "notes": [
+      "Landmark 2016 <em>Science</em> 'posttranslational mutagenesis' strategy installing authentic C-C-linked modifications onto Dha in intact proteins."
+    ]
+  },
+  {
+    "title": "Delivery of foreign antigens by engineered outer membrane vesicle vaccines",
+    "authors": "David J. Chen, Nikolaus Osterrieder, Stephan M. Metzger, ... David A. Putnam",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2010,
+    "doi": "10.1073/pnas.0805532107",
+    "pmid": "20133740",
+    "openalexId": "W2050259218",
+    "openalexUrl": "https://openalex.org/W2050259218",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/20133740/",
+    "citedByCount": 338,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "geomv-gmma"
+    ],
+    "notes": [
+      "Seminal engineered Escherichia coli OMV vaccine platform delivering foreign antigens without exogenous adjuvant."
+    ]
+  },
+  {
+    "title": "Chemoenzymatic Glycoengineering of Intact IgG Antibodies for Gain of Functions",
+    "authors": "Wei Huang, John P. Giddens, Shuquan Fan, Christian Toonstra, Lai-Xi Wang",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2012,
+    "doi": "10.1021/ja3051266",
+    "pmid": "22747414",
+    "openalexId": "W2013264850",
+    "openalexUrl": "https://openalex.org/W2013264850",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22747414/",
+    "citedByCount": 337,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "engase-glycosynthase-remodeling"
+    ],
+    "notes": [
+      "Landmark intact IgG Fc glycoengineering using EndoS-D233A/Q glycosynthases and complex sialylated glycan oxazolines."
+    ]
+  },
+  {
+    "title": "Properties of a synthetic antigen related to the human blood-group Lewis a",
+    "authors": "R. U. Lemieux, David R. Bundle, D. A. Baker",
+    "journal": "Journal of the American Chemical Society",
+    "year": 1975,
+    "doi": "10.1021/ja00847a035",
+    "pmid": "51034",
+    "openalexId": "W1970642788",
+    "openalexUrl": "https://openalex.org/W1970642788",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/51034/",
+    "citedByCount": 335,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "acyl-azide-ime"
+    ],
+    "notes": [
+      "Landmark 1975 <em>J. Am. Chem. Soc.</em> paper introducing the 8-methoxycarbonyloctyl acyl azide linker for synthetic Lewis a blood-group antigens."
+    ]
+  },
+  {
+    "title": "Immunochemistry of groups A, B, and C meningococcal polysaccharide-tetanus toxoid conjugates.",
+    "authors": "Harold J. Jennings, Czesław Ługowski",
+    "journal": "The Journal of Immunology",
+    "year": 1981,
+    "doi": "10.4049/jimmunol.127.3.1011",
+    "pmid": "6790606",
+    "openalexId": "W1483463638",
+    "openalexUrl": "https://openalex.org/W1483463638",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/6790606/",
+    "citedByCount": 330,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "reductive-amination"
+    ],
+    "notes": [
+      "Landmark meningococcal groups A, B, and C CPS-tetanus toxoid conjugates prepared by selective NaIO4 oxidation and reductive amination."
+    ]
+  },
+  {
+    "title": "Engineering a Rugged Nanoscaffold To Enhance Plug-and-Display Vaccination",
+    "authors": "Theodora U. J. Bruun, Anne-Marie Carola Andersson, Simon J. Draper, Mark R. Howarth",
+    "journal": "ACS Nano",
+    "year": 2018,
+    "doi": "10.1021/acsnano.8b02805",
+    "pmid": "30028591",
+    "openalexId": "W2884027472",
+    "openalexUrl": "https://openalex.org/W2884027472",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30028591/",
+    "citedByCount": 292,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "vlp-protein-nanoparticle"
+    ],
+    "notes": [
+      "Engineered rugged icosahedral SpyCatcher–mi3 60-mer nanoscaffold for scalable modular vaccination."
+    ]
+  },
+  {
+    "title": "Erythropoietin Derived by Chemical Synthesis",
+    "authors": "Ping Wang, Suwei Dong, Jae-Hung Shieh, Elizabeth Peguero, Ronald C. Hendrickson, Malcolm A.S. Moore, et al.",
+    "journal": "Science",
+    "year": 2013,
+    "doi": "10.1126/science.1245095",
+    "pmid": "24337294",
+    "openalexId": "W2045301848",
+    "openalexUrl": "https://openalex.org/W2045301848",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24337294/",
+    "citedByCount": 287,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "ncl-epl"
+    ],
+    "notes": [
+      "Tour-de-force 2013 total chemical synthesis of homogeneously glycosylated human erythropoietin (EPO) with defined N- and O-glycans."
+    ]
+  },
+  {
+    "title": "Neoglycoproteins the Preparation and Application of Synthetic Glycoproteins",
+    "authors": "Christopher P. Stowell, Yuan Chuan Lee",
+    "journal": "Advances in Carbohydrate Chemistry and Biochemistry",
+    "year": 1980,
+    "doi": "10.1016/s0065-2318(08)60022-0",
+    "pmid": "6996450",
+    "openalexId": "W1533643153",
+    "openalexUrl": "https://openalex.org/W1533643153",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/6996450/",
+    "citedByCount": 287,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "acyl-azide-ime"
+    ],
+    "notes": [
+      "Canonical 1980 review by <strong>Christopher P. Stowell</strong> and <strong>Yuan Chuan Lee</strong> codifying neoglycoprotein synthesis and characterization."
+    ]
+  },
+  {
+    "title": "Efficient backbone cyclization of linear peptides by a recombinant asparaginyl endopeptidase",
+    "authors": "Karen S. Harris, Thomas Durek, Quentin Kaas, Aaron G. Poth, Edward K. Gilding, Brendon Conlan, Ivana Saska, Norelle L. Daly, et al.",
+    "journal": "Nature Communications",
+    "year": 2015,
+    "doi": "10.1038/ncomms10199",
+    "pmid": "26680698",
+    "openalexId": "W2267190811",
+    "openalexUrl": "https://openalex.org/W2267190811",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26680698/",
+    "citedByCount": 281,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "peptide-asparaginyl-ligase-lpla"
+    ],
+    "notes": [
+      "Recombinant production and characterization of OaAEP1 from <em>Oldenlandia affinis</em> as a scalable asparaginyl peptide ligase."
+    ]
+  },
+  {
+    "title": "Engineered CHO cells for production of diverse, homogeneous glycoproteins",
+    "authors": "Zhang Yang, Shengjun Wang, Adnan Halim, Morten Alder Schulz, Morten Frödin, Shamim H. Rahman, Malene Bech Vester-Christensen, Carsten Behrens, et al.",
+    "journal": "Nature Biotechnology",
+    "year": 2015,
+    "doi": "10.1038/nbt.3280",
+    "pmid": "26192319",
+    "openalexId": "W993338644",
+    "openalexUrl": "https://openalex.org/W993338644",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26192319/",
+    "citedByCount": 271,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "eukaryotic-host-glycoengineering"
+    ],
+    "notes": [
+      "High-throughput gene editing of CHO cells to produce diverse, homogeneous, designer N-glycoproteins including afucosylated and sialylated forms."
+    ]
+  },
+  {
+    "title": "Mutants of Mucor hiemalis Endo-β-N-acetylglucosaminidase Show Enhanced Transglycosylation and Glycosynthase-like Activities",
+    "authors": "Midori Umekawa, Wei Huang, Bing Li, Kiyotaka Fujita, Hisashi Ashida, Lai-Xi Wang, Kenji Yamamoto",
+    "journal": "Journal of Biological Chemistry",
+    "year": 2007,
+    "doi": "10.1074/jbc.m707137200",
+    "pmid": "18096701",
+    "openalexId": "W1981372363",
+    "openalexUrl": "https://openalex.org/W1981372363",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/18096701/",
+    "citedByCount": 263,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "engase-glycosynthase-remodeling"
+    ],
+    "notes": [
+      "Engineering of <em>Mucor hiemalis</em> EndoM glycosynthase mutants (N175A/Q) suppressing hydrolysis for sugar-oxazoline transglycosylation."
+    ]
+  },
+  {
+    "title": "The direct coupling of oligosaccharides to proteins and derivatized gels",
+    "authors": "Gary R. Gray",
+    "journal": "Archives of Biochemistry and Biophysics",
+    "year": 1974,
+    "doi": "10.1016/0003-9861(74)90495-0",
+    "pmid": "4859528",
+    "openalexId": "W2146586986",
+    "openalexUrl": "https://openalex.org/W2146586986",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/4859528/",
+    "citedByCount": 262,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "reductive-amination"
+    ],
+    "notes": [
+      "First general demonstration of direct aqueous coupling of reducing oligosaccharides to proteins and matrices using NaBH3CN."
+    ]
+  },
+  {
+    "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: V. THE IMMUNOLOGICAL SPECIFITY OF AN ANTIGEN PREPARED BY COMBINING THE CAPSULAR POLYSACCHARIDE OF TYPE III PNEUMOCOCCUS WITH FOREIGN PROTEIN",
+    "authors": "Oswald T. Avery, Walther F. Goebel",
+    "journal": "The Journal of Experimental Medicine",
+    "year": 1931,
+    "doi": "10.1084/jem.54.3.437",
+    "pmid": "19869930",
+    "openalexId": "W2118575726",
+    "openalexUrl": "https://openalex.org/W2118575726",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19869930/",
+    "citedByCount": 260,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "diazonium"
+    ],
+    "notes": [
+      "Historic 1931 demonstration of an immunogenic <em>Streptococcus pneumoniae</em> type III capsular polysaccharide-protein conjugate vaccine prototype."
+    ]
+  },
+  {
+    "title": "A Pictet-Spengler ligation for protein chemical modification",
+    "authors": "Paresh Agarwal, Joep van der Weijden, Ellen M. Sletten, David Rabuka, Carolyn Ruth Bertozzi",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2012,
+    "doi": "10.1073/pnas.1213186110",
+    "pmid": "23237853",
+    "openalexId": "W4231385139",
+    "openalexUrl": "https://openalex.org/W4231385139",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/23237853/",
+    "citedByCount": 249,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "fge-aldehyde-tag-hips"
+    ],
+    "notes": [
+      "Development of the Pictet-Spengler / HIPS ligation forging hydrolytically stable C-C bonds with aldehyde-tagged proteins."
+    ]
+  },
+  {
+    "title": "A chemical biology route to site-specific authentic protein modifications",
+    "authors": "Aerin Yang, Sura Ha, Jihye Ahn, Rira Kim, Sungyoon Kim, Younghoon Lee, et al.",
+    "journal": "Science",
+    "year": 2016,
+    "doi": "10.1126/science.aah4428",
+    "pmid": "27708052",
+    "openalexId": "W2527322609",
+    "openalexUrl": "https://openalex.org/W2527322609",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27708052/",
+    "citedByCount": 243,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "thiol-ene-radical"
+    ],
+    "notes": [
+      "Companion 2016 <em>Science</em> study achieving site-specific authentic protein modifications via radical conjugate addition onto dehydroalanine."
+    ]
+  },
+  {
+    "title": "Anticancer Agents, 15. Squaric Acid Diethyl Ester: A New Coupling Reagent for the Formation of Drug Biopolymer Conjugates. Synthesis of Squaric Acid Ester Amides and Diamides",
+    "authors": "Lutz Friedjan Tietze, Michael Arlt, Matthias Beller, Karl‐Heinz Glüsenkamp, Eckhard Jähde, Manfred F. Rajewsky",
+    "journal": "Chemische Berichte",
+    "year": 1991,
+    "doi": "10.1002/cber.19911240539",
+    "pmid": null,
+    "openalexId": "W2039631672",
+    "openalexUrl": "https://openalex.org/W2039631672",
+    "pubmedUrl": null,
+    "citedByCount": 240,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "squarate"
+    ],
+    "notes": [
+      "Original 1991 report introducing diethyl squarate as a selective sequential coupling reagent for biopolymer conjugates."
+    ]
+  },
+  {
+    "title": "Safety, immunogenicity, and preliminary clinical efficacy of a vaccine against extraintestinal pathogenic Escherichia coli in women with a history of recurrent urinary tract infection: a randomised, single-blind, placebo-controlled phase 1b trial",
+    "authors": "Angela Huttner, Christoph Hatz, Germie van den Dobbelsteen, Darren Abbanat, Alena Hornacek, Rahel Frölich, Anita M. Dreyer, Patricia A. Martin, et al.",
+    "journal": "The Lancet Infectious Diseases",
+    "year": 2017,
+    "doi": "10.1016/s1473-3099(17)30108-1",
+    "pmid": "28238601",
+    "openalexId": "W2590315902",
+    "openalexUrl": "https://openalex.org/W2590315902",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28238601/",
+    "citedByCount": 239,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Phase 1b randomized trial of PglB-derived tetravalent ExPEC4V bioconjugate vaccine in women with recurrent urinary tract infection."
+    ]
+  },
+  {
+    "title": "Single-pot glycoprotein biosynthesis using a cell-free transcription-translation system enriched with glycosylation machinery",
+    "authors": "Thapakorn Jaroentomeechai, Jessica C. Stark, Aravind Natarajan, Cameron J. Glasscock, Laura E. Yates, Karen J. Hsu, Milan Mrksich, Michael C. Jewett, et al.",
+    "journal": "Nature Communications",
+    "year": 2018,
+    "doi": "10.1038/s41467-018-05110-x",
+    "pmid": "30002445",
+    "openalexId": "W2868576343",
+    "openalexUrl": "https://openalex.org/W2868576343",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30002445/",
+    "citedByCount": 228,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "cell-free-glycoprotein-synthesis-ivax"
+    ],
+    "notes": [
+      "First single-pot cell-free glycoprotein synthesis (CFGpS) coupling TX-TL protein expression with PglB-mediated N-glycosylation."
+    ]
+  },
+  {
+    "title": "A new approach (cyano-transfer) for cyanogen bromide activation of Sepharose at neutral pH, which yields activated resins, free of interfering nitrogen derivatives",
+    "authors": "Joachim Kohn, Meir Wilchek",
+    "journal": "Biochemical and Biophysical Research Communications",
+    "year": 1982,
+    "doi": "10.1016/0006-291x(82)90604-0",
+    "pmid": "7138526",
+    "openalexId": "W1999427098",
+    "openalexUrl": "https://openalex.org/W1999427098",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/7138526/",
+    "citedByCount": 225,
+    "isRetracted": false,
+    "roles": [
+      "protocol",
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "cdap-cyanylation",
+      "cnbr-adh"
+    ],
+    "notes": [
+      "Mechanistic investigation by <strong>Joachim Kohn</strong> and <strong>Meir Wilchek</strong> showing cyanate ester vs. cyclic imidocarbonate intermediates and motivating safer CDAP.",
+      "Original cyano-transfer activation concept by <strong>Joachim Kohn</strong> and <strong>Meir Wilchek</strong> enabling milder polysaccharide activation than CNBr."
+    ]
+  },
+  {
+    "title": "Efficient Synthesis of Sugar Oxazolines from Unprotected N -Acetyl-2-amino Sugars by Using Chloroformamidinium Reagent in Water",
+    "authors": "Masato Noguchi, Tomonari Tanaka, Hidetoshi Gyakushi, Atsushi Kobayashi, Shin-ichiro Shoda",
+    "journal": "The Journal of Organic Chemistry",
+    "year": 2009,
+    "doi": "10.1021/jo8024708",
+    "pmid": "19203234",
+    "openalexId": "W2078162558",
+    "openalexUrl": "https://openalex.org/W2078162558",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19203234/",
+    "citedByCount": 212,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "engase-glycosynthase-remodeling"
+    ],
+    "notes": [
+      "Single-step aqueous synthesis of unprotected sugar oxazolines using 2-chloro-1,3-dimethylimidazolinium chloride (DMC) with base."
+    ]
+  },
+  {
+    "title": "A promising bioconjugate vaccine against hypervirulent Klebsiella pneumoniae",
+    "authors": "Mario Federico Feldman, Anne E. Mayer Bridwell, Nichollas E. Scott, Evgeny V. VINOGRADOV, Samuel R. McKee, Sthefany M. Chavez, Joy Twentyman, Christina L. Stallings, et al.",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2019,
+    "doi": "10.1073/pnas.1907833116",
+    "pmid": "31455739",
+    "openalexId": "W2970034116",
+    "openalexUrl": "https://openalex.org/W2970034116",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/31455739/",
+    "citedByCount": 208,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "pgls-o-linked-ost"
+    ],
+    "notes": [
+      "PglS-mediated bioconjugate vaccine targeting hypervirulent <em>Klebsiella pneumoniae</em> K1 and K2 capsules conferring protection in mice."
+    ]
+  },
+  {
+    "title": "Further Studies on the Immunogenicity of Haemophilus influenzae Type b and Pneumococcal Type 6A Polysaccharide-Protein Conjugates",
+    "authors": "Chiayung Chu, Rachel Schneerson, John B. Robbins, Suresh Chandra Rastogi",
+    "journal": "Infection and Immunity",
+    "year": 1983,
+    "doi": "10.1128/iai.40.1.245-256.1983",
+    "pmid": "6601061",
+    "openalexId": "W2130036682",
+    "openalexUrl": "https://openalex.org/W2130036682",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/6601061/",
+    "citedByCount": 208,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "carbodiimide-edc"
+    ],
+    "notes": [
+      "Landmark NIH study using ADH + EDAC to conjugate <em>Haemophilus influenzae</em> type b and <em>Streptococcus pneumoniae</em> type 6A polysaccharides to protein carriers."
+    ]
+  },
+  {
+    "title": "Development and phase 1 clinical testing of a conjugate vaccine against meningococcus A and C",
+    "authors": "Paolo Costantino, Stefano Viti, Audino Podda, Melecia Velmonte, Luciano Nencioni, Rino Rappuoli",
+    "journal": "Vaccine",
+    "year": 1992,
+    "doi": "10.1016/0264-410x(92)90091-w",
+    "pmid": "1523880",
+    "openalexId": "W2079581642",
+    "openalexUrl": "https://openalex.org/W2079581642",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/1523880/",
+    "citedByCount": 203,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "thioether-sidea"
+    ],
+    "notes": [
+      "Foundational Sclavo/Chiron vaccine study introducing SIDEA active ester coupling for meningococcal A and C oligosaccharide-CRM197 conjugates."
+    ]
+  },
+  {
+    "title": "Production of glycoprotein vaccines in Escherichia coli",
+    "authors": "Julian Ihssen, Michael Kowarik, Sandro Dilettoso, Cyril Tanner, Michael Wacker, Linda Thöny-Meyer",
+    "journal": "Microbial Cell Factories",
+    "year": 2010,
+    "doi": "10.1186/1475-2859-9-61",
+    "pmid": "20701771",
+    "openalexId": "W1973872012",
+    "openalexUrl": "https://openalex.org/W1973872012",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/20701771/",
+    "citedByCount": 194,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Established fed-batch fermentation and periplasmic purification workflows for PglB-produced <em>Shigella</em> glycoprotein vaccines in <em>Escherichia coli</em>."
+    ]
+  },
+  {
+    "title": "Towards the next generation of biomedicines by site-selective conjugation",
+    "authors": "Qiying Hu, Francesco Berti, Roberto Adamo",
+    "journal": "Chemical Society Reviews",
+    "year": 2016,
+    "doi": "10.1039/c4cs00388h",
+    "pmid": "26796469",
+    "openalexId": "W2252977645",
+    "openalexUrl": "https://openalex.org/W2252977645",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26796469/",
+    "citedByCount": 188,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "microbial-transglutaminase-conjugation"
+    ],
+    "notes": [
+      "Authoritative review comparing mTGase and orthogonal enzymatic/chemical site-selective conjugation strategies for next-generation biomedicines."
+    ]
+  },
+  {
+    "title": "Antibody Responses to Haemophilus influenzae Type b and Diphtheria Toxin Induced by Conjugates of Oligosaccharides of the Type b Capsule with the Nontoxic Protein CRM 197",
+    "authors": "Porter W. Anderson",
+    "journal": "Infection and Immunity",
+    "year": 1983,
+    "doi": "10.1128/iai.39.1.233-238.1983",
+    "pmid": "6600444",
+    "openalexId": "W1807470715",
+    "openalexUrl": "https://openalex.org/W1807470715",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/6600444/",
+    "citedByCount": 185,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "reductive-amination"
+    ],
+    "notes": [
+      "Direct precursor to HibTITER and Prevnar platforms: <em>Haemophilus influenzae</em> type b oligosaccharides conjugated to CRM197 via reductive amination."
+    ]
+  },
+  {
+    "title": "One-pot three-enzyme chemoenzymatic approach to the synthesis of sialosides containing natural and non-natural functionalities",
+    "authors": "Hai Yu, Harshal A. Chokhawala, Shengshu Huang, Xi Chen",
+    "journal": "Nature Protocols",
+    "year": 2006,
+    "doi": "10.1038/nprot.2006.401",
+    "pmid": "17406495",
+    "openalexId": "W2018885419",
+    "openalexUrl": "https://openalex.org/W2018885419",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17406495/",
+    "citedByCount": 174,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Standardized one-pot three-enzyme (OP3E) chemoenzymatic protocol for preparative sialoside synthesis."
+    ]
+  },
+  {
+    "title": "Functional Characterization of Bacterial Oligosaccharyltransferases Involved in O-Linked Protein Glycosylation",
+    "authors": "Amirreza Faridmoayer, Messele A. Fentabil, Dominic C. Mills, John S. Klassen, Mario Federico Feldman",
+    "journal": "Journal of Bacteriology",
+    "year": 2007,
+    "doi": "10.1128/jb.01318-07",
+    "pmid": "17890310",
+    "openalexId": "W2130066723",
+    "openalexUrl": "https://openalex.org/W2130066723",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17890310/",
+    "citedByCount": 171,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "pgll-o-linked-ost"
+    ],
+    "notes": [
+      "Functional characterization of <em>Neisseria meningitidis</em> PglL and <em>Pseudomonas aeruginosa</em> PilO O-OSTs, establishing relaxed glycan specificity."
+    ]
+  },
+  {
+    "title": "High Yield Production Process for Shigella Outer Membrane Particles",
+    "authors": "Francesco Berlanda Scorza, Anna Maria Colucci, Luana Maggiore, ... Christiane Gerke",
+    "journal": "PLoS ONE",
+    "year": 2012,
+    "doi": "10.1371/journal.pone.0035616",
+    "pmid": "22701551",
+    "openalexId": "W1995386819",
+    "openalexUrl": "https://openalex.org/W1995386819",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22701551/",
+    "citedByCount": 170,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "geomv-gmma"
+    ],
+    "notes": [
+      "High-yield GMMA manufacturing process in hypervesiculating Shigella strains (ΔtolR) with lipid A detoxification."
+    ]
+  },
+  {
+    "title": "A New Strategy for the Synthesis of Glycoproteins",
+    "authors": "Zhiwen Zhang, Jeffrey C. Gildersleeve, Yuying Yang, ... Peter G. Schultz",
+    "journal": "Science",
+    "year": 2004,
+    "doi": "10.1126/science.1089509",
+    "pmid": "14726590",
+    "openalexId": "W2055504740",
+    "openalexUrl": "https://openalex.org/W2055504740",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/14726590/",
+    "citedByCount": 170,
+    "isRetracted": true,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "ribosomal-incorporation-gce-fit"
+    ],
+    "notes": [
+      "RETRACTED (Nov 2009) — Historical claim of in vivo amber-suppression incorporation of β-GlcNAc-Ser in E. coli; verified isRetracted=true in OpenAlex and PubMed."
+    ]
+  },
+  {
+    "title": "A New Ligation Strategy for Peptide and Protein Glycosylation: Photoinduced Thiol–Ene Coupling",
+    "authors": "Alessandro Dondoni, Alessandro Massi, Paolo Nanni, Aldo Roda",
+    "journal": "Chemistry - A European Journal",
+    "year": 2009,
+    "doi": "10.1002/chem.200901746",
+    "pmid": "19798718",
+    "openalexId": "W2033357569",
+    "openalexUrl": "https://openalex.org/W2033357569",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19798718/",
+    "citedByCount": 166,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "thiol-ene-radical"
+    ],
+    "notes": [
+      "Pioneering 2009 <em>Chem. Eur. J.</em> introduction of photoinduced thiol-ene coupling (TEC) for peptide and protein glycosylation."
+    ]
+  },
+  {
+    "title": "Towards a Fully Synthetic Carbohydrate‐Based Anticancer Vaccine: Synthesis and Immunological Evaluation of a Lipidated Glycopeptide Containing the Tumor‐Associated Tn Antigen",
+    "authors": "Therese Buskas, Sampat Ingale, Geert-Jan Boons",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2005,
+    "doi": "10.1002/anie.200501818",
+    "pmid": "16108081",
+    "openalexId": "W2167991675",
+    "openalexUrl": "https://openalex.org/W2167991675",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16108081/",
+    "citedByCount": 165,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "self-adjuvanting-glycolipid"
+    ],
+    "notes": [
+      "Fully synthetic self-adjuvanting Pam3CysSK4-lipidated glycopeptide carrying the tumor-associated Tn antigen."
+    ]
+  },
+  {
+    "title": "GlycoDelete engineering of mammalian cells simplifies N-glycosylation of recombinant proteins",
+    "authors": "Leander Meuris, Francis Santens, Greg Elson, Nele Festjens, Morgane Boone, Anaëlle Dos Santos, Simon Devos, François Rousseau, et al.",
+    "journal": "Nature Biotechnology",
+    "year": 2014,
+    "doi": "10.1038/nbt.2885",
+    "pmid": "24752077",
+    "openalexId": "W1965443132",
+    "openalexUrl": "https://openalex.org/W1965443132",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24752077/",
+    "citedByCount": 159,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "eukaryotic-host-glycoengineering"
+    ],
+    "notes": [
+      "GlycoDelete strategy expressing Golgi-targeted EndoT in mammalian cells to simplify complex N-glycans to homogeneous minimal trisaccharides."
+    ]
+  },
+  {
+    "title": "Activation of soluble polysaccharides with 1-cyano-4-dimethylaminopyridinium tetrafluoroborate for use in protein—polysaccharide conjugate vaccines and immunological reagents",
+    "authors": "Andrew Lees, Brett L. Nelson, James J. Mond",
+    "journal": "Vaccine",
+    "year": 1996,
+    "doi": "10.1016/0264-410x(95)00195-7",
+    "pmid": "8920699",
+    "openalexId": "W2032556412",
+    "openalexUrl": "https://openalex.org/W2032556412",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/8920699/",
+    "citedByCount": 155,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "cdap-cyanylation"
+    ],
+    "notes": [
+      "Landmark adaptation of CDAP to soluble bacterial CPS for direct conjugation to carrier proteins in conjugate vaccines."
+    ]
+  },
+  {
+    "title": "Safety and Immunogenicity of a Candidate Bioconjugate Vaccine against Shigella flexneri 2a Administered to Healthy Adults: a Single-Blind, Randomized Phase I Study",
+    "authors": "Mark S. Riddle, Robert W. Kaminski, Claudio Di Paolo, Chad K. Porter, Ramiro L. Gutiérrez, Kristen A. Clarkson, Hailey P. Weerts, Christopher Anthony Duplessis, et al.",
+    "journal": "Clinical and Vaccine Immunology",
+    "year": 2016,
+    "doi": "10.1128/cvi.00224-16",
+    "pmid": "27581434",
+    "openalexId": "W2517496869",
+    "openalexUrl": "https://openalex.org/W2517496869",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27581434/",
+    "citedByCount": 146,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Phase 1 safety and immunogenicity trial of PglB-derived <em>Shigella flexneri</em> 2a bioconjugate vaccine (Flexyn2a)."
+    ]
+  },
+  {
+    "title": "Glycoengineered Outer Membrane Vesicles: A Novel Platform for Bacterial Vaccines",
+    "authors": "Nancy L. Price, Guillaume Goyette-Desjardins, Harald Nothaft, ... Mario Federico Feldman",
+    "journal": "Scientific Reports",
+    "year": 2016,
+    "doi": "10.1038/srep24931",
+    "pmid": "27103188",
+    "openalexId": "W2335850096",
+    "openalexUrl": "https://openalex.org/W2335850096",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27103188/",
+    "citedByCount": 145,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "geomv-gmma"
+    ],
+    "notes": [
+      "Glycoengineered Escherichia coli OMVs displaying Streptococcus pneumoniae serotype 14 CPS eliciting protective opsonophagocytic immunity."
+    ]
+  },
+  {
+    "title": "Use of diethyl squarate for the coupling of oligosaccharide amines to carrier proteins and characterization of the resulting neoglycoproteins by MALDI-TOF mass spectrometry",
+    "authors": "Vivekanand P. Kamath, Paul Diedrich, Ole Hindsgaul",
+    "journal": "Glycoconjugate Journal",
+    "year": 1996,
+    "doi": "10.1007/bf00731506",
+    "pmid": "8737256",
+    "openalexId": "W1987065820",
+    "openalexUrl": "https://openalex.org/W1987065820",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/8737256/",
+    "citedByCount": 144,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "squarate"
+    ],
+    "notes": [
+      "Landmark adaptation of diethyl squarate to oligosaccharide-protein neoglycoproteins with direct MALDI-TOF MS monitoring."
+    ]
+  },
+  {
+    "title": "Synthesis of a well-defined glycoconjugate vaccine by a tyrosine-selective conjugation strategy",
+    "authors": "Qiying Hu, Martin Allan, Roberto Adamo, Douglas Quinn, Huili Zhai, Guangxiang Wu, et al.",
+    "journal": "Chemical Science",
+    "year": 2013,
+    "doi": "10.1039/c3sc51694f",
+    "pmid": null,
+    "openalexId": "W2148413579",
+    "openalexUrl": "https://openalex.org/W2148413579",
+    "pubmedUrl": null,
+    "citedByCount": 141,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "tyr-plp"
+    ],
+    "notes": [
+      "Landmark 2013 Novartis study synthesizing a well-defined anti-<em>Candida</em> glycoconjugate vaccine via tyrosine-selective modification of native CRM197."
+    ]
+  },
+  {
+    "title": "The use of cyanogen bromide and other novel cyanylating agents for the activation of polysaccharide resins",
+    "authors": "Joachim Kohn, Meir Wilchek",
+    "journal": "Applied Biochemistry and Biotechnology",
+    "year": 1984,
+    "doi": "10.1007/bf02798493",
+    "pmid": null,
+    "openalexId": "W2010769047",
+    "openalexUrl": "https://openalex.org/W2010769047",
+    "pubmedUrl": null,
+    "citedByCount": 141,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "cdap-cyanylation"
+    ],
+    "notes": [
+      "Comprehensive mechanistic comparison of CNBr and novel cyanylating reagents including CDAP for polysaccharide activation."
+    ]
+  },
+  {
+    "title": "On-demand biomanufacturing of protective conjugate vaccines",
+    "authors": "Jessica C. Stark, Thapakorn Jaroentomeechai, Tyler D. Moeller, Jasmine M. Hershewe, Katherine F. Warfel, Bridget S. Moricz, Anthony M. Martini, Rachel S. Dubner, et al.",
+    "journal": "Science Advances",
+    "year": 2021,
+    "doi": "10.1126/sciadv.abe9444",
+    "pmid": "33536221",
+    "openalexId": "W3127777417",
+    "openalexUrl": "https://openalex.org/W3127777417",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33536221/",
+    "citedByCount": 139,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "cell-free-glycoprotein-synthesis-ivax"
+    ],
+    "notes": [
+      "Landmark iVAX platform producing portable, freeze-dried, protective conjugate vaccines on demand in hours from detoxified <em>Escherichia coli</em> lysates."
+    ]
+  },
+  {
+    "title": "Glycosynthase Mutants of Endoglycosidase S2 Show Potent Transglycosylation Activity and Remarkably Relaxed Substrate Specificity for Antibody Glycosylation Remodeling",
+    "authors": "Tiezheng Li, Xin Tong, Qiang Yang, John P. Giddens, Lai-Xi Wang",
+    "journal": "Journal of Biological Chemistry",
+    "year": 2016,
+    "doi": "10.1074/jbc.m116.738765",
+    "pmid": "27288408",
+    "openalexId": "W2409183178",
+    "openalexUrl": "https://openalex.org/W2409183178",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27288408/",
+    "citedByCount": 138,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "engase-glycosynthase-remodeling"
+    ],
+    "notes": [
+      "Engineered EndoS2 glycosynthases (D184M/Q) enabling broad remodeling with high-mannose, hybrid, complex, and truncated N-glycan oxazolines."
+    ]
+  },
+  {
+    "title": "The Haemophilus influenzae HMW1C Protein Is a Glycosyltransferase That Transfers Hexose Residues to Asparagine Sites in the HMW1 Adhesin",
+    "authors": "Susan A. Grass, Cheryl F. Lichti, R. Reid Townsend, Julia Gross, Joseph W. St. Geme",
+    "journal": "PLoS Pathogens",
+    "year": 2010,
+    "doi": "10.1371/journal.ppat.1000919",
+    "pmid": "20523900",
+    "openalexId": "W1988541630",
+    "openalexUrl": "https://openalex.org/W1988541630",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/20523900/",
+    "citedByCount": 138,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "cytoplasmic-n-glycosyltransferases"
+    ],
+    "notes": [
+      "Identification of <em>Haemophilus influenzae</em> HMW1C as the founding cytoplasmic N-glycosyltransferase transferring hexoses to Asn (note: published in <em>PLoS Pathogens</em>)."
+    ]
+  },
+  {
+    "title": "Multiple antigen-presenting system (MAPS) to induce comprehensive B- and T-cell immunity",
+    "authors": "Fan Zhang, Ying-Jie Lu, Richard Malley",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2013,
+    "doi": "10.1073/pnas.1307228110",
+    "pmid": "23898212",
+    "openalexId": "W2045853263",
+    "openalexUrl": "https://openalex.org/W2045853263",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/23898212/",
+    "citedByCount": 133,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "maps-affinity-coupling"
+    ],
+    "notes": [
+      "Original MAPS platform report demonstrating non-covalent biotin–rhizavidin complexation eliciting B- and T-cell immunity (also the landmark glycoconjugate paper)."
+    ]
+  },
+  {
+    "title": "Antimicrobial glycoconjugate vaccines: an overview of classic and modern approaches for protein modification",
+    "authors": "Francesco Berti, Roberto Adamo",
+    "journal": "Chemical Society Reviews",
+    "year": 2018,
+    "doi": "10.1039/c8cs00495a",
+    "pmid": "30277489",
+    "openalexId": "W2895218494",
+    "openalexUrl": "https://openalex.org/W2895218494",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30277489/",
+    "citedByCount": 125,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "cnbr-adh",
+      "reductive-amination",
+      "thioether-sidea"
+    ],
+    "notes": [
+      "Modern vaccine-chemistry review contextualizing licensed Hib-TT (CNBr/ADH) vaccines relative to CDAP and site-selective platforms.",
+      "Comprehensive tutorial review by <strong>Francesco Berti</strong> and <strong>Roberto Adamo</strong> comparing reductive amination against modern licensed and site-selective vaccine chemistries.",
+      "Review summarizing clinical deployment of PedvaxHIB (thioether/OMPC) and Menveo/Menjugate (SIDEA/CRM197) across pediatric immunization programs."
+    ]
+  },
+  {
+    "title": "A highly efficient multienzyme system for the one-step synthesis of a sialyl trisaccharide: in situ generation of sialic acid and N-acetyllactosamine coupled with regeneration of UDP-glucose, UDP-galactose and CMP-sialic acid",
+    "authors": "Yoshitaka Ichikawa, Jennifer Lin Chun Liu, Gwo Jenn Shen, Chi Huey Wong",
+    "journal": "Journal of the American Chemical Society",
+    "year": 1991,
+    "doi": "10.1021/ja00016a073",
+    "pmid": null,
+    "openalexId": "W2086396738",
+    "openalexUrl": "https://openalex.org/W2086396738",
+    "pubmedUrl": null,
+    "citedByCount": 125,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Foundational one-pot multienzyme cascade with in situ CMP-sialic acid regeneration for efficient sialoside synthesis (PMID not indexed in PubMed/OpenAlex)."
+    ]
+  },
+  {
+    "title": "Carbohydrate-Monophosphoryl Lipid A Conjugates Are Fully Synthetic Self-Adjuvanting Cancer Vaccines Eliciting Robust Immune Responses in the Mouse",
+    "authors": "Qianli Wang, Zhifang Zhou, Shouchu Tang, Zhongwu Guo",
+    "journal": "ACS Chemical Biology",
+    "year": 2011,
+    "doi": "10.1021/cb200358r",
+    "pmid": "22013921",
+    "openalexId": "W2019479596",
+    "openalexUrl": "https://openalex.org/W2019479596",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22013921/",
+    "citedByCount": 124,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "self-adjuvanting-glycolipid"
+    ],
+    "notes": [
+      "Carbohydrate–MPLA conjugates (GM3/sTn–MPLA) as fully synthetic self-adjuvanting vaccines (OpenAlex publication_year 2011; print issue Jan 2012)."
+    ]
+  },
+  {
+    "title": "Glyco-engineering in plants to produce human-like N-glycan structures",
+    "authors": "Alexandra Castilho, Herta Steinkellner",
+    "journal": "Biotechnology Journal",
+    "year": 2012,
+    "doi": "10.1002/biot.201200032",
+    "pmid": "22890723",
+    "openalexId": "W2108874048",
+    "openalexUrl": "https://openalex.org/W2108874048",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22890723/",
+    "citedByCount": 122,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "eukaryotic-host-glycoengineering"
+    ],
+    "notes": [
+      "Comprehensive strategy for eliminating plant-specific &beta;1,2-xylose and core &alpha;1,3-fucose and engineering human-like N-glycans in <em>Nicotiana benthamiana</em>."
+    ]
+  },
+  {
+    "title": "Bimolecular chemistry of macromolecules: synthesis of bacterial polysaccharide conjugates with Neisseria meningitidis membrane protein",
+    "authors": "Stephen Marburg, D. Jorn, Richard L. Tolman, Byron Arison, John P. McCauley, Peter J. Kniskern, et al.",
+    "journal": "Journal of the American Chemical Society",
+    "year": 1986,
+    "doi": "10.1021/ja00277a037",
+    "pmid": null,
+    "openalexId": "W1971640619",
+    "openalexUrl": "https://openalex.org/W1971640619",
+    "pubmedUrl": null,
+    "citedByCount": 120,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "thioether-sidea"
+    ],
+    "notes": [
+      "Landmark 1986 Merck paper introducing bigeneric spacer thioether chemistry (PedvaxHIB) with direct amino-acid proof of covalent linkage."
+    ]
+  },
+  {
+    "title": "Boosting Immunity to Small Tumor-Associated Carbohydrates with Bacteriophage Qβ Capsids",
+    "authors": "Zhaojun Yin, Marta Comellas-Aragonès, Sudipa Chowdhury, ... Xuefei Huang",
+    "journal": "ACS Chemical Biology",
+    "year": 2013,
+    "doi": "10.1021/cb400060x",
+    "pmid": "23505965",
+    "openalexId": "W2021878803",
+    "openalexUrl": "https://openalex.org/W2021878803",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/23505965/",
+    "citedByCount": 118,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "vlp-protein-nanoparticle"
+    ],
+    "notes": [
+      "Bacteriophage Qβ capsid glycoconjugates boosting IgG immunity against small tumor-associated carbohydrates."
+    ]
+  },
+  {
+    "title": "Further Studies on the Site-Specific Protein Modification by Microbial Transglutaminase",
+    "authors": "Haruya Sato, Eiko Hayashi, Naoyuki Yamada, Masanobu Yatagai, Yoshiyuki Takahara",
+    "journal": "Bioconjugate Chemistry",
+    "year": 2001,
+    "doi": "10.1021/bc000132h",
+    "pmid": "11562188",
+    "openalexId": "W2005458331",
+    "openalexUrl": "https://openalex.org/W2005458331",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/11562188/",
+    "citedByCount": 101,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "microbial-transglutaminase-conjugation"
+    ],
+    "notes": [
+      "Foundational demonstration of site-specific protein modification (PEGylation) using Ca<sup>2+</sup>-independent microbial transglutaminase."
+    ]
+  },
+  {
+    "title": "A semisynthetic Streptococcus pneumoniae serotype 8 glycoconjugate vaccine",
+    "authors": "Benjamin Schumann, Heung Sik Hahm, Sharavathi G. Parameswarappa, ... Peter H. Seeberger",
+    "journal": "Science Translational Medicine",
+    "year": 2017,
+    "doi": "10.1126/scitranslmed.aaf5347",
+    "pmid": "28275152",
+    "openalexId": "W2592211706",
+    "openalexUrl": "https://openalex.org/W2592211706",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28275152/",
+    "citedByCount": 95,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "synthetic-oligosaccharide-aga"
+    ],
+    "notes": [
+      "Protective semisynthetic Streptococcus pneumoniae serotype 8 tetrasaccharide conjugate vaccine candidate."
+    ]
+  },
+  {
+    "title": "Anti‐Carbohydrate Antibodies Elicited by Polyvalent Display on a Viral Scaffold",
+    "authors": "Eiton Kaltgrad, Sayam Sen Gupta, Sreenivas Punna, ... Ola Blixt",
+    "journal": "ChemBioChem",
+    "year": 2007,
+    "doi": "10.1002/cbic.200700225",
+    "pmid": "17676704",
+    "openalexId": "W2054822993",
+    "openalexUrl": "https://openalex.org/W2054822993",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/17676704/",
+    "citedByCount": 95,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "vlp-protein-nanoparticle"
+    ],
+    "notes": [
+      "Seminal demonstration of anti-carbohydrate antibodies elicited by polyvalent glycan display on a viral capsid scaffold."
+    ]
+  },
+  {
+    "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: IV. THE SYNTHESIS OF THEp-AMINOBENZYL ETHER OF THE SOLUBLE SPECIFIC SUBSTANCE OF TYPE III PNEUMOCOCCUS AND ITS COUPLING WITH PROTEIN",
+    "authors": "Walther F. Goebel, Oswald T. Avery",
+    "journal": "The Journal of Experimental Medicine",
+    "year": 1931,
+    "doi": "10.1084/jem.54.3.431",
+    "pmid": "19869929",
+    "openalexId": "W1999047723",
+    "openalexUrl": "https://openalex.org/W1999047723",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19869929/",
+    "citedByCount": 94,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "diazonium"
+    ],
+    "notes": [
+      "Synthesis of the <em>p</em>-aminobenzyl ether derivative of native <em>Streptococcus pneumoniae</em> type III CPS for protein coupling."
+    ]
+  },
+  {
+    "title": "Biosynthesis of Self‐Assembled Proteinaceous Nanoparticles for Vaccination",
+    "authors": "Chao Pan, Jun Wu, Shuang Qing, ... Hengliang Wang",
+    "journal": "Advanced Materials",
+    "year": 2020,
+    "doi": "10.1002/adma.202002940",
+    "pmid": "32881121",
+    "openalexId": "W3082074638",
+    "openalexUrl": "https://openalex.org/W3082074638",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32881121/",
+    "citedByCount": 93,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "vlp-protein-nanoparticle"
+    ],
+    "notes": [
+      "Nano-B5 platform — in vivo biosynthesis of self-assembled proteinaceous bioconjugate nanoparticles displaying bacterial polysaccharides."
+    ]
+  },
+  {
+    "title": "A platform for glycoengineering a polyvalent pneumococcal bioconjugate vaccine using E. coli as a host",
+    "authors": "Christian M. Harding, Mohamed A. Nasr, Nichollas E. Scott, Guillaume Goyette-Desjardins, Harald Nothaft, Anne E. Mayer, Sthefany M. Chavez, Jeremy Huynh, et al.",
+    "journal": "Nature Communications",
+    "year": 2019,
+    "doi": "10.1038/s41467-019-08869-9",
+    "pmid": "30792408",
+    "openalexId": "W2916340174",
+    "openalexUrl": "https://openalex.org/W2916340174",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30792408/",
+    "citedByCount": 93,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "pgls-o-linked-ost"
+    ],
+    "notes": [
+      "Breakthrough discovery that <em>Acinetobacter</em> PglS transfers glucose-reducing-end <em>Streptococcus pneumoniae</em> capsular polysaccharides in <em>Escherichia coli</em>."
+    ]
+  },
+  {
+    "title": "Biosynthesis of Conjugate Vaccines Using an O-Linked Glycosylation System",
+    "authors": "Chao Pan, Peng Sun, Bo Liu, Haoyu Liang, Zhehui Peng, Yan Dong, Dongshu Wang, Xiankai Liu, et al.",
+    "journal": "mBio",
+    "year": 2016,
+    "doi": "10.1128/mbio.00443-16",
+    "pmid": "27118590",
+    "openalexId": "W2342896712",
+    "openalexUrl": "https://openalex.org/W2342896712",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27118590/",
+    "citedByCount": 89,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "pgll-o-linked-ost"
+    ],
+    "notes": [
+      "Landmark demonstration of PglL bioconjugate vaccine synthesis directly in attenuated <em>Shigella</em> spp. and definition of the 8-residue MOOR recognition motif (note: published in <em>mBio</em>)."
+    ]
+  },
+  {
+    "title": "Phase 1/2 study of a novel 24-valent pneumococcal vaccine in healthy adults aged 18 to 64 years and in older adults aged 65 to 85 years",
+    "authors": "Gurunadh Reddy Chichili, Ronald A. Smulders, Vicki Rice Santos, ... Richard Malley",
+    "journal": "Vaccine",
+    "year": 2022,
+    "doi": "10.1016/j.vaccine.2022.05.079",
+    "pmid": "35690500",
+    "openalexId": "W4282934330",
+    "openalexUrl": "https://openalex.org/W4282934330",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35690500/",
+    "citedByCount": 88,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "maps-affinity-coupling"
+    ],
+    "notes": [
+      "Phase 1/2 randomized trial of 24-valent pneumococcal MAPS vaccine (ASP3772) in healthy adults aged 18–64 and older adults aged 65–85."
+    ]
+  },
+  {
+    "title": "Molecular Analysis of an Alternative N-Glycosylation Machinery by Functional Transfer from Actinobacillus pleuropneumoniae to Escherichia coli",
+    "authors": "Andreas Naegeli, Christine Neupert, Yao-Yun Fan, Chia-Wei Lin, Kristina Poljak, Anna Maria Papini, Flavio Schwarz, Markus Aebi",
+    "journal": "Journal of Biological Chemistry",
+    "year": 2013,
+    "doi": "10.1074/jbc.m113.524462",
+    "pmid": "24275653",
+    "openalexId": "W2022018442",
+    "openalexUrl": "https://openalex.org/W2022018442",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24275653/",
+    "citedByCount": 87,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "cytoplasmic-n-glycosyltransferases"
+    ],
+    "notes": [
+      "Functional transfer of ApNGT into <em>Escherichia coli</em> demonstrating alternative cytoplasmic N-glycosylation and glycopeptide mapping."
+    ]
+  },
+  {
+    "title": "Sugar-Protein Connectivity Impacts on the Immunogenicity of Site-Selective Salmonella O-Antigen Glycoconjugate Vaccines",
+    "authors": "Giuseppe Stefanetti, Qi-Ying Hu, Aimee R. Usera, Zack Robinson, Martin Allan, Alok Kumar Singh, Hidetomo Imase, Jennifer S. Cobb, et al.",
+    "journal": "Angewandte Chemie International Edition",
+    "year": 2015,
+    "doi": "10.1002/anie.201506112",
+    "pmid": "26350581",
+    "openalexId": "W2138865528",
+    "openalexUrl": "https://openalex.org/W2138865528",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/26350581/",
+    "citedByCount": 78,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "microbial-transglutaminase-conjugation"
+    ],
+    "notes": [
+      "Defined single-site coupling of <em>Salmonella typhimurium</em> O-antigen to CRM197 using pH-controlled mTGase-catalyzed modification, showing connectivity impacts bactericidal titers."
+    ]
+  },
+  {
+    "title": "Increased efficiency of Campylobacter jejuni N -oligosaccharyltransferase PglB by structure-guided engineering",
+    "authors": "Julian Ihssen, Juergen G. Haas, Michael Kowarik, Luzia Wiesli, Michael Wacker, Torsten F. Schwede, Linda Thöny-Meyer",
+    "journal": "Open Biology",
+    "year": 2015,
+    "doi": "10.1098/rsob.140227",
+    "pmid": "25833378",
+    "openalexId": "W2102073086",
+    "openalexUrl": "https://openalex.org/W2102073086",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/25833378/",
+    "citedByCount": 76,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Structure-guided engineering of <em>Campylobacter jejuni</em> PglB (including N311V) boosting transfer efficiency of non-native O-antigens."
+    ]
+  },
+  {
+    "title": "The Actinobacillus pleuropneumoniae HMW1C-Like Glycosyltransferase Mediates N-Linked Glycosylation of the Haemophilus influenzae HMW1 Adhesin",
+    "authors": "Kyoung-Jae Choi, Susan A. Grass, Seonghee Paek, Joseph W. St. Geme, Hye-Jeong Yeo",
+    "journal": "PLoS ONE",
+    "year": 2010,
+    "doi": "10.1371/journal.pone.0015888",
+    "pmid": "21209858",
+    "openalexId": "W1967431985",
+    "openalexUrl": "https://openalex.org/W1967431985",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/21209858/",
+    "citedByCount": 76,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "cytoplasmic-n-glycosyltransferases"
+    ],
+    "notes": [
+      "Functional characterization of the <em>Actinobacillus pleuropneumoniae</em> HMW1C-like enzyme (ApHMW1C / ApNGT)."
+    ]
+  },
+  {
+    "title": "Size fractionation of bacterial capsular polysaccharides for their use in conjugate vaccines",
+    "authors": "Paolo Costantino, Francesco Norelli, Aldo Giannozzi, Sandro D’Ascenzi, Antonella Bartoloni, Surinder Kaur, et al.",
+    "journal": "Vaccine",
+    "year": 1999,
+    "doi": "10.1016/s0264-410x(98)00348-x",
+    "pmid": "10195638",
+    "openalexId": "W1972885220",
+    "openalexUrl": "https://openalex.org/W1972885220",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/10195638/",
+    "citedByCount": 76,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "thioether-sidea"
+    ],
+    "notes": [
+      "Essential size-fractionation and oligosaccharide-generation protocol supporting controlled SIDEA meningococcal vaccine manufacturing (Menveo lineage)."
+    ]
+  },
+  {
+    "title": "Efficacy, safety, and immunogenicity of the Shigella sonnei 1790GAHB GMMA candidate vaccine: Results from a phase 2b randomized, placebo-controlled challenge study in adults",
+    "authors": "Robert W. Frenck, Valentino Conti, Pietro Ferruzzi, ... Audino Podda",
+    "journal": "EClinicalMedicine",
+    "year": 2021,
+    "doi": "10.1016/j.eclinm.2021.101076",
+    "pmid": "34430837",
+    "openalexId": "W3194458127",
+    "openalexUrl": "https://openalex.org/W3194458127",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/34430837/",
+    "citedByCount": 71,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "geomv-gmma"
+    ],
+    "notes": [
+      "Phase 2b randomized, placebo-controlled human challenge study (CHIM) of Shigella sonnei 1790GAHB GMMA vaccine."
+    ]
+  },
+  {
+    "title": "Substrate Specificity of Cytoplasmic N-Glycosyltransferase",
+    "authors": "Andreas Naegeli, Gaëlle Michaud, Mario Schubert, Chia-Wei Lin, Christian Lizak, Tamis Darbre, Jean-Louis Reymond, Markus Aebi",
+    "journal": "Journal of Biological Chemistry",
+    "year": 2014,
+    "doi": "10.1074/jbc.m114.579326",
+    "pmid": "24962585",
+    "openalexId": "W2041258165",
+    "openalexUrl": "https://openalex.org/W2041258165",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24962585/",
+    "citedByCount": 70,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "cytoplasmic-n-glycosyltransferases"
+    ],
+    "notes": [
+      "Systematic substrate specificity mapping of cytoplasmic ApNGT showing relaxed acceptor preferences and UDP-Glc dominance."
+    ]
+  },
+  {
+    "title": "1‐Cyano‐4‐dimethylamino pyridinium tetrafluoroborate as a cyanylating agent for the covalent attachment of ligand to polysaccharide resins",
+    "authors": "Joachim Kohn, Meir Wilchek",
+    "journal": "FEBS Letters",
+    "year": 1983,
+    "doi": "10.1016/0014-5793(83)80905-3",
+    "pmid": "19552007",
+    "openalexId": "W1982701194",
+    "openalexUrl": "https://openalex.org/W1982701194",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19552007/",
+    "citedByCount": 70,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "cdap-cyanylation"
+    ],
+    "notes": [
+      "Direct introduction of CDAP as a crystalline, water-soluble cyanylating reagent for polysaccharide activation."
+    ]
+  },
+  {
+    "title": "Booster Vaccination With GVGH Shigella sonnei 1790GAHB GMMA Vaccine Compared to Single Vaccination in Unvaccinated Healthy European Adults: Results From a Phase 1 Clinical Trial",
+    "authors": "Odile Launay, Augustin G. W. Ndiaye, Valentino Conti, ... Audino Podda",
+    "journal": "Frontiers in Immunology",
+    "year": 2019,
+    "doi": "10.3389/fimmu.2019.00335",
+    "pmid": "30906291",
+    "openalexId": "W2921255922",
+    "openalexUrl": "https://openalex.org/W2921255922",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30906291/",
+    "citedByCount": 66,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "geomv-gmma"
+    ],
+    "notes": [
+      "Phase 1 booster trial of GVGH Shigella sonnei 1790GAHB GMMA vaccine in healthy European adults."
+    ]
+  },
+  {
+    "title": "Tyrosine-Directed Conjugation of Large Glycans to Proteins via Copper-Free Click Chemistry",
+    "authors": "Alberto Nilo, Martin Allan, Barbara Brogioni, Daniela Proietti, Vittorio Cattaneo, Stefano Crotti, et al.",
+    "journal": "Bioconjugate Chemistry",
+    "year": 2014,
+    "doi": "10.1021/bc500438h",
+    "pmid": "25415860",
+    "openalexId": "W1982659689",
+    "openalexUrl": "https://openalex.org/W1982659689",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/25415860/",
+    "citedByCount": 64,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "tyr-plp"
+    ],
+    "notes": [
+      "Follow-up 2014 study extending Tyr-directed copper-free click conjugation on CRM197 to large bacterial polysaccharides."
+    ]
+  },
+  {
+    "title": "A Semi-synthetic Oligosaccharide Conjugate Vaccine Candidate Confers Protection against Streptococcus pneumoniae Serotype 3 Infection",
+    "authors": "Sharavathi G. Parameswarappa, Katrin Reppe, Andreas Geissner, ... Peter H. Seeberger",
+    "journal": "Cell chemical biology",
+    "year": 2016,
+    "doi": "10.1016/j.chembiol.2016.09.016",
+    "pmid": "27818299",
+    "openalexId": "W2547196559",
+    "openalexUrl": "https://openalex.org/W2547196559",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/27818299/",
+    "citedByCount": 61,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "synthetic-oligosaccharide-aga"
+    ],
+    "notes": [
+      "AGA-based semisynthetic tetrasaccharide conjugate protecting against Streptococcus pneumoniae serotype 3."
+    ]
+  },
+  {
+    "title": "Non-clinical immunological comparison of a Next-Generation 24-valent pneumococcal conjugate vaccine (VAX-24) using site-specific carrier protein conjugation to the current standard of care (PCV13 and PPV23)",
+    "authors": "Jeff Fairman, Paresh Agarwal, Sandrine Barbanel, C. A. Behrens, Aym Berges, John Burky, et al.",
+    "journal": "Vaccine",
+    "year": 2021,
+    "doi": "10.1016/j.vaccine.2021.03.070",
+    "pmid": "33965258",
+    "openalexId": "W3157937471",
+    "openalexUrl": "https://openalex.org/W3157937471",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33965258/",
+    "citedByCount": 60,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "click-cuaac-spaac"
+    ],
+    "notes": [
+      "Landmark preclinical validation of VAX-24: XpressCF cell-free eCRM197 bearing pAMF clicked via SPAAC to 24 <em>Streptococcus pneumoniae</em> CPS serotypes."
+    ]
+  },
+  {
+    "title": "Heptavalent O-Antigen Bioconjugate Vaccine Exhibiting Differential Functional Antibody Responses Against Diverse Klebsiella pneumoniae Isolates",
+    "authors": "Paeton L. Wantuch, Cory J. Knoot, Lloyd S. Robinson, Evgeny V. VINOGRADOV, Nichollas E. Scott, Christian M. Harding, David A Rosen",
+    "journal": "The Journal of Infectious Diseases",
+    "year": 2024,
+    "doi": "10.1093/infdis/jiae097",
+    "pmid": "38401891",
+    "openalexId": "W4392145425",
+    "openalexUrl": "https://openalex.org/W4392145425",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38401891/",
+    "citedByCount": 59,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pgls-o-linked-ost"
+    ],
+    "notes": [
+      "Heptavalent O-antigen bioconjugate vaccine against diverse <em>Klebsiella pneumoniae</em> isolates demonstrating multi-serotype scalability."
+    ]
+  },
+  {
+    "title": "Semisynthetic glycoconjugate vaccine candidate against Streptococcus pneumoniae serotype 5",
+    "authors": "Marilda P. Lisboa, Naeem Khan, Christopher E. Martin, ... Peter H. Seeberger",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": 2017,
+    "doi": "10.1073/pnas.1706875114",
+    "pmid": "28973947",
+    "openalexId": "W2760873341",
+    "openalexUrl": "https://openalex.org/W2760873341",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28973947/",
+    "citedByCount": 58,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "synthetic-oligosaccharide-aga"
+    ],
+    "notes": [
+      "Semisynthetic Streptococcus pneumoniae serotype 5 conjugate overcoming Pneumosugar (PneV) keto-sugar degradation."
+    ]
+  },
+  {
+    "title": "Site-Specific Glycoconjugation of Protein via Bioorthogonal Tetrazine Cycloaddition with a Genetically Encoded trans -Cyclooctene or Bicyclononyne",
+    "authors": "Takuya Machida, Kathrin Lang, Lin Xue, Jason W. Chin, Nicolas Winssinger",
+    "journal": "Bioconjugate Chemistry",
+    "year": 2015,
+    "doi": "10.1021/acs.bioconjchem.5b00101",
+    "pmid": "25897481",
+    "openalexId": "W2105490688",
+    "openalexUrl": "https://openalex.org/W2105490688",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/25897481/",
+    "citedByCount": 55,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "iedda"
+    ],
+    "notes": [
+      "Landmark demonstration of site-specific protein glycoconjugation via IEDDA reaction between tetrazine-glycans and genetically encoded TCO/BCN."
+    ]
+  },
+  {
+    "title": "Sortase-Mediated Transpeptidation for Site-Specific Modification of Peptides, Glycopeptides, and Proteins",
+    "authors": "Zhimeng Wu, Zhongwu Guo",
+    "journal": "Journal of Carbohydrate Chemistry",
+    "year": 2012,
+    "doi": "10.1080/07328303.2011.635251",
+    "pmid": "22468018",
+    "openalexId": "W2038045247",
+    "openalexUrl": "https://openalex.org/W2038045247",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22468018/",
+    "citedByCount": 49,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "sortase-a-transpeptidation"
+    ],
+    "notes": [
+      "Comprehensive methodological review of sortase-mediated transpeptidation for peptides, glycopeptides, and proteins."
+    ]
+  },
+  {
+    "title": "Synthetic Fragments of Vibrio cholerae O1 Inaba O-Specific Polysaccharide Bound to a Protein Carrier Are Immunogenic in Mice but Do Not Induce Protective Antibodies",
+    "authors": "M. Douglas Meeks, Rina Saksena, Xingquan Ma, Terri K. Wade, Ronald K. Taylor, Pavol Kováč, et al.",
+    "journal": "Infection and Immunity",
+    "year": 2004,
+    "doi": "10.1128/iai.72.7.4090-4101.2004",
+    "pmid": "15213154",
+    "openalexId": "W2092415903",
+    "openalexUrl": "https://openalex.org/W2092415903",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15213154/",
+    "citedByCount": 48,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "squarate"
+    ],
+    "notes": [
+      "In vivo immunogenicity study of squarate-linked synthetic <em>Vibrio cholerae</em> O1 Inaba oligosaccharide-protein vaccine candidates in mice."
+    ]
+  },
+  {
+    "title": "Evaluating the safety, tolerability, and immunogenicity of a 24-valent pneumococcal conjugate vaccine (VAX-24) in healthy adults aged 18 to 64 years: a phase 1/2, double-masked, dose-finding, active-controlled, randomised clinical trial",
+    "authors": "James Wassil, Maggie Sisti, Jeff Fairman, Matthew Davis, Carlos A. Fierro, Sean R. Bennett, et al.",
+    "journal": "The Lancet Infectious Diseases",
+    "year": 2023,
+    "doi": "10.1016/s1473-3099(23)00572-8",
+    "pmid": "38061367",
+    "openalexId": "W4389295939",
+    "openalexUrl": "https://openalex.org/W4389295939",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38061367/",
+    "citedByCount": 47,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "click-cuaac-spaac"
+    ],
+    "notes": [
+      "Phase 1/2 clinical trial demonstrating safety, tolerability, and robust immunogenicity of SPAAC-conjugated VAX-24 versus PCV20 in healthy adults."
+    ]
+  },
+  {
+    "title": "Tetrazine–trans-cyclooctene ligation: Unveiling the chemistry and applications within the human body",
+    "authors": "Elisabetta Grazia Tomarchio, Rita Turnaturi, Erika Saccullo, Vincenzo Patamia, Giuseppe Floresta, Chiara Zagni, et al.",
+    "journal": "Bioorganic Chemistry",
+    "year": 2024,
+    "doi": "10.1016/j.bioorg.2024.107573",
+    "pmid": "38905885",
+    "openalexId": "W4399770799",
+    "openalexUrl": "https://openalex.org/W4399770799",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38905885/",
+    "citedByCount": 45,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "iedda"
+    ],
+    "notes": [
+      "Comprehensive 2024 review covering TCO-tetrazine chemistry, stability, cleavage strategies, and translational biomedical applications."
+    ]
+  },
+  {
+    "title": "Immune response characterization in a human challenge study with a Shigella flexneri 2a bioconjugate vaccine",
+    "authors": "Kristen A. Clarkson, Kawsar R. Talaat, Cristina Alaimo, Patricia A. Martin, August Louis Bourgeois, Anita M. Dreyer, Chad K. Porter, Subhra Chakraborty, et al.",
+    "journal": "EBioMedicine",
+    "year": 2021,
+    "doi": "10.1016/j.ebiom.2021.103308",
+    "pmid": "33813141",
+    "openalexId": "W3141607672",
+    "openalexUrl": "https://openalex.org/W3141607672",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33813141/",
+    "citedByCount": 45,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Human challenge model (CHIM) immune response characterization for Flexyn2a <em>Shigella</em> bioconjugate vaccine."
+    ]
+  },
+  {
+    "title": "Chemoenzymatic synthesis of glycosylphosphatidylinositol-anchored glycopeptides",
+    "authors": "Zhimeng Wu, Xueqing Guo, Zhongwu Guo",
+    "journal": "Chemical Communications",
+    "year": 2010,
+    "doi": "10.1039/c0cc00828a",
+    "pmid": "20574591",
+    "openalexId": "W2070705677",
+    "openalexUrl": "https://openalex.org/W2070705677",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/20574591/",
+    "citedByCount": 45,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "sortase-a-transpeptidation"
+    ],
+    "notes": [
+      "Landmark chemoenzymatic synthesis of GPI-anchored glycopeptides using sortase A."
+    ]
+  },
+  {
+    "title": "A biosynthetic route for polysialylating proteins in Escherichia coli",
+    "authors": "Timothy G. Keys, Michael Wetter, Ivan Hang, Christoph Rutschmann, Simona Russo, Manuela Mally, Michael Steffen, Matthias Zuppiger, et al.",
+    "journal": "Metabolic Engineering",
+    "year": 2017,
+    "doi": "10.1016/j.ymben.2017.10.012",
+    "pmid": "29101090",
+    "openalexId": "W2765368142",
+    "openalexUrl": "https://openalex.org/W2765368142",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29101090/",
+    "citedByCount": 43,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "cytoplasmic-n-glycosyltransferases"
+    ],
+    "notes": [
+      "Stepwise cytoplasmic biosynthetic route using ApNGT priming and sequential glycosyltransferases to polysialylate target proteins in <em>Escherichia coli</em>."
+    ]
+  },
+  {
+    "title": "Functional expression of the capsule polymerase of Neisseria meningitidis serogroup X: A new perspective for vaccine development",
+    "authors": "Timm Fiebig, Francesco Berti, Friedrich Freiberger, Vittoria Pinto, Heike Claus, Maria Rosaria Romano, Daniela Proietti, Barbara Brogioni, et al.",
+    "journal": "Glycobiology",
+    "year": 2013,
+    "doi": "10.1093/glycob/cwt102",
+    "pmid": "24259400",
+    "openalexId": "W2117364171",
+    "openalexUrl": "https://openalex.org/W2117364171",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24259400/",
+    "citedByCount": 42,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Functional recombinant expression of <em>Neisseria meningitidis</em> serogroup X capsule polymerase (CsxA) enabling enzymatic MenX CPS assembly."
+    ]
+  },
+  {
+    "title": "A New Method for Conjugation of Carbohydrates to Proteins Using an Aminooxy-Thiol Heterobifunctional Linker",
+    "authors": "Joanna Kübler-Kiełb, Vince Pozsgay",
+    "journal": "The Journal of Organic Chemistry",
+    "year": 2005,
+    "doi": "10.1021/jo050934b",
+    "pmid": "16095333",
+    "openalexId": "W1976615464",
+    "openalexUrl": "https://openalex.org/W1976615464",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/16095333/",
+    "citedByCount": 40,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "oxime-hydrazone"
+    ],
+    "notes": [
+      "Early vaccine-focused study by <strong>Joanna Kübler-Kiełb</strong> and <strong>Vince Pozsgay</strong> introducing an aminooxy-thiol linker for oxime conjugation of carbohydrates to proteins."
+    ]
+  },
+  {
+    "title": "Safety, Reactogenicity, Immunogenicity, and Dose Selection of 10-Valent Extraintestinal Pathogenic Escherichia coli Bioconjugate Vaccine (VAC52416) in Adults Aged 60-85 Years in a Randomized, Multicenter, Interventional, First-in-Human, Phase 1/2a Study",
+    "authors": "Carlos A. Fierro, Michal Sarnecki, Joachim Doua, Bart Spiessens, Oscar T. Go, Todd A. Davies, Germie van den Dobbelsteen, Jan T. Poolman, et al.",
+    "journal": "Open Forum Infectious Diseases",
+    "year": 2023,
+    "doi": "10.1093/ofid/ofad417",
+    "pmid": "37608916",
+    "openalexId": "W4385778465",
+    "openalexUrl": "https://openalex.org/W4385778465",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/37608916/",
+    "citedByCount": 38,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Phase 1/2a dose-selection study of 10-valent ExPEC10V bioconjugate vaccine in older adults."
+    ]
+  },
+  {
+    "title": "Immunogenicity and safety of a novel ten-valent pneumococcal conjugate vaccine in healthy infants in The Gambia: a phase 3, randomised, double-blind, non-inferiority trial",
+    "authors": "Ed Clarke, Adedapo Olufemi Bashorun, Ikechukwu Adigweme, Mariama Badjie Hydara, Ama Umesi, Ahmed Cherno Futa, et al.",
+    "journal": "The Lancet Infectious Diseases",
+    "year": 2021,
+    "doi": "10.1016/s1473-3099(20)30735-0",
+    "pmid": "33516293",
+    "openalexId": "W3122943777",
+    "openalexUrl": "https://openalex.org/W3122943777",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33516293/",
+    "citedByCount": 37,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "cdap-cyanylation"
+    ],
+    "notes": [
+      "Phase 3 non-inferiority clinical trial comparing CDAP-manufactured Pneumosil (PCV10) against Synflorix (PCV10) in infants in The Gambia."
+    ]
+  },
+  {
+    "title": "Activation of Soluble Polysaccharides with 1-Cyano-4-Dimethylaminopyridine Tetrafluoroborate (CDAP) for Use in Protein–Polysaccharide Conjugate Vaccines and Immunological Reagents. III Optimization of CDAP Activation",
+    "authors": "Andrew Lees, Jaret Barr, Samson Gebretnsae",
+    "journal": "Vaccines",
+    "year": 2020,
+    "doi": "10.3390/vaccines8040777",
+    "pmid": "33353255",
+    "openalexId": "W3115251182",
+    "openalexUrl": "https://openalex.org/W3115251182",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33353255/",
+    "citedByCount": 36,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "cdap-cyanylation"
+    ],
+    "notes": [
+      "Updated CDAP optimization protocol addressing reagent hydrolysis, pH control, and scalability across diverse CPS structures."
+    ]
+  },
+  {
+    "title": "Sortase A-mediated chemoenzymatic synthesis of complex glycosylphosphatidylinositol-anchored protein",
+    "authors": "Zhimeng Wu, Xueqing Guo, Jian Gao, Zhongwu Guo",
+    "journal": "Chemical Communications",
+    "year": 2013,
+    "doi": "10.1039/c3cc47229a",
+    "pmid": "24195111",
+    "openalexId": "W2127350228",
+    "openalexUrl": "https://openalex.org/W2127350228",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24195111/",
+    "citedByCount": 34,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "sortase-a-transpeptidation"
+    ],
+    "notes": [
+      "Sortase A-mediated synthesis of complex, full-length GPI-anchored proteins."
+    ]
+  },
+  {
+    "title": "Comprehensive vaccine design for commensal disease progression",
+    "authors": "Charles H. Jones, Guojian Zhang, Roozbeh Nayerhoda, ... Blaine A. Pfeifer",
+    "journal": "Science Advances",
+    "year": 2017,
+    "doi": "10.1126/sciadv.1701797",
+    "pmid": "29057325",
+    "openalexId": "W2766920391",
+    "openalexUrl": "https://openalex.org/W2766920391",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29057325/",
+    "citedByCount": 32,
+    "isRetracted": false,
+    "roles": [
+      "seminal"
+    ],
+    "usedInProtocols": [
+      "leps-liposomal"
+    ],
+    "notes": [
+      "Original LEPS study demonstrating comprehensive pneumococcal vaccination via liposomal CPS encapsulation plus surface-displayed virulence proteins (also the landmark glycoconjugate paper)."
+    ]
+  },
+  {
+    "title": "Safety, tolerability and immunogenicity of a novel 24-valent pneumococcal vaccine in toddlers: A phase 1 randomized controlled trial",
+    "authors": "Dorota Borys, Richard E. Rupp, Ronald A. Smulders, ... Shite Sebastian",
+    "journal": "Vaccine",
+    "year": 2024,
+    "doi": "10.1016/j.vaccine.2024.02.001",
+    "pmid": "38360475",
+    "openalexId": "W4391825349",
+    "openalexUrl": "https://openalex.org/W4391825349",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38360475/",
+    "citedByCount": 31,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "maps-affinity-coupling"
+    ],
+    "notes": [
+      "Phase 1 randomized controlled trial evaluating safety, tolerability, and immunogenicity of 24-valent MAPS pneumococcal vaccine in toddlers."
+    ]
+  },
+  {
+    "title": "Efficient solid-phase synthesis of meningococcal capsular oligosaccharides enables simple and fast chemoenzymatic vaccine production",
+    "authors": "Timm Fiebig, Christa Litschko, Friedrich Freiberger, Andrea Bethe, Monika Berger, Rita Gerardy-Schahn",
+    "journal": "Journal of Biological Chemistry",
+    "year": 2018,
+    "doi": "10.1074/jbc.ra117.000488",
+    "pmid": "29187601",
+    "openalexId": "W2783201393",
+    "openalexUrl": "https://openalex.org/W2783201393",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29187601/",
+    "citedByCount": 31,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Immobilized solid-phase synthesis of defined-length meningococcal capsular oligosaccharides."
+    ]
+  },
+  {
+    "title": "Linker-free incorporation of carbohydrates into in vitro displayed macrocyclic peptides",
+    "authors": "Seino A. K. Jongkees, Shiori Umemoto, Hiroaki Suga",
+    "journal": "Chemical Science",
+    "year": 2017,
+    "doi": "10.1039/c6sc04381j",
+    "pmid": "28572907",
+    "openalexId": "W2537828836",
+    "openalexUrl": "https://openalex.org/W2537828836",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/28572907/",
+    "citedByCount": 31,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "ribosomal-incorporation-gce-fit"
+    ],
+    "notes": [
+      "Linker-free post-translational carbohydrate installation into FIT-translated macrocyclic peptides via dehydroalanine and thiol sugars."
+    ]
+  },
+  {
+    "title": "Multiple antigen presenting system (MAPS): state of the art and potential applications",
+    "authors": "Richard Malley, Ying-Jie Lu, Shite Sebastian, Fan Zhang, David O. Willer",
+    "journal": "Expert Review of Vaccines",
+    "year": 2024,
+    "doi": "10.1080/14760584.2023.2299384",
+    "pmid": "38174559",
+    "openalexId": "W4390582570",
+    "openalexUrl": "https://openalex.org/W4390582570",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38174559/",
+    "citedByCount": 29,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "maps-affinity-coupling"
+    ],
+    "notes": [
+      "Comprehensive review of MAPS engineering, multivalent manufacturing, and clinical translation."
+    ]
+  },
+  {
+    "title": "Non-Native Amino Acid Click Chemistry-Based Technology for Site-Specific Polysaccharide Conjugation to a Bacterial Protein Serving as Both Carrier and Vaccine Antigen",
+    "authors": "Neeraj Kapoor, Satoshi Uchiyama, Lucy Pill, Leslie Bautista, Angie Sedra, Lu Yin, et al.",
+    "journal": "ACS Omega",
+    "year": 2022,
+    "doi": "10.1021/acsomega.1c07360",
+    "pmid": "35874267",
+    "openalexId": "W4285042509",
+    "openalexUrl": "https://openalex.org/W4285042509",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35874267/",
+    "citedByCount": 28,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "click-cuaac-spaac"
+    ],
+    "notes": [
+      "Detailed study of non-native amino acid click chemistry for site-specific polysaccharide conjugation to dual carrier/antigen bacterial proteins."
+    ]
+  },
+  {
+    "title": "An efficient cell free enzyme-based total synthesis of a meningococcal vaccine candidate",
+    "authors": "Timm Fiebig, Maria Rosaria Romano, Davide Oldrini, Roberto Adamo, Marta Tontini, Barbara Brogioni, Laura Santini, Monika Berger, et al.",
+    "journal": "npj Vaccines",
+    "year": 2016,
+    "doi": "10.1038/npjvaccines.2016.17",
+    "pmid": "29263856",
+    "openalexId": "W2551650437",
+    "openalexUrl": "https://openalex.org/W2551650437",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/29263856/",
+    "citedByCount": 28,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Efficient cell-free enzyme-based total synthesis of a meningococcal vaccine candidate with immunogenic CRM197 conjugates."
+    ]
+  },
+  {
+    "title": "A multi-enzyme machine polymerizes the Haemophilus influenzae type b capsule",
+    "authors": "Javier O. Cifuente, Julia Schulze, Andrea Bethe, Valerio Di Domenico, Christa Litschko, Insa Budde, Lukas Eidenberger, Hauke Thiesler, et al.",
+    "journal": "Nature Chemical Biology",
+    "year": 2023,
+    "doi": "10.1038/s41589-023-01324-3",
+    "pmid": "37277468",
+    "openalexId": "W4379471942",
+    "openalexUrl": "https://openalex.org/W4379471942",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/37277468/",
+    "citedByCount": 26,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Architecture and reconstitution of the <em>Haemophilus influenzae</em> type b (Hib) multi-enzyme capsule polymerase machine Bcs3."
+    ]
+  },
+  {
+    "title": "One-pot preparation of a series of glycoconjugates with predetermined antigen–carrier ratio from oligosaccharides that mimic the O-PS of Vibrio cholerae O:1, serotype Ogawa",
+    "authors": "Rina Saksena, Xingquan Ma, Pavol Kováč",
+    "journal": "Carbohydrate Research",
+    "year": 2003,
+    "doi": "10.1016/s0008-6215(03)00273-8",
+    "pmid": "14670719",
+    "openalexId": "W2036397609",
+    "openalexUrl": "https://openalex.org/W2036397609",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/14670719/",
+    "citedByCount": 25,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "squarate"
+    ],
+    "notes": [
+      "Refined one-pot squarate protocol by <strong>Rina Saksena</strong>, <strong>Xingquan Ma</strong>, and <strong>Pavol Kováč</strong> delivering predetermined antigen:carrier ratios for <em>Vibrio cholerae</em> O1 mimics."
+    ]
+  },
+  {
+    "title": "A minimal sequon sufficient for O-linked glycosylation by the versatile oligosaccharyltransferase PglS",
+    "authors": "Cory J. Knoot, Lloyd S. Robinson, Christian M. Harding",
+    "journal": "Glycobiology",
+    "year": 2021,
+    "doi": "10.1093/glycob/cwab043",
+    "pmid": "33997889",
+    "openalexId": "W3162002312",
+    "openalexUrl": "https://openalex.org/W3162002312",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/33997889/",
+    "citedByCount": 22,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pgls-o-linked-ost"
+    ],
+    "notes": [
+      "Sequon engineering paper defining a minimal ComP-derived peptide motif sufficient for efficient PglS O-linked glycosylation."
+    ]
+  },
+  {
+    "title": "Structural and mechanistic basis of capsule O-acetylation in Neisseria meningitidis serogroup A",
+    "authors": "Timm Fiebig, Johannes Cramer, Andrea Bethe, Petra Baruch, Ute Curth, J.I. Fuehring, Falk F. R. Buettner, Ulrich Felix Vogel, et al.",
+    "journal": "Nature Communications",
+    "year": 2020,
+    "doi": "10.1038/s41467-020-18464-y",
+    "pmid": "32948778",
+    "openalexId": "W3087132608",
+    "openalexUrl": "https://openalex.org/W3087132608",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32948778/",
+    "citedByCount": 22,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "opme-capsular-polymerase"
+    ],
+    "notes": [
+      "Structural and mechanistic elucidation of MenA capsule O-acetylation (CsaC), enabling faithful enzymatic preservation of protective O-acetyl epitopes."
+    ]
+  },
+  {
+    "title": "Engineering a Next-Generation Glycoconjugate-Like Streptococcus pneumoniae Vaccine",
+    "authors": "Andrew B. Hill, Marie Beitelshees, Roozbeh Nayerhoda, Blaine A. Pfeifer, Charles H. Jones",
+    "journal": "ACS Infectious Diseases",
+    "year": 2018,
+    "doi": "10.1021/acsinfecdis.8b00100",
+    "pmid": "30180541",
+    "openalexId": "W2891982289",
+    "openalexUrl": "https://openalex.org/W2891982289",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/30180541/",
+    "citedByCount": 21,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "leps-liposomal"
+    ],
+    "notes": [
+      "Next-generation glycoconjugate-like LEPS vaccine engineering comparing CRM197 surface display with classical PCVs."
+    ]
+  },
+  {
+    "title": "The inverse electron demand diels-alder (IEDDA): A facile bioorthogonal click reaction for development of injectable polysaccharide-based hydrogels for biomedical applications",
+    "authors": "Linying Yan, Zhenzhen Zhao, Yuqian Liu, Seyed Hossein Hosseini, Chengcheng Li, Yang Huang, et al.",
+    "journal": "Carbohydrate Polymers",
+    "year": 2024,
+    "doi": "10.1016/j.carbpol.2024.123142",
+    "pmid": "39843051",
+    "openalexId": "W4405618245",
+    "openalexUrl": "https://openalex.org/W4405618245",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39843051/",
+    "citedByCount": 19,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "iedda"
+    ],
+    "notes": [
+      "Recent 2024/2025 review of IEDDA click chemistry applied to injectable polysaccharide-based biomedical hydrogels."
+    ]
+  },
+  {
+    "title": "Klebsiella pneumoniae bioconjugate vaccine functional durability in mice",
+    "authors": "Paeton L. Wantuch, Cory J. Knoot, Emily C. Marino, Christian M. Harding, David A. Rosen",
+    "journal": "Vaccine",
+    "year": 2024,
+    "doi": "10.1016/j.vaccine.2024.126536",
+    "pmid": "39571358",
+    "openalexId": "W4404554324",
+    "openalexUrl": "https://openalex.org/W4404554324",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/39571358/",
+    "citedByCount": 16,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pgls-o-linked-ost"
+    ],
+    "notes": [
+      "Functional durability study of PglS-derived <em>Klebsiella pneumoniae</em> bioconjugate vaccines in mice (published early 2025 issue)."
+    ]
+  },
+  {
+    "title": "Retraction",
+    "authors": "Zhiwen Zhang, Jeffrey C. Gildersleeve, Yuying Yang, ... Peter G. Schultz",
+    "journal": "Science",
+    "year": 2009,
+    "doi": "10.1126/science.326.5957.1187-a",
+    "pmid": "19965450",
+    "openalexId": "W4238807903",
+    "openalexUrl": "https://openalex.org/W4238807903",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/19965450/",
+    "citedByCount": 16,
+    "isRetracted": false,
+    "roles": [
+      "retraction_note"
+    ],
+    "usedInProtocols": [
+      "ribosomal-incorporation-gce-fit"
+    ],
+    "notes": [
+      "Official Science retraction notice (Vol. 326, p. 1187, Nov 27, 2009) retracting Zhang et al. (2004, doi:10.1126/science.1089509) due to inability to reproduce results."
+    ]
+  },
+  {
+    "title": "Chemoenzymatic Synthesis of the Human CD52 and CD24 Antigen Analogues",
+    "authors": "Zhimeng Wu, Xueqing Guo, Guofeng Gu, Zhongwu Guo",
+    "journal": "Organic Letters",
+    "year": 2013,
+    "doi": "10.1021/ol4028144",
+    "pmid": "24147914",
+    "openalexId": "W2025651222",
+    "openalexUrl": "https://openalex.org/W2025651222",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/24147914/",
+    "citedByCount": 15,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "sortase-a-transpeptidation"
+    ],
+    "notes": [
+      "Chemoenzymatic synthesis of human CD52 and CD24 glycoprotein antigen analogs via sortase A ligation."
+    ]
+  },
+  {
+    "title": "Conjugating Low Molecular Mass Carbohydrates to Proteins 2. Recovery of Excess Ligand Used in the Conjugation Reaction",
+    "authors": "Rina Saksena, A. Ya. Chernyak, Emmanuel Poirot, Pavol Kováč",
+    "journal": "Methods in Enzymology",
+    "year": 2003,
+    "doi": "10.1016/s0076-6879(03)01011-5",
+    "pmid": "12968362",
+    "openalexId": "W313808423",
+    "openalexUrl": "https://openalex.org/W313808423",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/12968362/",
+    "citedByCount": 10,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "squarate"
+    ],
+    "notes": [
+      "Companion <em>Methods in Enzymology</em> protocol demonstrating high-efficiency recovery of expensive excess squarate-activated oligosaccharide ligand."
+    ]
+  },
+  {
+    "title": "Tetrazine Glycoconjugate for Pretargeted Positron Emission Tomography Imaging of trans-Cyclooctene-Functionalized Molecular Spherical Nucleic Acids",
+    "authors": "Tatsiana Auchynnikava, Antti Äärelä, Heidi Liljenbäck, Juulia Järvinen, Putri Andriana, Luciana Kovacs, et al.",
+    "journal": "ACS Omega",
+    "year": 2023,
+    "doi": "10.1021/acsomega.3c04041",
+    "pmid": "38075748",
+    "openalexId": "W4388977058",
+    "openalexUrl": "https://openalex.org/W4388977058",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/38075748/",
+    "citedByCount": 8,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "iedda"
+    ],
+    "notes": [
+      "Pretargeted PET imaging application using a radiolabeled tetrazine glycoconjugate engaging TCO in vivo."
+    ]
+  },
+  {
+    "title": "Liposomal Encapsulation of Polysaccharides (LEPS) as an Effective Vaccine Strategy to Protect Aged Hosts Against S. pneumoniae Infection",
+    "authors": "Manmeet Bhalla, Roozbeh Nayerhoda, Essi Y. I. Tchalla, ... Elsa N. Bou Ghanem",
+    "journal": "Frontiers in Aging",
+    "year": 2021,
+    "doi": "10.3389/fragi.2021.798868",
+    "pmid": "35291600",
+    "openalexId": "W4225516613",
+    "openalexUrl": "https://openalex.org/W4225516613",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/35291600/",
+    "citedByCount": 8,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "leps-liposomal"
+    ],
+    "notes": [
+      "Preclinical aged-host efficacy showing LEPS protection against Streptococcus pneumoniae challenge in older mice."
+    ]
+  },
+  {
+    "title": "Immunogenicity and protective efficacy of a prototype pneumococcal bioconjugate vaccine",
+    "authors": "Javid Aceil, Amy V. Paschall, Cory J. Knoot, Lloyd S. Robinson, Nichollas E. Scott, Mario Federico Feldman, Christian M. Harding, Fikri Y. Avci",
+    "journal": "Vaccine",
+    "year": 2022,
+    "doi": "10.1016/j.vaccine.2022.09.018",
+    "pmid": "36115800",
+    "openalexId": "W4296125928",
+    "openalexUrl": "https://openalex.org/W4296125928",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/36115800/",
+    "citedByCount": 7,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "pgls-o-linked-ost"
+    ],
+    "notes": [
+      "Immunogenicity and protective efficacy evaluation of a prototype PglS-generated pneumococcal bioconjugate vaccine."
+    ]
+  },
+  {
+    "title": "Ribosomal Translation and Display Selection of Cyclic Glycopeptides through Genetic Reprogramming",
+    "authors": "Jason Johansen-Leete, Yichen Zhong, Beiyuan Cui, ... Richard J. Payne",
+    "journal": "Journal of the American Chemical Society",
+    "year": 2026,
+    "doi": "10.1021/jacs.5c22682",
+    "pmid": "41779940",
+    "openalexId": "W7133520838",
+    "openalexUrl": "https://openalex.org/W7133520838",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/41779940/",
+    "citedByCount": 4,
+    "isRetracted": false,
+    "roles": [
+      "glycoconjugate_landmark"
+    ],
+    "usedInProtocols": [
+      "ribosomal-incorporation-gce-fit"
+    ],
+    "notes": [
+      "Verified direct ribosomal incorporation of glycosyl-dipeptides via flexizyme initiation codon reprogramming coupled with mRNA display (RaPID) selection of α-L-fucosylated and β-D-GalNAc cyclic glycopeptides."
+    ]
+  },
+  {
+    "title": "Extended Polysaccharide Analysis within the Liposomal Encapsulation of Polysaccharides System",
+    "authors": "Roozbeh Nayerhoda, Dongwon Park, Charles H. Jones, Elsa N. Bou Ghanem, Blaine A. Pfeifer",
+    "journal": "Materials",
+    "year": 2020,
+    "doi": "10.3390/ma13153320",
+    "pmid": "32722578",
+    "openalexId": "W3043860716",
+    "openalexUrl": "https://openalex.org/W3043860716",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/32722578/",
+    "citedByCount": 3,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "leps-liposomal"
+    ],
+    "notes": [
+      "Analytical methods for extended CPS quantification, stability, and retention inside LEPS liposomal carriers."
+    ]
+  },
+  {
+    "title": "Efficacy, safety, and immunogenicity of a nine-valent vaccine (ExPEC9V) for the prevention of invasive Escherichia coli disease in older adults: a phase 3, randomised, placebo-controlled trial (E.mbrace)",
+    "authors": "Marc J. M. Bonten, Christopher C Butler, Andrew Edwards, Stefan Gravenstein, Hiroshi Ikeda, Işık Somuncu Johansen, Merel M. C. Lambregts, Tetsuya Matsumoto, et al.",
+    "journal": "The Lancet Infectious Diseases",
+    "year": 2026,
+    "doi": "10.1016/s1473-3099(26)00469-x",
+    "pmid": "42863477",
+    "openalexId": "W7221561612",
+    "openalexUrl": "https://openalex.org/W7221561612",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/42863477/",
+    "citedByCount": 1,
+    "isRetracted": false,
+    "roles": [
+      "clinical"
+    ],
+    "usedInProtocols": [
+      "pglb-n-linked-ost"
+    ],
+    "notes": [
+      "Phase 3 E.mbrace trial (NCT04899336; n = 17,701) of ExPEC9V: stopped Feb 2025 for futility (VE 14.63%, 95% CI -106.57 to 65.38) despite robust, sustained IgG responses."
+    ]
+  }
+]

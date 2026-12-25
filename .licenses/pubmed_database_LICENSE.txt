@@ -1,0 +1,17 @@
+PubMed / NCBI Database License & Terms Acknowledgment
+======================================================
+Skill: pubmed_database
+Date / Timestamp: 2026-12-25 (2026-12-25T01:13:26Z)
+Project: Glycoconjugate Protocols Atlas
+
+Terms & Policies URLs:
+- https://pubmed.ncbi.nlm.nih.gov/disclaimer/
+- https://www.ncbi.nlm.nih.gov/home/about/policies/
+
+Notification Recorded:
+Users and automated workflows using PubMed / NCBI E-utilities data should
+review the disclaimer and policies at the URLs above and always check the
+individual license of each retrieved paper for any reuse or redistribution
+restrictions. PubMed identifiers (PMIDs) and URLs are used strictly for
+bibliographic cross-referencing and verification, attributed in
+data/sources.json and data/protocols.json.
