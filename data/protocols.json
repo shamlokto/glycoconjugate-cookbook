@@ -5882,7 +5882,7 @@
         "materials": [
           "Engineered single-Cys protein (TEC) or purified Dha-protein prepared via DBHDA or Sep conversion (radical C–C route)",
           "TEC (<strong>Dondoni</strong> 2009): alkene/allyl/pentenyl glycoside (50–200 eq) + water-soluble photoinitiator (LAP, 0.5–2 mM; note DPAP is poorly water-soluble and requires DMF/MeOH cosolvent)",
-          "Radical Dha: alkyl/glycosyl halide radical precursor (100–500 eq) + NaBH<sub>4</sub> (<strong>Wright</strong> &amp; <strong>Davis</strong> 2016) or Zn/Cu with alkyl iodides (<strong>Yang</strong> &amp; <strong>Park</strong> 2016)",
+          "Radical Dha: alkyl/glycosyl halide radical precursor (100–500 eq) + NaBH<sub>4</sub> (<strong>Wright</strong> & <strong>Davis</strong> 2016) or Zn/Cu with alkyl iodides (<strong>Yang</strong> & <strong>Park</strong> 2016)",
           "Degassed aqueous buffer (50 mM sodium phosphate, pH 7.0–7.4; oxygen strictly excluded!)",
           "365 nm UV LED (TEC only; 2016 Dha C–C routes are light-free); Schlenk/Ar glovebox setup"
         ],
@@ -5896,7 +5896,7 @@
           {
             "step": 2,
             "title": "Radical initiation (TEC or Dha C-C route)",
-            "details": "For thiol-ene (TEC, <strong>Dondoni</strong> 2009): add alkene-glycoside (50–200 eq) and water-soluble photoinitiator (e.g., LAP, 1–2 mM; add DMF/MeOH cosolvent if using DPAP) to reduced Cys-protein and irradiate with narrow-band 365 nm LED for 15–60 min at RT. For radical Dha C–C addition: add alkyl/glycosyl halide precursor (excess) and freshly prepared NaBH<sub>4</sub> (<strong>Wright</strong> &amp; <strong>Davis</strong> 2016) or Zn/Cu with alkyl iodides (<strong>Yang</strong> &amp; <strong>Park</strong> 2016) to Dha-protein in degassed pH 7.0–7.4 buffer at 4–25 °C for 30–180 min (no light required).",
+            "details": "For thiol-ene (TEC, <strong>Dondoni</strong> 2009): add alkene-glycoside (50–200 eq) and water-soluble photoinitiator (e.g., LAP, 1–2 mM; add DMF/MeOH cosolvent if using DPAP) to reduced Cys-protein and irradiate with narrow-band 365 nm LED for 15–60 min at RT. For radical Dha C–C addition: add alkyl/glycosyl halide precursor (excess) and freshly prepared NaBH<sub>4</sub> (<strong>Wright</strong> & <strong>Davis</strong> 2016) or Zn/Cu with alkyl iodides (<strong>Yang</strong> & <strong>Park</strong> 2016) to Dha-protein in degassed pH 7.0–7.4 buffer at 4–25 °C for 30–180 min (no light required).",
             "conditions": "TEC: 365 nm, 15–60 min; Dha: light-free, 4–25 °C, 0.5–3 h (Ar)"
           },
           {
@@ -6687,7 +6687,7 @@
         "Bypasses cellular membrane uptake barriers and aminoacyl-tRNA synthetase active-site editing limitations that plagued early in vivo GCE claims"
       ],
       "cons": [
-        "Historically compromised by the high-profile retraction of <strong>Zhang</strong>, <strong>Wong</strong> &amp; <strong>Schultz</strong> (2004, Science; retracted 2009) — in vivo amber-suppression incorporation of intact glycosylated amino acids remains unvalidated in bacteria",
+        "Historically compromised by the high-profile retraction of <strong>Zhang</strong>, <strong>Wong</strong> & <strong>Schultz</strong> (2004, <em>Science</em>; retracted 2009) — in vivo amber-suppression incorporation of intact glycosylated amino acids remains unvalidated in bacteria",
         "Strictly limited to small sugars (monosaccharides / small glycosyl-dipeptides) and tiny peptide discovery scales (picomole–nanomole); cannot incorporate bacterial CPS polysaccharides or produce gram-scale vaccines",
         "Ribosome exit-tunnel and EF-Tu steric constraints strongly restrict internal (elongation-site) incorporation of bulky glycosyl amino acids compared to AUG initiation reprogramming",
         "Requires delicate chemical synthesis of activated glycosyl-dipeptide esters and specialized purified PURE/FIT translation extracts"

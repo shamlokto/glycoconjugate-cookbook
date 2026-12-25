@@ -118,7 +118,7 @@
       title,
       sub,
       glycanChain(52, 110, bg, bd, s1.left || 'Polysaccharide') +
-      '<text x="118" y="114" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" fill="' + C.ink + '">' + esc(s1.group || '') + '</text>' +
+      '<text x="72" y="82" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" font-weight="600" fill="' + fg + '">' + esc(s1.group || '') + '</text>' +
       arrow(168, 110, 260, a1.top, a1.bot, bd) +
       '<rect x="270" y="84" width="144" height="52" rx="8" fill="' + C.card + '" stroke="' + bd + '" stroke-width="1.5"/>' +
       '<text x="342" y="106" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="' + C.ink + '">' + esc(s2.title) + '</text>' +
@@ -339,7 +339,7 @@
         'PglB Bacterial N-Linked Oligosaccharyltransferase (PGCT)',
         'Campylobacter jejuni OST transfers LLO-borne glycans en bloc onto D/E-X1-N-X2-S/T sequons in E. coli periplasm',
         '<rect x="24" y="64" width="712" height="22" rx="4" fill="#ECEAE3" stroke="' + C.line + '"/>' +
-        '<text x="160" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">Inner Membrane (Und-PP-LLO)</text>' +
+        '<text x="138" y="79" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.slate + '">Inner Membrane (Und-PP-LLO)</text>' +
         '<text x="576" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">Flipped by Wzx / PglK (Periplasm)</text>' +
         '<rect x="115" y="76" width="16" height="32" rx="3" fill="' + C.t2Bg + '" stroke="' + C.t2 + '" stroke-width="1.3"/>' +
         '<text x="123" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="' + C.t2 + '">PP</text>' +
@@ -364,7 +364,7 @@
         'PglS Acinetobacter O-Linked OST (Glucose Reducing-End Compatible)',
         'Unlocks direct in vivo bioconjugation of Streptococcus pneumoniae CPS carrying a reducing-end glucose (Glc)',
         '<rect x="24" y="64" width="712" height="22" rx="4" fill="#ECEAE3" stroke="' + C.line + '"/>' +
-        '<text x="160" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">Inner Membrane (Und-PP-CPS)</text>' +
+        '<text x="138" y="79" text-anchor="start" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.slate + '">Inner Membrane (Und-PP-CPS)</text>' +
         '<text x="576" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">E. coli Periplasmic Platform</text>' +
         '<rect x="115" y="76" width="16" height="32" rx="3" fill="' + C.t1Bg + '" stroke="' + C.t1 + '" stroke-width="1.3"/>' +
         '<text x="123" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="' + C.t1 + '">PP</text>' +
