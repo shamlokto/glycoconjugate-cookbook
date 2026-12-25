@@ -300,7 +300,89 @@
       "Polysaccharide chain-length distribution remains governed by native Wzy/Wzz machinery rather than synthetic chemical sizing, generating microheterogeneous glycoform ladders.",
       "Endotoxin (LPS) removal is mandatory because production occurs in a Gram-negative <em>Escherichia coli</em> host; titers per liter can lag classical chemical conjugation for recalcitrant serotypes."
     ],
-    "caveats": "PglB is incompatible with glucose-reducing-end <em>Streptococcus pneumoniae</em> capsules unless the pathway is engineered to install an unnatural linker sugar (which alters the native reducing-end epitope) or replaced with an alternative O-OST such as PglS. Notably, clinical proof-of-safety does not guarantee efficacy: the Phase 3 E.mbrace trial of PglB-derived ExPEC9V was stopped in February 2025 (VE 14.63%, 95% CI -106.57 to 65.38) despite strong humoral immunogenicity, underscoring that correlate-of-protection uncertainty—rather than bioconjugation chemistry—remains a major hurdle for novel bacterial targets."
+    "caveats": "PglB is incompatible with glucose-reducing-end <em>Streptococcus pneumoniae</em> capsules unless the pathway is engineered to install an unnatural linker sugar (which alters the native reducing-end epitope) or replaced with an alternative O-OST such as PglS. Notably, clinical proof-of-safety does not guarantee efficacy: the Phase 3 E.mbrace trial of PglB-derived ExPEC9V was stopped in February 2025 (VE 14.63%, 95% CI -106.57 to 65.38) despite strong humoral immunogenicity, underscoring that correlate-of-protection uncertainty—rather than bioconjugation chemistry—remains a major hurdle for novel bacterial targets.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Runs start-to-finish in any standard molecular microbiology lab with shaking incubators, a refrigerated centrifuge, a peristaltic/gravity Ni-NTA setup, and access to SEC and endotoxin testing.",
+      "prerequisiteSkills": [
+        "Plasmid transformation, antibiotic selection, and baffled shake-flask <em>Escherichia coli</em> induction",
+        "Periplasmic osmotic shock / lysozyme extraction and gravity or FPLC Ni-NTA affinity purification",
+        "SDS-PAGE, dual-channel Western blotting, and sterile endotoxin-aware handling for mouse studies"
+      ],
+      "equipmentNeeded": [
+        "Shaking incubator (30–37 °C, 220 rpm) with two 2.5 L baffled flasks",
+        "Refrigerated centrifuge (≥12,000 × g for 500 mL bottles and 4,000 × g for Amicon spin tubes)",
+        "Spectrophotometer (OD600 and A280 / BCA plate reader)",
+        "Gravity-flow Ni-NTA column (20 mL) and FPLC with Superdex 200 Increase 10/300 GL (or HiLoad 16/600)",
+        "SDS-PAGE / Western blot rig, cold room (4 °C), and LAL endotoxin reader (or outsourced QC)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Terrific Broth (TB) + Selection Antibiotics (1 L)",
+          "recipe": "Dissolve 12 g tryptone, 24 g yeast extract, and 4 mL glycerol in 900 mL water; autoclave. After cooling, add 100 mL sterile 10× potassium phosphate buffer (0.17 M KH2PO4, 0.72 M K2HPO4, autoclaved separately). Store at RT (use within 1 week) and add filter-sterilized antibiotics just before use (e.g., 50 µg/mL kanamycin, 100 µg/mL ampicillin, 34 µg/mL chloramphenicol depending on plasmid set)."
+        },
+        {
+          "name": "Inducer Stocks (1 M IPTG & 20% w/v L-Arabinose)",
+          "recipe": "IPTG (1 M): dissolve 2.38 g IPTG in 10 mL ultrapure water, 0.22 µm filter, aliquot 1 mL, store at −20 °C (≥6 months). L-Arabinose (20% w/v): dissolve 10 g L-arabinose in 50 mL ultrapure water (gentle warming), 0.22 µm filter, store at 4 °C (3 months) or −20 °C (1 year)."
+        },
+        {
+          "name": "Periplasmic Osmotic Shock Buffer (200 mL)",
+          "recipe": "Dissolve 40 g sucrose (20% w/v) and 0.727 g Tris base (30 mM) in 170 mL water, adjust to pH 8.0 with HCl, add 0.4 mL of 0.5 M EDTA (1 mM final), bring to 200 mL. Chill at 4 °C (stable 1 month). Add lysozyme (1 mg/mL) and EDTA-free protease inhibitor tablets immediately before use; prepare paired hypotonic release buffer (20 mM Tris-HCl pH 7.4, 5 mM MgCl2) to neutralize EDTA before Ni-NTA."
+        },
+        {
+          "name": "Ni-NTA Buffers A, Triton Wash & B (pH 7.4)",
+          "recipe": "Buffer A (500 mL): 50 mM Tris-HCl pH 7.4, 300 mM NaCl, 20 mM imidazole (0.681 g). On-column LPS wash (100 mL): Buffer A supplemented with 0.1% (v/v) Triton X-114 (100 µL), kept strictly at 4 °C (below the 22 °C cloud point). Buffer B (100 mL): 50 mM Tris-HCl pH 7.4, 300 mM NaCl, 250 mM imidazole (1.702 g). Filter (0.22 µm), store at 4 °C (1 month)."
+        },
+        {
+          "name": "Endotoxin-Low PBS Storage Buffer (1 L)",
+          "recipe": "Prepare using endotoxin-free water (137 mM NaCl, 2.7 mM KCl, 10 mM Na2HPO4, 1.8 mM KH2PO4, adjust to pH 7.2–7.4). Sterile-filter (0.22 µm) into pyrogen-free bottles; store at 4 °C (1 month). Keep strictly ≤pH 7.4 to protect labile O-acetyl epitopes."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1 L E. coli CLM24 ΔwaaL Shake-Flask Culture to Mouse-Ready Prep",
+        "summary": "1) Inoculate two 2.5 L baffled flasks (500 mL TB + antibiotics each = 1 L total) with 5 mL each (1:100) of overnight <em>E. coli</em> CLM24 Δ<em>waaL</em> harboring (i) C2-acetamido O-antigen locus (e.g., <em>Shigella flexneri</em> 2a), (ii) IPTG-inducible <em>Campylobacter jejuni</em> <em>pglB</em> (WT or N311V), and (iii) arabinose-inducible Sec-rEPA-His6 (4× DQNAT sequons, ~67 kDa). Grow at 37 °C, 220 rpm to OD600 = 0.6–0.8 (~2.5–3 h). 2) Cool incubator to 30 °C; induce by adding 500 µL of 1 M IPTG (0.5 mM final) and 10 mL of 20% (w/v) L-arabinose (0.2% final) split evenly across both flasks (250 µL IPTG + 5 mL arabinose per 500 mL flask). Incubate 18–20 h at 30 °C, 220 rpm (expected final OD600 ≈ 4–6; wet cell pellet ≈ 14–16 g). 3) Harvest cells (4,000 × g, 20 min, 4 °C) in four 250 mL bottles. Resuspend combined ~15 g pellet gently in 75 mL (5 mL/g) ice-cold sucrose osmotic shock buffer + 75 mg lysozyme; invert gently 30 min on ice. Spin 10,000 × g, 20 min, 4 °C and save supernatant S1 (~75 mL). 4) Resuspend pellet in 75 mL ice-cold 20 mM Tris-HCl pH 7.4, 5 mM MgCl2 + 150 U Benzonase; rock 15 min on ice, spin 12,000 × g, 20 min, 4 °C, and save supernatant S2 (~75 mL). Pool S1 + S2 (~150 mL), add NaCl to 300 mM (2.63 g), imidazole to 20 mM (3 mL of 1 M stock), and MgCl2 to 5 mM (0.75 mL of 1 M stock to quench EDTA from S1 so Ni2+ stays bound to the resin). Check pH = 7.4 and clarify through a 0.45 µm syringe/bottle-top filter. 5) Equilibrate 2 mL settled Ni-NTA agarose in a 20 mL gravity column with 20 mL Buffer A at 4 °C. Load ~150 mL lysate at ~1–2 mL/min. Wash with 40 mL (20 CV) cold Buffer A, then 50 mL (25 CV) cold Buffer A + 0.1% Triton X-114 (reduces LPS >10-fold), then 40 mL (20 CV) detergent-free Buffer A. Elute in 5 × 1 mL Buffer B fractions into 1.5 mL tubes on ice; check A280 / SDS-PAGE. 6) Pool peak fractions (~3 mL), concentrate to 1.0–1.5 mL in an Amicon Ultra-15 (30 kDa MWCO, 4,000 × g, 4 °C), and inject onto HiLoad 16/600 Superdex 200 pg (or two 0.5 mL runs on Superdex 200 Increase 10/300 GL) in endotoxin-low PBS pH 7.2–7.4 at 4 °C. Pool the high-MW glycoconjugate ladder fractions (eluting earlier than ~67 kDa free rEPA-His6). 7) Pass pooled conjugate through a pre-equilibrated Mustang E syringe membrane (or EndoTrap HD 1 mL column; alternatively run 3 cloud-point cycles with 1% v/v Triton X-114: 4 °C 15 min → 37 °C 10 min → 14,000 × g 10 min at 25 °C) and sterile-filter through 0.22 µm PVDF into pyrogen-free cryovials. Quantify protein (BCA) and polysaccharide (anthrone) and measure LAL endotoxin before mouse dosing.",
+        "inputs": [
+          "1 L Terrific Broth (2 × 500 mL in 2.5 L baffled flasks) + 10 mL overnight <em>E. coli</em> CLM24 Δ<em>waaL</em> starter",
+          "500 µL of 1 M IPTG (0.5 mM final) + 10 mL of 20% (w/v) L-arabinose (0.2% final)",
+          "75 mL sucrose/Tris/EDTA/lysozyme shock buffer (75 mg lysozyme) + 75 mL Tris/MgCl2/Benzonase release buffer",
+          "2 mL settled Ni-NTA agarose, 50 mL 0.1% Triton X-114 cold wash, Superdex 200 SEC, and Mustang E / EndoTrap HD filter"
+        ],
+        "expectedYield": "1–5 mg purified bioconjugate per L shake-flask (50–300 mg/L in fed-batch bioreactors); typical PS:protein mass ratio 0.2–0.6:1 (w/w), supplying ~200–1,000 mouse doses at 2–5 µg polysaccharide/dose."
+      },
+      "whatSuccessLooksLike": [
+        "Clear, slightly viscous (non-milky) periplasmic supernatant S1 + S2 without heavy cytoplasmic protein cloudiness; clean baseline-resolved high-MW peak before the ~67 kDa unglycosylated rEPA shoulder on Superdex 200.",
+        "Dual-channel Western blot shows overlapping ladder bands (typically ~85–160+ kDa) reactive to both anti-His6/anti-EPA and anti-O-antigen serum, absent in the PglB-inactive (D54N/E316A) and sequon-KO (Asn→Gln) controls.",
+        "Endotoxin <10–20 EU/µg polysaccharide (ideally <0.1–1 EU/µg for cytokine-sensitive mouse assays) and ≥80% intact O-acetylation relative to native O-antigen by 1H NMR or Hestrin assay."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Ni-NTA column turns pale/white and target protein flows through",
+          "likelyCause": "Unneutralized 1 mM EDTA in the sucrose osmotic shock supernatant stripped Ni2+ ions off the resin, or pH drifted below 7.0.",
+          "fix": "Supplement pooled periplasmic extract with 5 mM MgCl2 (or CaCl2) and verify pH 7.4 before loading, switch to EDTA-free Tris-sucrose-lysozyme extraction, or use EDTA-tolerant Ni Sepharose excel resin."
+        },
+        {
+          "problem": "Strong unglycosylated rEPA band (~67 kDa) with little or no high-MW ladder",
+          "likelyCause": "Excess carrier expression overwhelming Und-PP-O-antigen supply, incompatible non-C2-acetamido reducing end, or PglB misfolding at 37 °C.",
+          "fix": "Verify C2-acetamido reducing-end identity; drop induction temperature to 25–30 °C, reduce L-arabinose 5- to 10-fold (0.02–0.05%) to slow carrier flux relative to O-antigen synthesis, or swap to engineered PglB (N311V)."
+        },
+        {
+          "problem": "High residual endotoxin (>100 EU/µg) despite Ni-NTA purification",
+          "likelyCause": "Free LPS/lipid A co-purifying with hydrophobic patches on rEPA or shedding from plasticware.",
+          "fix": "Perform an extended 50 mL on-column 0.1% (v/v) Triton X-114 wash at 4 °C followed by 40 mL detergent-free wash, add a Mustang E or EndoTrap HD polishing step, and verify all SEC buffers use pyrogen-free water."
+        },
+        {
+          "problem": "Smearing or loss of anti-O-antigen reactivity in Western blot after purification",
+          "likelyCause": "Over-alkaline buffer exposure (pH >8.2) or warm storage hydrolyzing base-labile O-acetyl epitopes.",
+          "fix": "Keep all extraction, Ni-NTA, and SEC buffers at pH 7.2–7.4 and 4 °C; avoid boiling samples for >5 min in SDS loading dye when assessing heat-sensitive epitopes."
+        }
+      ],
+      "safetyNotes": [
+        "Handle recombinant <em>E. coli</em> cultures under BSL-1 (or BSL-2 if expressing virulence-associated O-antigen clusters); autoclave all liquid waste and cell pellets prior to disposal.",
+        "LPS/endotoxin is pyrogenic and can trigger septic shock in vivo — verify LAL endotoxin levels and sterility (0.22 µm filtration) before injecting mice; never assume Gram-negative Ni-NTA eluates are endotoxin-free.",
+        "Triton X-114 and imidazole are irritants; wear gloves and eye protection and dispose of Triton X-114-containing wash waste as chemical hazardous waste rather than down the sink."
+      ]
+    }
   },
   {
     "id": "eukaryotic-host-glycoengineering",
@@ -515,7 +597,73 @@
       "Complex multi-gene engineering can slow cell growth, reduce secreted titers, or destabilize over long manufacturing runs (notably reported for highly sialylated yeast clones).",
       "Residual microheterogeneity (partial site occupancy, incomplete galactosylation/sialylation) persists compared with synthetic or chemoenzymatic remodeling."
     ],
-    "caveats": "While often grouped with bioconjugation, eukaryotic host glycoengineering is fundamentally distinct from bacterial PGCT: it optimizes endogenous mammalian-type N- and O-glycans on biotherapeutics (antibodies, enzymes, viral subunit antigens) rather than attaching bacterial polysaccharide antigens to carrier proteins. Low-pH viral inactivation or Protein A elution steps can hydrolyze acid-labile sialic acids and migrate/remove O-acetyl groups if not carefully buffered and time-limited."
+    "caveats": "While often grouped with bioconjugation, eukaryotic host glycoengineering is fundamentally distinct from bacterial PGCT: it optimizes endogenous mammalian-type N- and O-glycans on biotherapeutics (antibodies, enzymes, viral subunit antigens) rather than attaching bacterial polysaccharide antigens to carrier proteins. Low-pH viral inactivation or Protein A elution steps can hydrolyze acid-labile sialic acids and migrate/remove O-acetyl groups if not carefully buffered and time-limited.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Requires mammalian/yeast cell-culture infrastructure (CO2 shaking incubators, BSC, sterile transfection) and HILIC-FLD-MS glycan profiling typically housed in a biologics or protein-expression core.",
+      "prerequisiteSkills": [
+        "Sterile suspension CHO or <em>Pichia pastoris</em> culture and CRISPR/Cas9 clone screening",
+        "Protein A affinity chromatography with rapid low-pH neutralization to preserve sialic acids",
+        "PNGase F glycan release and HILIC-FLD-MS or intact LC-MS glycoform analysis"
+      ],
+      "equipmentNeeded": [
+        "Humidified CO2 orbital shaking incubator (37 °C, 5–8% CO2, 120 rpm) and Class II biosafety cabinet",
+        "Automated cell counter (trypan blue viability) and metabolite analyzer (glucose/lactate)",
+        "FPLC with HiTrap MabSelect SuRe / Protein A column and desalting/CEX polishing columns",
+        "UHPLC-FLD-MS (for 2-AB or procainamide-labeled N-glycans) or intact protein LC-MS"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Metabolic Precursor Feed Supplement (100× Stock)",
+          "recipe": "Prepare sterile-filtered stocks in water/PBS: 2 M D-galactose (36.0 g/100 mL), 500 mM N-acetyl-D-mannosamine (ManNAc, 11.1 g/100 mL for sialylation), and 100 mM MnCl2·4H2O (1.98 g/100 mL). Filter (0.22 µm), aliquot, store at −20 °C (6 months); spike to 10 mM Gal, 10–20 mM ManNAc, and 10–50 µM MnCl2 as needed."
+        },
+        {
+          "name": "Protein A Low-pH Elution & Immediate Neutralization Buffers",
+          "recipe": "Elution buffer (200 mL): 100 mM glycine-HCl, adjust to pH 3.3–3.5 with HCl. Neutralization buffer (50 mL): 1 M Tris-HCl, adjust to pH 9.0. Pre-aliquot 100 µL neutralization buffer per 1.0 mL elution fraction directly into collection tubes so eluted sialylated glycoprotein returns to pH 6.8–7.0 within seconds."
+        },
+        {
+          "name": "PNGase F Deglycosylation & 2-AB Labeling Mix",
+          "recipe": "Denature 50 µg glycoprotein in 20 µL 0.5% SDS / 40 mM DTT (100 °C, 10 min); add 2.5 µL 10% NP-40, 2.5 µL 0.5 M NaPi pH 7.5, and 500 U PNGase F (37 °C, 2 h). Clean released glycans on PGC/SPE cartridge and label with 5 µL 2-AB reagent (0.35 M 2-aminobenzamide, 1 M NaCNBH3 in 30% v/v acetic acid/DMSO, 65 °C, 2 h)."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 200 mL CHO-K1 ΔFUT8 Shake-Flask Fed-Batch for Afucosylated Human IgG1",
+        "summary": "Note: This platform engineers mammalian N-/O-glycans on therapeutic antibodies or viral subunits — NOT bacterial CPS-protein conjugate vaccines. 1) Thaw and adapt a verified biallelic <em>FUT8</em>-knockout CHO-K1 stable pool expressing human IgG1 in chemically defined serum-free medium. Seed 200 mL at 0.5 × 10^6 viable cells/mL in a 1 L vented Erlenmeyer flask; incubate at 37 °C, 8% CO2, 120 rpm (19–25 mm orbital throw). 2) Maintain fed-batch for 10–12 days: add nutrient feed (e.g., 4% v/v = 8 mL) on days 3, 5, 7, and 9; supplement with 1 mL of 2 M galactose (10 mM final) and 100 µL of 100 mM MnCl2 (50 µM final) if targeting G2/afucosylated galactosylation. Monitor viability (>80%) and optionally shift to 33 °C on day 4 when cell density reaches ~8 × 10^6 cells/mL to boost sialylation/folding. 3) Harvest when viability drops to 75–80% by centrifuging 4,000 × g, 20 min, 4 °C and filtering supernatant (0.22 µm PES). 4) Load ~200 mL clarified supernatant (typical titer 0.2–1.0 g/L = 40–200 mg IgG1) onto a 5 mL MabSelect SuRe Protein A column equilibrated in PBS pH 7.4 (flow 2–3 mL/min). Wash 10 CV (50 mL) PBS pH 7.4, then 5 CV 20 mM NaPi pH 6.0 / 500 mM NaCl. 5) Elute with 100 mM glycine-HCl pH 3.4 directly into tubes pre-loaded with 10% (v/v) 1 M Tris-HCl pH 9.0; verify immediate pH 6.8–7.0 by pH strip! 6) Buffer-exchange into PBS pH 6.8 (or histidine formulation buffer) using Amicon Ultra-15 (30 kDa MWCO) or HiPrep 26/10 desalting column. Submit 100 µg aliquot for PNGase F release + HILIC-FLD-MS alongside parental WT CHO IgG1 control.",
+        "inputs": [
+          "200 mL CHO-K1 Δ<em>FUT8</em> suspension culture at 0.5 × 10^6 viable cells/mL in 1 L vented flask",
+          "Nutrient feeds (8 mL × 4) + 1 mL 2 M galactose + 100 µL 100 mM MnCl2 (optional 4 mL 500 mM ManNAc for sialylation)",
+          "5 mL Protein A column, 100 mM glycine-HCl pH 3.4 elution buffer, and 10% (v/v) 1 M Tris-HCl pH 9.0 neutralizer"
+        ],
+        "expectedYield": "30–160 mg purified IgG1 per 200 mL shake-flask (~75–85% recovery post-Protein A; >95% afucosylation in verified Δ<em>FUT8</em> lines; 0.1–1.0 g/L research titer, up to >5 g/L in industrial fed-batch)."
+      },
+      "whatSuccessLooksLike": [
+        "Intact reduced LC-MS heavy-chain mass shifts −146 Da relative to WT CHO IgG1 (confirming core fucose removal) with <1–2% residual fucosylated species.",
+        "HILIC-FLD-MS chromatogram shows dominant single/narrow target N-glycan peak (e.g., >85% G0 or G2S2) with zero detectable α-Gal, Neu5Gc, or plant β1,2-xylose/core α1,3-fucose (for <em>Nicotiana benthamiana</em> ΔXT/FT).",
+        "SEC-HPLC shows ≥97% IgG monomer and endotoxin <0.1 EU/mg (mammalian/yeast hosts are inherently free of Gram-negative LPS)."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Loss of terminal sialic acids despite installing <em>ST3GAL</em>/<em>ST6GAL</em> and ManNAc feeds",
+          "likelyCause": "Prolonged low-pH hold during Protein A elution (pH <3.5 for >15 min) or secreted endogenous sialidase activity from dead cells.",
+          "fix": "Harvest before viability falls below 80%, chill supernatant to 4 °C, pre-load 1 M Tris pH 9.0 in collection tubes for instant neutralization, and shorten elution contact time."
+        },
+        {
+          "problem": "Poor growth or unstable glycoform profile across passages",
+          "likelyCause": "Toxicity from overexpressed heterologous Golgi glycosyltransferases or incomplete biallelic knockout in a mixed pool.",
+          "fix": "Re-clone by limiting dilution, verify biallelic frameshift by amplicon NGS, lower promoter strength for toxic transferases, and test stability across 30–60 cell generations."
+        },
+        {
+          "problem": "Unexpected high-mannose (Man5) buildup in <em>Pichia pastoris</em> or CHO",
+          "likelyCause": "Golgi bottlenecking (mislocalized heterologous GnTI/ManII) or nutrient/dissolved-oxygen limitation during methanol/fed-batch induction.",
+          "fix": "Swap Golgi type-II transmembrane leader sequences to optimize sub-Golgi ordering, lower culture temperature to 24–28 °C (yeast) or 32–34 °C (CHO), and check DO ≥30%."
+        }
+      ],
+      "safetyNotes": [
+        "Handle human/mammalian cell lines (CHO, HEK) and transient <em>Agrobacterium</em>-infiltrated <em>Nicotiana benthamiana</em> according to institutional BSL-1/BSL-2 and transgenic-plant containment rules.",
+        "2-AB glycan labeling uses sodium cyanoborohydride (NaCNBH3) and acetic acid/DMSO — perform strictly in a certified chemical fume hood and dispose of cyanide-containing waste separately."
+      ]
+    }
   },
   {
     "id": "pgll-o-linked-ost",
@@ -666,7 +814,74 @@
       "Does not reliably solve the glucose-reducing-end barrier across diverse <em>Streptococcus pneumoniae</em> capsular polysaccharides (unlike <em>Acinetobacter</em> PglS).",
       "Direct production in attenuated pathogens raises additional biosafety, containment, and endotoxin-removal complexity relative to benign K-12 <em>Escherichia coli</em> hosts."
     ],
-    "caveats": "<em>Note on literature attribution:</em> the landmark 2016 PglL conjugate vaccine paper by <strong>Chao Pan</strong>, <strong>Hengliang Wang</strong>, and colleagues was published in <em>mBio</em> (DOI: 10.1128/mBio.00443-16), not <em>Advanced Materials</em> (their later 2020 <em>Advanced Materials</em> paper described the Nano-B5 self-assembling nanoparticle platform). While PglL relaxes PglB's strict C2-acetamido rule, it does not match PglS for transferring unmodified glucose-reducing-end <em>Streptococcus pneumoniae</em> capsules."
+    "caveats": "<em>Note on literature attribution:</em> the landmark 2016 PglL conjugate vaccine paper by <strong>Chao Pan</strong>, <strong>Hengliang Wang</strong>, and colleagues was published in <em>mBio</em> (DOI: 10.1128/mBio.00443-16), not <em>Advanced Materials</em> (their later 2020 <em>Advanced Materials</em> paper described the Nano-B5 self-assembling nanoparticle platform). While PglL relaxes PglB's strict C2-acetamido rule, it does not match PglS for transferring unmodified glucose-reducing-end <em>Streptococcus pneumoniae</em> capsules.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Directly executable in a standard microbiology lab using <em>E. coli</em> Δ<em>waaL</em> (BSL-1); deploying PglL inside attenuated <em>Shigella</em> strains requires BSL-2 containment and verified attenuation records.",
+      "prerequisiteSkills": [
+        "Standard bacterial cloning, Δ<em>waaL</em> host transformation, and shaking-flask induction",
+        "Osmotic shock / mild lysis extraction and Ni-NTA + SEC purification",
+        "Dual-channel Western blotting and endotoxin quantification for preclinical mouse dosing"
+      ],
+      "equipmentNeeded": [
+        "Shaking incubator (30–37 °C) with two 2.5 L baffled flasks",
+        "Refrigerated centrifuge (≥12,000 × g) and 4 °C cold room / chromatography cabinet",
+        "Gravity Ni-NTA column (2 mL bed) and Superdex 200 SEC column (or HiLoad 16/600)",
+        "SDS-PAGE / Western blot system and 0.22 µm sterile / endotoxin-polishing filters"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Terrific Broth (1 L) & Inducer Stocks",
+          "recipe": "Prepare 1 L TB (12 g tryptone, 24 g yeast extract, 4 mL glycerol, 100 mL sterile 10× KPi buffer). Filter-sterilize 1 M IPTG (2.38 g/10 mL water, −20 °C) and 20% w/v L-arabinose (10 g/50 mL water, 4 °C)."
+        },
+        {
+          "name": "Chilled Periplasmic Extraction Buffer (100 mL)",
+          "recipe": "20% (w/v) sucrose, 30 mM Tris-HCl pH 7.5, 0.5–1 mg/mL lysozyme, EDTA-free protease inhibitor cocktail (avoid EDTA or quench later with 5 mM MgCl2 prior to Ni-NTA). Store base buffer at 4 °C (1 month); add lysozyme fresh."
+        },
+        {
+          "name": "Ni-NTA Equilibrium / Triton X-114 Wash / Elution Buffers",
+          "recipe": "Buffer A: 50 mM Tris-HCl pH 7.4, 300 mM NaCl, 20 mM imidazole. LPS wash: Buffer A + 0.1% (v/v) Triton X-114 (strictly chilled at 4 °C). Buffer B: 50 mM Tris-HCl pH 7.4, 300 mM NaCl, 250 mM imidazole. Filter (0.22 µm), store at 4 °C."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1 L E. coli ΔwaaL PglL Bioconjugation with MOOR-Tagged rEPA",
+        "summary": "1) Inoculate two 2.5 L baffled flasks (500 mL TB each = 1 L total) with 10 mL total overnight culture of <em>E. coli</em> Δ<em>waaL</em> expressing (i) target Und-PP-linked O-antigen locus (e.g., <em>Shigella</em> or <em>Klebsiella</em> O-antigen), (ii) inducible <em>Neisseria meningitidis</em> <em>pglL</em>, and (iii) Sec-rEPA-MOOR-His6 (bearing the 8-residue MOOR motif or PilE fragment, ~68 kDa). Grow at 37 °C, 220 rpm to OD600 = 0.6–0.8. 2) Shift to 30 °C and induce with 500 µL of 1 M IPTG (0.5 mM) + 10 mL of 20% L-arabinose (0.2% w/v) for 16–18 h (final OD600 ≈ 4–5; wet pellet ≈ 14 g). 3) Harvest (4,000 × g, 20 min, 4 °C). Resuspend ~14 g pellet gently in 70 mL (5 mL/g) chilled sucrose-Tris-lysozyme buffer (pH 7.5); rock 30 min at 4 °C. Spin 10,000 × g, 20 min, 4 °C (save S1). Extract pellet once more in 70 mL cold 20 mM Tris-HCl pH 7.4, 5 mM MgCl2 + 150 U Benzonase (15 min, 4 °C), spin 12,000 × g, 20 min (save S2). Combine S1 + S2 (~140 mL), adjust to 300 mM NaCl and 20 mM imidazole, verify pH 7.4, and filter (0.45 µm). 4) Load onto 2 mL Ni-NTA agarose at 4 °C; wash 20 CV (40 mL) Buffer A, 25 CV (50 mL) chilled Buffer A + 0.1% Triton X-114, and 20 CV (40 mL) detergent-free Buffer A; elute 5 × 1 mL Buffer B. 5) Concentrate peak fractions (Amicon Ultra-15, 30 kDa MWCO, 4,000 × g) to ~1 mL, polish on Superdex 200 in PBS pH 7.4 (4 °C), pass through EndoTrap HD / Mustang E, and 0.22 µm sterile-filter.",
+        "inputs": [
+          "1 L TB (2 × 500 mL) + 10 mL starter of <em>E. coli</em> Δ<em>waaL</em> (or verified attenuated <em>Shigella</em> Δ<em>waaL</em> in BSL-2)",
+          "500 µL of 1 M IPTG (0.5 mM) + 10 mL of 20% L-arabinose (0.2% w/v)",
+          "70 mL chilled sucrose/Tris/lysozyme buffer + 70 mL Tris/MgCl2/Benzonase buffer",
+          "2 mL Ni-NTA agarose, 50 mL cold 0.1% Triton X-114 wash, Superdex 200 SEC, and endotoxin-polishing cartridge"
+        ],
+        "expectedYield": "0.8–4 mg purified O-linked bioconjugate per L shake-flask; typical PS:protein mass ratio 0.2–0.5:1 (w/w). Note: lower yields occur with unmodified glucose-reducing-end pneumococcal capsules — switch to PglS if targeting those."
+      },
+      "whatSuccessLooksLike": [
+        "Dual-channel Western blot reveals discrete high-MW glycosylated ladder overlapping anti-His6/anti-carrier and anti-O-antigen bands, absent in empty-<em>pglL</em> or MOOR Ser/Thr→Ala controls.",
+        "Clean SEC elution profile resolving the high-MW glycoconjugate peak ahead of ~68 kDa unglycosylated rEPA-MOOR-His6 (or ~14 kDa CTB-MOOR pentamer).",
+        "Endotoxin <10–20 EU/µg polysaccharide (stricter <1 EU/µg recommended for innate-immune readouts) and zero viable cells upon plating 100 µL final product."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "No glycosylation ladder when expressing neutral glucose-reducing-end <em>Streptococcus pneumoniae</em> CPS",
+          "likelyCause": "Wild-type PglL relaxes PglB's strict C2-acetamido rule for several O-antigens but poorly transfers neutral glucose-reducing-end CPS.",
+          "fix": "Switch to the <em>Acinetobacter baylyi</em> PglS O-OST platform (<code>pgls-o-linked-ost</code>) with a ComP or minimal ComP sequon for unmodified Glc-reducing-end capsules."
+        },
+        {
+          "problem": "High viscosity during extraction or DNA clogging on Ni-NTA",
+          "likelyCause": "Partial cytoplasmic lysis releasing genomic DNA, especially in fragile attenuated <em>Shigella</em> Δ<em>waaL</em> strains.",
+          "fix": "Lower lysozyme to 0.5 mg/mL, handle suspensions gently without vortexing, increase Benzonase to 300 U with 5 mM MgCl2 (15–30 min on ice), and spin 15,000 × g before 0.45 µm filtration."
+        },
+        {
+          "problem": "Weak carrier band in Western blot despite strong O-antigen expression",
+          "likelyCause": "Periplasmic degradation or inclusion-body formation of the MOOR-tagged carrier protein.",
+          "fix": "Shift induction to 25 °C, switch signal peptide (e.g., DsbA vs PelB), or reposition the 8-aa MOOR motif to an exposed flexible terminus."
+        }
+      ],
+      "safetyNotes": [
+        "Using attenuated native Gram-negative pathogens (e.g., <em>Shigella flexneri</em> Δ<em>waaL</em>) requires BSL-2 containment, verified attenuation documentation, and validated sterilization before removing samples for mouse studies.",
+        "Always quantify residual LPS endotoxin (LAL assay) and perform sterility plating after 0.22 µm filtration; dispose of Triton X-114 waste as hazardous chemical waste."
+      ]
+    }
   },
   {
     "id": "pgls-o-linked-ost",
@@ -881,7 +1096,89 @@
       "Functional expression of large, complex Gram-positive CPS operons in Gram-negative <em>Escherichia coli</em> remains a serotype-by-serotype bottleneck.",
       "Requires Gram-negative endotoxin depletion and careful intellectual-property navigation (patented platform held by Omniose/VaxNewMo, acquired by AstraZeneca in November 2026)."
     ],
-    "caveats": "PglS resolves the single greatest biochemical limitation of PglB (glucose reducing-end incompatibility), yet practical translation depends on robust Gram-positive CPS expression in <em>Escherichia coli</em> and competitive polysaccharide-to-protein yields relative to mature chemical conjugation (PCV20/PCV21). Unlike wild-type PglB, PglS has not yet reached human Phase 2/3 trials."
+    "caveats": "PglS resolves the single greatest biochemical limitation of PglB (glucose reducing-end incompatibility), yet practical translation depends on robust Gram-positive CPS expression in <em>Escherichia coli</em> and competitive polysaccharide-to-protein yields relative to mature chemical conjugation (PCV20/PCV21). Unlike wild-type PglB, PglS has not yet reached human Phase 2/3 trials.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Fully runnable in a standard microbiology lab from <em>E. coli</em> Δ<em>waaL</em> shake-flasks through Ni-NTA, SEC, and endotoxin depletion; no synthetic chemistry or specialized core facility required for routine preps.",
+      "prerequisiteSkills": [
+        "Multi-plasmid transformation and baffled shake-flask expression in <em>E. coli</em> Δ<em>waaL</em> (CLM24 or SDB1)",
+        "Gentle periplasmic osmotic shock / Benzonase extraction and Ni-NTA + SEC purification",
+        "Dual-channel Western blot interpretation and endotoxin-aware sterile prep for mouse immunization/OPA"
+      ],
+      "equipmentNeeded": [
+        "Shaking incubator (30–37 °C, 220 rpm) with two 2.5 L baffled flasks",
+        "Refrigerated centrifuge (≥12,000 × g) and 4 °C cold room / chromatography setup",
+        "Spectrophotometer (OD600, A280 / BCA plate reader) and 20 mL gravity Ni-NTA column",
+        "FPLC with HiLoad 16/600 Superdex 200 pg (or Superdex 200 Increase 10/300 GL)",
+        "SDS-PAGE / dual-channel Western blot apparatus, 30 kDa MWCO Amicon Ultra-15 tubes, and LAL assay kit"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Terrific Broth (TB) + Compatible Antibiotics (1 L)",
+          "recipe": "12 g tryptone, 24 g yeast extract, and 4 mL glycerol in 900 mL water; autoclave. Add 100 mL separately autoclaved 10× potassium phosphate buffer (0.17 M KH2PO4, 0.72 M K2HPO4). Cool to ≤37 °C and add selection antibiotics matching your three compatible vectors (e.g., low-copy CPS plasmid, <em>pglS</em> plasmid, and carrier-ComP/sequon plasmid)."
+        },
+        {
+          "name": "Inducer Stocks (1 M IPTG & 20% w/v L-Arabinose)",
+          "recipe": "1 M IPTG: 2.38 g in 10 mL ultrapure water, 0.22 µm filter, aliquot at −20 °C (≥6 months). 20% (w/v) L-arabinose: 10 g in 50 mL ultrapure water, 0.22 µm filter, store at 4 °C (3 months). Avoid using glucose in the media if using arabinose-inducible PBAD promoters (catabolite repression)."
+        },
+        {
+          "name": "Neutral Osmotic Shock Buffer (EDTA-Free, 200 mL)",
+          "recipe": "40 g sucrose (20% w/v), 0.727 g Tris base (30 mM), adjust to pH 7.4 with HCl (strictly avoid pH >8.0 to preserve pneumococcal/<em>Klebsiella</em> O-acetyl and pyruvate-ketal epitopes!). Chill at 4 °C (1 month). Add 0.5–1 mg/mL lysozyme and EDTA-free protease inhibitor freshly before use. (If adding 1 mM EDTA to boost release, always quench with 5 mM MgCl2 prior to Ni-NTA.)"
+        },
+        {
+          "name": "Ni-NTA Buffers A, Cold Triton X-114 Wash & B (pH 7.4)",
+          "recipe": "Buffer A (500 mL): 50 mM Tris-HCl pH 7.4, 300 mM NaCl, 20 mM imidazole (0.681 g). Cold LPS wash (100 mL): Buffer A + 100 µL Triton X-114 (0.1% v/v), kept at 4 °C strictly below cloud point. Buffer B (100 mL): 50 mM Tris-HCl pH 7.4, 300 mM NaCl, 250 mM imidazole (1.702 g). Sterile-filter (0.22 µm); store at 4 °C (1 month)."
+        },
+        {
+          "name": "Pyrogen-Free PBS Formulation Buffer (1 L)",
+          "recipe": "Dissolve PBS salts in endotoxin-free water (137 mM NaCl, 2.7 mM KCl, 10 mM Na2HPO4, 1.8 mM KH2PO4, adjust pH 7.2–7.4). Filter (0.22 µm) into depyrogenated/sterile-certified bottles; store at 4 °C."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1 L E. coli ΔwaaL PglS Shake-Flask to Mouse-Ready Pneumococcal Bioconjugate",
+        "summary": "1) Inoculate two 2.5 L baffled flasks (500 mL TB each = 1 L total; no glucose) with 5 mL each of overnight <em>E. coli</em> CLM24 or SDB1 Δ<em>waaL</em> carrying (i) Glc-reducing-end CPS locus (e.g., <em>Streptococcus pneumoniae</em> serotype 8 or 14, including initiating glycosyltransferase WchA/CpsE, or <em>Klebsiella pneumoniae</em> K2), (ii) <em>Acinetobacter baylyi</em> ADP1 <em>pglS</em> plasmid, and (iii) Sec-rEPA fused to ComPΔ28 (acceptor <code>Ser84</code>; note <code>Ser82</code> in <em>A. soli</em> ortholog) or minimal ComP sequon (23-aa <code>-CTGVTQIASGASAATTNVASAQC-</code> / 11-aa <code>-IASGASAATTN-</code>) with C-terminal His6 tag (~69–72 kDa). Grow at 37 °C, 220 rpm to OD600 = 0.6–0.8 (~3 h). 2) Cool to 30 °C; induce with 500 µL of 1 M IPTG (0.5 mM final) and 10 mL of 20% (w/v) L-arabinose (0.2% final) split across the two flasks (250 µL IPTG + 5 mL arabinose per flask). Express 18–20 h at 30 °C, 220 rpm (final OD600 ≈ 4–6; wet pellet ≈ 15–18 g). Save a 1 mL whole-cell pellet for quick anti-CPS dot/Western verification of CPS expression. 3) Harvest cells (4,000 × g, 20 min, 4 °C) in four 250 mL bottles. Resuspend combined ~16 g pellet gently in 80 mL (5 mL/g) ice-cold EDTA-free sucrose-Tris buffer (pH 7.4) + 60 mg lysozyme + protease inhibitor; incubate on ice 30 min with gentle inversion. Spin 10,000 × g, 20 min, 4 °C; collect supernatant S1 (~80 mL). 4) Resuspend pellet in 80 mL ice-cold 20 mM Tris-HCl pH 7.4, 5 mM MgCl2 + 200 U Benzonase; rock 15 min on ice, spin 12,000 × g, 20 min, 4 °C; collect S2 (~80 mL). Combine S1 + S2 (~160 mL), add NaCl to 300 mM (2.81 g) and imidazole to 20 mM (3.2 mL of 1 M stock), confirm pH 7.4 with strip, and pass through a 0.45 µm PES filter. 5) Equilibrate 2 mL settled Ni-NTA agarose (20 mL gravity column, 4 °C) in Buffer A. Load ~160 mL at 1–2 mL/min. Wash 20 CV (40 mL) Buffer A, then 25 CV (50 mL) strictly cold Buffer A + 0.1% (v/v) Triton X-114 (LPS depletion), then 20 CV (40 mL) detergent-free Buffer A. Elute 5 × 1 mL Buffer B fractions into chilled 1.5 mL tubes. 6) Check fractions by SDS-PAGE (Coomassie + Western) — pool ladder-rich fractions (~3 mL), concentrate to ~1.0 mL using Amicon Ultra-15 (30 kDa MWCO, 4,000 × g, 4 °C), and resolve on HiLoad 16/600 Superdex 200 pg in pyrogen-free PBS pH 7.2–7.4 at 4 °C (separating high-MW CPS–rEPA ladder from ~69–72 kDa free carrier). 7) Polish pooled conjugate through EndoTrap HD (1 mL column) or Mustang E syringe membrane, sterile-filter (0.22 µm PVDF) into pyrogen-free tubes, and quantify protein (BCA), polysaccharide (anthrone/phenol-sulfuric), and endotoxin (LAL) before formulating mouse doses (e.g., 1–5 µg PS/dose in alum or PBS).",
+        "inputs": [
+          "1 L TB (2 × 500 mL, glucose-free) + 10 mL starter of <em>E. coli</em> CLM24/SDB1 Δ<em>waaL</em> with CPS locus, <em>pglS</em>, and ComP/sequon-rEPA-His6",
+          "500 µL of 1 M IPTG (0.5 mM) + 10 mL of 20% (w/v) L-arabinose (0.2% final)",
+          "80 mL cold sucrose-Tris-lysozyme buffer (pH 7.4, 60 mg lysozyme) + 80 mL cold Tris/MgCl2/Benzonase buffer (200 U)",
+          "2 mL Ni-NTA agarose, 50 mL cold 0.1% Triton X-114 wash, HiLoad 16/600 Superdex 200, and EndoTrap HD / Mustang E"
+        ],
+        "expectedYield": "0.5–3 mg purified bioconjugate per L shake-flask (serotype-dependent; higher in fed-batch bioreactors); typical PS:protein mass ratio 0.15–0.5:1 (w/w), yielding ~100–600 mouse doses at 1–5 µg PS/dose."
+      },
+      "whatSuccessLooksLike": [
+        "Dual-channel Western blot shows overlapping high-MW CPS–rEPA ladder (>90–200+ kDa) with both anti-His6/anti-EPA and serotype-specific anti-CPS serum, while the parallel PglB negative control and ComP <code>Ser84</code>→Ala mutant show only the ~69–72 kDa unglycosylated carrier.",
+        "Superdex 200 chromatogram separates an early-eluting high-MW conjugate peak cleanly away from unglycosylated carrier protein; low A260/A280 (<0.7) indicates minimal nucleic acid contamination.",
+        "Mouse-ready prep passes LAL endotoxin (<10–20 EU/µg PS, or <0.1–1 EU/µg for sensitive studies), 0 CFU/100 µL sterility check, and retains native O-acetyl/pyruvate NMR resonances matching purified reference CPS."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Unglycosylated rEPA-ComP dominates with zero CPS ladder",
+          "likelyCause": "Gram-positive CPS operon fails to assemble Und-PP repeats in <em>E. coli</em>, or catabolite repression from residual glucose blocks arabinose induction.",
+          "fix": "Confirm CPS expression in whole-cell extracts using serotype-specific anti-CPS antiserum before blaming PglS; complement initiating glycosyltransferase (e.g., WchA/CpsE) if absent, use glucose-free TB/LB, and verify <em>pglS</em> RBS/membrane expression."
+        },
+        {
+          "problem": "Low yield or heavy precipitation of ComPΔ28-rEPA during induction",
+          "likelyCause": "Bulky hydrophobic ComPΔ28 domain misfolds or slows Sec translocation at 37 °C.",
+          "fix": "Switch to the minimal ComP-derived sequon (23-aa or 11-aa core), drop induction temperature to 25–30 °C, and reduce arabinose to 0.05–0.1% (w/v)."
+        },
+        {
+          "problem": "CPS–rEPA loses typing-serum reactivity after purification",
+          "likelyCause": "O-acetyl or pyruvate-ketal degradation from pH >8.0 buffer, extended room-temperature holds, or harsh lysis.",
+          "fix": "Keep all buffers strictly at pH 7.2–7.4 and 4 °C; verify O-acetyl content by 1H NMR on the purified lot compared with unheated whole-cell CPS."
+        },
+        {
+          "problem": "High LPS endotoxin persists despite cold Triton X-114 wash",
+          "likelyCause": "Triton X-114 warmed above 22 °C during wash (forming micelles that failed to clear) or residual detergent carried into SEC.",
+          "fix": "Run the 0.1% Triton X-114 wash strictly inside a 4 °C cold room, follow with ≥20 CV detergent-free Buffer A, and add an EndoTrap HD or Mustang E polish step."
+        }
+      ],
+      "safetyNotes": [
+        "Recombinant <em>E. coli</em> expressing Gram-positive capsules generally runs at BSL-1 (confirm institutional IBC approval for heterologous CPS operons such as <em>K. pneumoniae</em> K1/K2 or <em>S. pneumoniae</em> loci).",
+        "Always measure LAL endotoxin and plate 100 µL for sterility before mouse immunization — residual LPS confounds antibody/cytokine readouts and can cause animal distress.",
+        "Note that Omniose (formerly VaxNewMo, acquired by AstraZeneca in Nov 2026) holds platform patents covering PglS bioconjugation; academic research use vs commercial translation should be reviewed accordingly. Dispose of Triton X-114 washes as chemical hazardous waste."
+      ]
+    }
   },
   {
     "id": "cytoplasmic-n-glycosyltransferases",
@@ -1084,6 +1381,72 @@
       "Relaxed 3-residue N-X-S/T motif causes off-target modification of host and carrier proteins inside the cytoplasm, reducing homogeneity.",
       "Early academic proof-of-concept with no clinical or scalable GMP vaccine programs; product titers for complex elaborated glycans remain low."
     ],
-    "caveats": "<em>Note on literature attribution:</em> the foundational 2010 HMW1C discovery paper by <strong>Susan A. Grass</strong>, <strong>Joseph W. St. Geme III</strong>, and colleagues was published in <em>PLoS Pathogens</em> (DOI: 10.1371/journal.ppat.1000919), not <em>PNAS</em>. Although ApNGT natively forms a glucose-to-asparagine bond, it is NOT a drop-in replacement for PglS in pneumococcal CPS conjugation because it acts only on nucleotide-sugar monomers rather than Und-PP-linked capsular polymers."
+    "caveats": "<em>Note on literature attribution:</em> the foundational 2010 HMW1C discovery paper by <strong>Susan A. Grass</strong>, <strong>Joseph W. St. Geme III</strong>, and colleagues was published in <em>PLoS Pathogens</em> (DOI: 10.1371/journal.ppat.1000919), not <em>PNAS</em>. Although ApNGT natively forms a glucose-to-asparagine bond, it is NOT a drop-in replacement for PglS in pneumococcal CPS conjugation because it acts only on nucleotide-sugar monomers rather than Und-PP-linked capsular polymers.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Very easy to run in any microbiology lab because ApNGT is a soluble, single-chain cytoplasmic enzyme expressed in standard <em>E. coli</em> BL21(DE3) without Und-PP lipids or periplasmic extraction.",
+      "prerequisiteSkills": [
+        "Standard <em>E. coli</em> BL21(DE3) co-expression and sonication/lysis",
+        "Ni-NTA affinity, anion-exchange (for elaborated polySia forms), and SEC purification",
+        "SDS-PAGE / Western blot and submitting aliquots for intact ESI-MS (+162 Da hexose shift)"
+      ],
+      "equipmentNeeded": [
+        "Shaking incubator (20–37 °C) with two 2.5 L baffled flasks",
+        "Sonicator or benchtop microfluidizer/French press and refrigerated centrifuge (≥18,000 × g)",
+        "Gravity Ni-NTA column (2–3 mL) and FPLC (HiTrap Q HP for polysialylated products + Superdex 75/200)",
+        "SDS-PAGE / Western blot apparatus and access to intact LC-ESI-MS"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "LB or TB Medium (1 L) + 1 M IPTG Stock",
+          "recipe": "LB: 10 g tryptone, 5 g yeast extract, 10 g NaCl per 1 L water (autoclave); TB optional for higher biomass. 1 M IPTG: 2.38 g in 10 mL water, 0.22 µm filter, store −20 °C."
+        },
+        {
+          "name": "Cytoplasmic Lysis & Ni-NTA Buffer A (250 mL)",
+          "recipe": "50 mM Tris-HCl pH 7.4, 300 mM NaCl, 20 mM imidazole, 5% (v/v) glycerol. Chill to 4 °C (stable 1 month). Add 1 mg/mL lysozyme, 10 U/mL Benzonase (with 2 mM MgCl2), and EDTA-free protease inhibitor cocktail fresh before lysis."
+        },
+        {
+          "name": "Ni-NTA Elution Buffer B & AEX Buffers (pH 7.4)",
+          "recipe": "Buffer B (100 mL): Buffer A + 250 mM imidazole (total). For polysialylated/sialylated elaboration: AEX-A = 20 mM Tris-HCl pH 7.4; AEX-B = 20 mM Tris-HCl pH 7.4, 1 M NaCl. Keep strictly ≥pH 7.0 to prevent autohydrolysis of α2,8-polysialic acid."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1 L E. coli BL21(DE3) Cytoplasmic ApNGT Glc-β-Asn Priming",
+        "summary": "Note: ApNGT installs a single β-D-glucose onto Asn from endogenous UDP-Glc — it cannot transfer pre-assembled bacterial CPS polymers <em>en bloc</em>! 1) Inoculate two 2.5 L baffled flasks (500 mL LB or TB each = 1 L total) with 10 mL overnight <em>E. coli</em> BL21(DE3) carrying compatible plasmids for (i) soluble codon-optimized <em>Actinobacillus pleuropneumoniae</em> <em>ApNGT</em> and (ii) target protein bearing surface-exposed N-X-S/T sequon(s) and C-terminal His6 tag (e.g., sfGFP-NAT-His6, ~28 kDa). Grow at 37 °C, 220 rpm to OD600 = 0.6–0.8. 2) Cool to 22 °C (maximizes soluble active transferase); induce with 200 µL of 1 M IPTG (0.2 mM final; 100 µL per 500 mL flask) and incubate 16–18 h at 22 °C, 200 rpm (final OD600 ≈ 3–5). 3) Harvest (4,000 × g, 20 min, 4 °C). Resuspend ~10 g wet pellet in 50 mL ice-cold lysis buffer + lysozyme/Benzonase/protease inhibitors; lyse by sonication on ice (30% amplitude, 10 s on / 20 s off, 4 min total). Clarify at 18,000 × g, 30 min, 4 °C; filter supernatant (0.45 µm). 4) Load onto 2 mL Ni-NTA agarose equilibrated in Buffer A; wash 20 CV (40 mL) Buffer A (add 0.1% Triton X-114 cold wash if prepping for mouse assays), elute 5 × 1 mL Buffer B. 5) For elaborated polysialylated constructs (co-expressing β1,4-GalT, α2,3-SiaT, α2,8-polySiaT + CMP-Neu5Ac supply), buffer-exchange into AEX-A (20 mM Tris pH 7.4) and resolve on HiTrap Q HP 1 mL (0–1 M NaCl gradient) to separate polySia-modified species from unmodified/monoglucosylated protein. Polish on Superdex 75/200 in PBS pH 7.4. Submit 20 µg for intact ESI-MS (+162 Da per Glc; ladder for polySia) and verify PNGase F resistance (Glc-β-Asn is NOT cleaved by PNGase F).",
+        "inputs": [
+          "1 L LB/TB (2 × 500 mL) + 10 mL <em>E. coli</em> BL21(DE3) starter with <em>ApNGT</em> and His6-tagged N-X-S/T substrate",
+          "200 µL of 1 M IPTG (0.2 mM final; 100 µL per 500 mL flask) at 22 °C",
+          "50 mL chilled lysis buffer (50 mM Tris pH 7.4, 300 mM NaCl, 20 mM imidazole, 5% glycerol) + lysozyme/Benzonase"
+        ],
+        "expectedYield": "5–30 mg purified Glc-β-Asn-modified target protein per L (high cytoplasmic yield; lower ~0.5–3 mg/L for elaborated polysialylated conjugates). Monomeric Glc gives negligible mass ratio (0.16 kDa/protein); elaborated polySia adds ~1–15 kDa."
+      },
+      "whatSuccessLooksLike": [
+        "Intact ESI-MS detects a clean +162 Da peak (or multiple +162 Da peaks if multiple sequons / off-target sites are modified) absent in the ApNGT-K441A inactive control.",
+        "Tryptic LC-MS/MS confirms site occupancy at the intended Asn within N-X-S/T and checks for cryptic background glycosylation sites on the carrier.",
+        "Glycosylation persists after PNGase F treatment (diagnostic for Glc-β-Asn vs classic eukaryotic GlcNAc-β-Asn), while polysialylated species stain with anti-polySia mAb 735 and collapse upon Endo-N digestion."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Multiple unexpected +162 Da peaks in intact ESI-MS",
+          "likelyCause": "ApNGT recognizes the short 3-residue N-X-S/T motif and readily modifies cryptic native Asn sites in the carrier backbone.",
+          "fix": "Audit and mutate unintended surface N-X-S/T motifs (e.g., Asn→Gln), shorten induction time, or lower IPTG/ApNGT expression level."
+        },
+        {
+          "problem": "ApNGT produces monomeric Glc-β-Asn but fails to attach pneumococcal CPS polymers",
+          "likelyCause": "Fundamental enzyme mechanism: GT41 NGTs act strictly on nucleotide-sugar monomers (UDP-Glc/UDP-Gal), never on Und-PP-linked capsular polysaccharides.",
+          "fix": "Use sequential cytoplasmic glycosyltransferases for stepwise oligosaccharide/polySia building, or switch to PglS (<code>pgls-o-linked-ost</code>) for <em>en bloc</em> transfer of Glc-reducing-end CPS."
+        },
+        {
+          "problem": "Loss of polySia smear during purification",
+          "likelyCause": "Autohydrolysis of α2,8-polysialic acid below pH 6.0 or during boiling in acidic loading dye.",
+          "fix": "Maintain all buffers at pH 7.2–7.8 and 4 °C, and do not heat polysialylated SDS-PAGE samples above 37–50 °C."
+        }
+      ],
+      "safetyNotes": [
+        "Standard BSL-1 <em>E. coli</em> BL21(DE3) workflow; autoclave cultures and spent tips before disposal.",
+        "If advancing purified cytoplasmic glycoproteins into animal studies, include on-column Triton X-114 washing and LAL endotoxin testing (cytoplasmic preps still co-purify LPS)."
+      ]
+    }
   }
 ]

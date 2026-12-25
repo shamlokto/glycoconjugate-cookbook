@@ -212,7 +212,74 @@
       "Scale-up of automated solid-phase synthesis for >20-valent pneumococcal vaccines faces resin-cost and solvent-waste hurdles compared to fermentation",
       "1,2-cis glycosidic linkages (e.g., α-Glc, β-Man) still require specialized donors and careful optimization to prevent anomeric mixtures"
     ],
-    "caveats": "While Quimi-Hib proved synthetic glycoconjugates can reach licensure at low cost for structurally simple repeating units like <em>Haemophilus influenzae</em> type b PRP, no synthetic pneumococcal vaccine has yet achieved licensure. For complex <em>Streptococcus pneumoniae</em> serotypes such as ST3, ST5, and ST8, short synthetic tetrasaccharides from the <strong>Peter H. Seeberger</strong> laboratory confer protection in mice, but identifying minimal protective lengths that match native multivalent CPS avidity—especially in human infants and elderly cohorts—remains an active translational hurdle. Note also that synthetic global deprotection requires orthogonal protecting groups whenever native <em>O</em>-acetyl or pyruvate esters are essential for protective immunity."
+    "caveats": "While Quimi-Hib proved synthetic glycoconjugates can reach licensure at low cost for structurally simple repeating units like <em>Haemophilus influenzae</em> type b PRP, no synthetic pneumococcal vaccine has yet achieved licensure. For complex <em>Streptococcus pneumoniae</em> serotypes such as ST3, ST5, and ST8, short synthetic tetrasaccharides from the <strong>Peter H. Seeberger</strong> laboratory confer protection in mice, but identifying minimal protective lengths that match native multivalent CPS avidity—especially in human infants and elderly cohorts—remains an active translational hurdle. Note also that synthetic global deprotection requires orthogonal protecting groups whenever native <em>O</em>-acetyl or pyruvate esters are essential for protective immunity.",
+    "benchGuide": {
+      "feasibility": "synthetic-chem-specialist",
+      "feasibilityLabel": "Synthetic Chemistry Specialist",
+      "feasibilityNote": "Requires an organic carbohydrate synthesis lab equipped with an automated solid-phase oligosaccharide synthesizer (or dedicated bench glycosylations), anhydrous CH2Cl2/TMSOTf/NIS-TfOH handling, H2/Pd-C hydrogenation, and 2D NMR.",
+      "prerequisiteSkills": [
+        "Anhydrous inert-atmosphere carbohydrate synthesis (Schlenk/glovebox handling of moisture-sensitive donors)",
+        "Orthogonal protecting-group strategy (e.g., retaining labile O-acetyl or <em>S. pneumoniae</em> ST5 Sug/Sugp keto-sugar adjacent to L-PneNAc)",
+        "Preparative C18/HILIC HPLC, 1D/2D NMR anomeric assignment, and PNP active-ester protein conjugation"
+      ],
+      "equipmentNeeded": [
+        "Automated glycan synthesizer (or jacketed low-temp glass reactor, −30 to 0 °C) inside a certified fume hood",
+        "Continuous-flow UV photoreactor (305–365 nm, for photolabile linkers) and Pd/C hydrogenation station",
+        "Preparative reverse-phase C18 / HILIC HPLC and lyophilizer",
+        "High-field NMR spectrometer (500–700 MHz, HSQC/HMBC) and linear MALDI-TOF MS"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Di-p-nitrophenyl Adipate (PNP) Activation Stock (100 mM in DMSO)",
+          "recipe": "Dissolve 38.8 mg di-<em>p</em>-nitrophenyl adipate (MW = 388.33 g/mol) in 1.0 mL anhydrous DMSO containing 5% (v/v) anhydrous pyridine (or Et3N). Prepare strictly fresh right before amine-linker activation; protect from moisture."
+        },
+        {
+          "name": "Global Hydrogenolysis Solvent Mix (20 mL)",
+          "recipe": "Mix THF / MeOH / H2O / glacial AcOH (5:2:2:1 v/v; omit excess acid if target contains acid-labile keto-sugars such as ST5 Sug/Sugp!). Degas by sparging with Ar/N2 before adding 10% Pd/C."
+        },
+        {
+          "name": "CRM197 Coupling Buffer (100 mL, pH 7.4)",
+          "recipe": "100 mM sodium phosphate, adjust strictly to pH 7.4 (pH 7.2–7.6 range preserves synthetic O-acetyl groups while suppressing excessive PNP hydrolysis). Filter (0.22 µm), store at 4 °C (1 month)."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5.0 mg CRM197 Coupling with PNP-Activated Synthetic ST8/ST3 Tetrasaccharide",
+        "summary": "<em>(Assumes completed AGA assembly, UV photolytic cleavage, orthogonal deprotection, and >95% HPLC/NMR-verified 5-aminopentanol-linked tetrasaccharide, MW ≈ 850 g/mol — note that for <em>S. pneumoniae</em> ST5, orthogonal protecting groups MUST preserve the labile <code>Sug</code>/<code>Sugp</code> 4-keto-sugar adjacent to <code>L-PneNAc</code>!)</em> 1) <strong>PNP activation (fume hood):</strong> dissolve <strong>2.50 mg</strong> purified amino-linker tetrasaccharide (<strong>2.94 µmol</strong>) in 150 µL anhydrous DMSO + 15 µL pyridine. Add <strong>294 µL</strong> of fresh 100 mM PNP stock (<strong>29.4 µmol = 10× molar eq.</strong>; total ~460 µL). Stir at RT under Ar for 2.5 h (monitor mono-acylation by TLC/LC-MS). 2) <strong>Spacer removal:</strong> precipitate the activated half-ester oligosaccharide by adding 5 mL cold ethyl acetate/diethyl ether (or run quick Sephadex LH-20 / C18 SPE), wash pellet 3× with cold ethyl acetate to strip free PNP and excess spacer, and dry briefly under N2 (gives ~2.57 µmol isolated active ester, MW ≈ 1,099 g/mol, ~87% recovery). 3) <strong>Mild CRM197 coupling:</strong> dissolve 2.57 µmol active-ester tetrasaccharide in <strong>50 µL</strong> anhydrous DMSO and add directly into <strong>950 µL</strong> of <strong>5.0 mg CRM197</strong> (58.4 kDa = <strong>85.6 nmol</strong>, 5.26 mg/mL) in 100 mM NaPi <strong>pH 7.4</strong> (<strong>30:1 glycan:CRM197 molar feed</strong>; 5% v/v DMSO; final 1.0 mL). Rotate gently at RT for 18–20 h (solution acquires slight yellow tint from released <em>p</em>-nitrophenol). 4) <strong>Purify:</strong> remove yellow <em>p</em>-nitrophenol and unreacted oligosaccharide using Amicon Ultra-4 (30 kDa MWCO, 6 × 3.5 mL PBS pH 7.2 washes, 4,000 × g, 4 °C) until filtrate is colorless (A400 <0.02); optionally polish on Superdex 200 and 0.22 µm filter. Verify exact loading by linear MALDI-TOF MS.",
+        "inputs": [
+          "2.50 mg (2.94 µmol) HPLC-purified AGA tetrasaccharide (MW ≈ 850 g/mol, 5-aminopentanol reducing-end linker)",
+          "294 µL of 100 mM di-<em>p</em>-nitrophenyl adipate (29.4 µmol, 10× eq.) in anhydrous DMSO/pyridine",
+          "5.0 mg CRM197 (85.6 nmol) in 950 µL 100 mM NaPi pH 7.4 (30:1 molar feed after activation)"
+        ],
+        "expectedYield": "3.8–4.6 mg purified CRM197 conjugate (76–92% protein recovery); typical loading <strong>6–12 oligosaccharides per CRM197</strong> (PS:protein mass ratio ≈ 0.09–0.18:1 w/w, exact shift visible by MALDI-TOF MS)."
+      },
+      "whatSuccessLooksLike": [
+        "1D/2D NMR (HSQC/HMBC) confirms pure single anomer at every glycosidic linkage (no α/β scrambling) and intact O-acetyl or ST5 <code>Sug</code>/<code>Sugp</code> keto-sugar resonances.",
+        "MALDI-TOF MS shows crisp unimodal shift of +5,000 to +10,000 Da above unconjugated CRM197 (58.4 kDa), allowing exact calculation of average glycan-to-protein ratio.",
+        "Complete clearance of yellow <em>p</em>-nitrophenol (filtrate A400 <0.02), <5% free oligosaccharide, and <0.1 EU/µg endotoxin; serotype-specific mAb ELISA matches native CPS."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Low loading density (<3 glycans per CRM197)",
+          "likelyCause": "Incomplete removal of pyridine or premature hydrolysis of PNP active ester during aqueous transfer.",
+          "fix": "Use strictly anhydrous DMSO/solvents during activation, keep workup cold/fast, verify intact active ester by LC-MS before mixing, and increase coupling feed to 40–50:1."
+        },
+        {
+          "problem": "Loss of ST5 <code>Sug</code>/<code>Sugp</code> keto-sugar or O-acetyl epitopes during deprotection",
+          "likelyCause": "Harsh Zemplén NaOMe/MeOH or strongly acidic/basic global deprotection steps.",
+          "fix": "Redesign protecting groups orthogonally (e.g., selective Pd hydrogenolysis or mild buffers) and monitor unstable functionality by LC-MS at every deprotection step."
+        },
+        {
+          "problem": "Cross-linked CRM197 aggregates visible on SEC",
+          "likelyCause": "Trace residual bifunctional PNP dimer left behind before adding CRM197.",
+          "fix": "Wash activated oligosaccharide thoroughly 3× with cold EtOAc/ether (or purify on LH-20/C18 SPE) to remove free bis-PNP before mixing with protein."
+        }
+      ],
+      "safetyNotes": [
+        "TMSOTf, TfOH, anhydrous CH2Cl2, NIS, and pyridine are corrosive, toxic, and moisture-reactive — perform ALL AGA synthesis and activation strictly inside a certified chemical fume hood with proper PPE.",
+        "Pd/C catalyst is pyrophoric when dry — keep wet with solvent/water during filtration under inert gas and dispose of spent Pd/C in a dedicated metal-catalyst hazardous waste container (never dry paper towels in trash).",
+        "<em>p</em>-Nitrophenol byproduct is toxic and must be cleared completely from the conjugate prior to mouse dosing; dispose of organic washings in halogenated/non-halogenated hazardous waste streams."
+      ]
+    }
   },
   {
     "id": "maps-affinity-coupling",
@@ -399,7 +466,77 @@
       "Very large complex assemblies (multi-MDa) can challenge sterile filtration and analytical characterization compared to monomeric conjugates",
       "Proprietary IP landscape (Affinivax/GSK) limits unrestricted academic or third-party commercial deployment"
     ],
-    "caveats": "MAPS has achieved impressive Phase 1/2 immunogenicity in adults and toddlers, including robust responses to historically challenging serotypes such as <em>Streptococcus pneumoniae</em> serotype 3, however, GSK discontinued the adult 24-valent AFX3772/Pn-MAPS24v program in October 2024 (prior to Phase 3) amid 30+-valent PCV competition and pivoted to preclinical Pn-MAPS30plus. Because the complex relies on light CDAP biotinylation, brief alkaline exposure (pH 9.0–9.5) must be tightly timed to prevent partial hydrolysis of <em>O</em>-acetylated serotypes (e.g., 9V, 18C, 19A-related modifications). Although non-covalent, the biotin–rhizavidin bond has a dissociation constant near 10^-15 M; nevertheless, regulators require explicit release assays demonstrating absence of complex dissociation and excess free biotin during shelf-life storage."
+    "caveats": "MAPS has achieved impressive Phase 1/2 immunogenicity in adults and toddlers, including robust responses to historically challenging serotypes such as <em>Streptococcus pneumoniae</em> serotype 3, however, GSK discontinued the adult 24-valent AFX3772/Pn-MAPS24v program in October 2024 (prior to Phase 3) amid 30+-valent PCV competition and pivoted to preclinical Pn-MAPS30plus. Because the complex relies on light CDAP biotinylation, brief alkaline exposure (pH 9.0–9.5) must be tightly timed to prevent partial hydrolysis of <em>O</em>-acetylated serotypes (e.g., 9V, 18C, 19A-related modifications). Although non-covalent, the biotin–rhizavidin bond has a dissociation constant near 10^-15 M; nevertheless, regulators require explicit release assays demonstrating absence of complex dissociation and excess free biotin during shelf-life storage.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Directly runnable in a microbiology lab with a cold block/stir plate, pH probe, dialysis cassettes, and SEC — sparse CDAP biotinylation takes 3 min and rhizavidin–biotin complexation happens spontaneously overnight in PBS.",
+      "prerequisiteSkills": [
+        "Timed micro-scale pH control (9.0–9.5 for 2.5–3 min during CDAP activation)",
+        "Dialysis/TFF desalting, HABA biotin quantification, and anthrone/BCA assays",
+        "Recombinant rhizavidin-fusion expression (<em>E. coli</em>) and Superose 6 SEC polishing"
+      ],
+      "equipmentNeeded": [
+        "Cold room or ice-bath magnetic stir plate with calibrated micro-pH electrode",
+        "Dialysis cassettes (10–30 kDa MWCO Slide-A-Lyzer) or TFF cassette (2 L beaker)",
+        "FPLC with Superose 6 Increase 10/300 GL (or Sephacryl S-400 HR) column",
+        "UV-Vis/plate reader (HABA/avidin, BCA, anthrone) and optional DLS/SEC-MALS"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Fresh CDAP Activation Stock (100 mg/mL in CH3CN)",
+          "recipe": "Inside a fume hood, dissolve 10 mg CDAP (1-cyano-4-dimethylaminopyridinium tetrafluoroborate) in 100 µL anhydrous acetonitrile (CH3CN). Prepare <strong>strictly fresh right before use</strong> and keep tightly capped on ice (hydrolyzes rapidly in moisture!)."
+        },
+        {
+          "name": "0.2 M Triethylamine (TEA) & 1 M Glycine Quench",
+          "recipe": "TEA (10 mL): 279 µL neat TEA in 9.72 mL ultrapure water (prepare fresh/store tightly capped at 4 °C, 1 week). Glycine quench (10 mL): 0.751 g glycine in water, adjust to pH 8.0, store at 4 °C (1 month)."
+        },
+        {
+          "name": "EZ-Link Amine-PEG3-Biotin Stock (20 mM)",
+          "recipe": "Dissolve 4.19 mg EZ-Link amine-PEG3-biotin (MW = 418.55 g/mol) in 500 µL 0.1 M NaHCO3 buffer (pH 8.3). Prepare fresh or store single-use aliquots at −20 °C (3 months)."
+        },
+        {
+          "name": "Endotoxin-Low PBS Complexation Buffer (2 L, pH 7.2–7.4)",
+          "recipe": "Standard 1× PBS prepared with pyrogen-free water, 0.22 µm sterile-filtered, chilled at 4 °C (use for dialysis, complexation, and Superose 6 SEC)."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5.0 mg CPS Sparse Biotinylation + 12.0 mg Rhizavidin-Antigen MAPS Assembly",
+        "summary": "1) <strong>Sparse CDAP biotinylation (fume hood for CDAP weighing):</strong> dissolve <strong>5.0 mg</strong> purified bacterial CPS (e.g., <em>S. pneumoniae</em> Glc-reducing-end ST8 or ST14; ~200 kDa avg; repeat unit ~700 Da ≈ 7.1 µmol repeat units) in <strong>1.0 mL</strong> cold ultrapure water (5.0 mg/mL) inside a 5 mL glass vial or 15 mL conical with mini stir bar on ice (4–10 °C). 2) Add <strong>12.5 µL</strong> of fresh 100 mg/mL CDAP (<strong>1.25 mg = 0.25 mg CDAP/mg CPS</strong> — deliberately sparse to achieve ~1–3% biotinylation!). Stir 30 s. 3) Start a stopwatch: add <strong>25 µL</strong> of 0.2 M TEA (add tiny 5 µL aliquots if needed to hold <strong>pH 9.0–9.5</strong> on micro-pH probe) and stir <strong>EXACTLY 2.5–3.0 min</strong> (longer exposure destroys labile O-acetyl groups!). 4) Immediately add <strong>100 µL</strong> of 20 mM EZ-Link amine-PEG3-biotin (<strong>2.0 µmol = 0.84 mg</strong>; adjust pH to 8.0–8.5 with dilute HCl/NaOH if needed). Stir 3 h at 22 °C (or 4 h at 4 °C for O-acetyl-sensitive serotypes). 5) Quench residual cyanate with <strong>50 µL</strong> of 1 M glycine pH 8.0 (15 min), then dialyze in a 10–30 kDa MWCO Slide-A-Lyzer cassette against <strong>2 L</strong> cold PBS pH 7.2 (3 exchanges over 24 h at 4 °C). Quantify CPS (anthrone) and biotin loading (HABA assay; target <strong>~1–3 biotins per 100 repeat units</strong>). 6) <strong>Spontaneous MAPS self-assembly (3:1 w/w protein:CPS):</strong> combine <strong>4.0 mg</strong> recovered biotinylated CPS (assuming ~80% recovery) with <strong>12.0 mg</strong> purified recombinant dimeric rhizavidin-antigen fusion protein (e.g., <em>Rhizobium etli</em> rhizavidin–SP1500, endotoxin <0.1 EU/µg) in <strong>4.0 mL total</strong> PBS pH 7.2–7.4 inside a 15 mL tube. Rotate gently (10–15 rpm) at <strong>4 °C overnight (16 h)</strong> — zero crosslinking reagents needed! 7) <strong>SEC polish:</strong> resolve on Sephacryl S-400 HR or Superose 6 Increase 10/300 GL (multiple 0.5 mL injections) in PBS pH 7.2 at 4 °C. Pool the early-eluting high-MW MAPS peak (1–10 MDa), cleanly separated from unbound rhizavidin-fusion dimer. Sterile-filter through a pre-wet 0.22 µm low-protein-binding PVDF filter (track recovery carefully!).",
+        "inputs": [
+          "5.0 mg purified bacterial CPS in 1.0 mL cold water + 12.5 µL fresh CDAP (100 mg/mL in CH3CN = 1.25 mg)",
+          "25 µL of 0.2 M TEA (exact 2.5–3.0 min at pH 9.0–9.5) + 100 µL of 20 mM amine-PEG3-biotin (2.0 µmol)",
+          "4.0 mg biotinylated CPS + 12.0 mg purified dimeric rhizavidin-antigen fusion (3:1 w/w) in 4.0 mL PBS pH 7.2–7.4"
+        ],
+        "expectedYield": "8–12 mg purified MAPS macromolecular complex (60–75% total mass recovery; protein:CPS mass ratio ~2–3:1 w/w, i.e., PS:protein ≈ 0.33–0.5:1 w/w; hydrodynamic diameter ~50–150 nm)."
+      },
+      "whatSuccessLooksLike": [
+        "HABA assay measures <strong>1–3 biotins per 100 CPS repeat units</strong> (too high triggers insoluble gelation; too low leaves free uncomplexed CPS).",
+        "Superose 6 / Sephacryl S-400 chromatogram displays a unified co-eluting UV 280 nm (protein) + RI/anthrone (CPS) high-MW MAPS peak (1–10 MDa) cleanly resolved from unbound rhizavidin-fusion.",
+        "1H NMR of biotinylated CPS matches native CPS (O-acetyl preserved); physical-mixture control (unbiotinylated CPS + rhizavidin-fusion) shows NO high-MW complex formation on SEC and weak T-independent IgM in mice."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Visible gel/precipitation forms upon mixing biotinylated CPS with rhizavidin-fusion",
+          "likelyCause": "Over-biotinylated CPS (>5–10% repeat units) creating a hyper-crosslinked insoluble network, or protein concentration too high.",
+          "fix": "Halve the CDAP dose (0.1–0.15 mg/mg CPS) and amine-PEG3-biotin feed; dilute complexation to ≤0.5–1.0 mg/mL total CPS and verify the fusion protein is dimeric rhizavidin (not tetrameric streptavidin)."
+        },
+        {
+          "problem": "Huge free rhizavidin-fusion peak with little MAPS complex",
+          "likelyCause": "CDAP hydrolyzed before use, pH missed 9.0–9.5 window, or trace free biotin persisted from incomplete dialysis.",
+          "fix": "Prepare CDAP fresh in anhydrous CH3CN immediately before adding, verify micro-pH probe calibration at pH 9.2, and ensure ≥3 × 2 L dialysis exchanges before complexation."
+        },
+        {
+          "problem": "Major loss during 0.22 µm sterile filtration",
+          "likelyCause": "Multi-MDa complexes clogging small filters or adsorbing onto nylon/PES membranes.",
+          "fix": "Use oversized, low-protein-binding PVDF filters (0.22 µm), lower ionic aggregation via gentle rotation, and re-measure post-filtration protein/CPS concentrations."
+        }
+      ],
+      "safetyNotes": [
+        "CDAP (cyano-reagent) and anhydrous acetonitrile (CH3CN) + triethylamine (TEA) are hazardous/flammable — handle strictly in a certified chemical fume hood with gloves and eye protection; dispose of cyanate/CH3CN waste properly.",
+        "Purify recombinant rhizavidin-fusion proteins thoroughly from <em>E. coli</em> (target <0.1 EU/µg endotoxin) and note that MAPS is covered by Affinivax/GSK patents for commercial use."
+      ]
+    }
   },
   {
     "id": "geomv-gmma",
@@ -619,7 +756,73 @@
       "Heterologous geOMV expression in <em>E. coli</em> depends on WaaL ligase compatibility and can yield lower or variable glycan densities than native GMMA",
       "High compositional complexity (hundreds of endogenous OMPs, phospholipids, and LPS variants) complicates CMC characterization relative to defined conjugates"
     ],
-    "caveats": "Although GMMA vaccines are safe and immunogenic in humans and offer unmatched cost-of-goods for low- and middle-income countries, the <em>Shigella sonnei</em> 1790GAHB Phase 2b human challenge trial (<strong>Robert W. Frenck</strong> et al., 2021) did not demonstrate significant vaccine efficacy, likely linked to insufficient O-antigen dose (1.5 μg) and suboptimal baseline serostatus effects; next-generation higher-O-antigen multivalent GMMA formulations (notably 4-component altSonflex1-2-3, NCT05073003, 1.5/3.75/15 μg OAg) are now in clinical testing. For heterologous geOMVs displaying <em>Streptococcus pneumoniae</em> CPS, compatibility with glucose reducing ends is conditional: while <strong>Mario F. Feldman</strong> and colleagues succeeded with ST14 (which initiates on a permissive GlcNAc primer in <em>E. coli</em> or uses compatible WaaL transfer), expanding to all 20+ pneumococcal serotypes faces biosynthetic operon bottlenecks and host WaaL specificity limits."
+    "caveats": "Although GMMA vaccines are safe and immunogenic in humans and offer unmatched cost-of-goods for low- and middle-income countries, the <em>Shigella sonnei</em> 1790GAHB Phase 2b human challenge trial (<strong>Robert W. Frenck</strong> et al., 2021) did not demonstrate significant vaccine efficacy, likely linked to insufficient O-antigen dose (1.5 μg) and suboptimal baseline serostatus effects; next-generation higher-O-antigen multivalent GMMA formulations (notably 4-component altSonflex1-2-3, NCT05073003, 1.5/3.75/15 μg OAg) are now in clinical testing. For heterologous geOMVs displaying <em>Streptococcus pneumoniae</em> CPS, compatibility with glucose reducing ends is conditional: while <strong>Mario F. Feldman</strong> and colleagues succeeded with ST14 (which initiates on a permissive GlcNAc primer in <em>E. coli</em> or uses compatible WaaL transfer), expanding to all 20+ pneumococcal serotypes faces biosynthetic operon bottlenecks and host WaaL specificity limits.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Exceptionally well-suited to microbiology labs — zero chemical reagents or carrier protein purifications! Only standard fermentation, gentle centrifugation, 0.45/0.22 µm filtration, Benzonase, and a benchtop TFF cassette (or ultracentrifuge).",
+      "prerequisiteSkills": [
+        "Safe Δ<em>tolR</em> Δ<em>htrB</em>/<em>msbB</em> Gram-negative shake-flask growth (BSL-1 for <em>E. coli</em> geOMV; BSL-2 for attenuated <em>Shigella</em> GMMA)",
+        "Aseptic 0.45/0.22 µm vacuum filtration, Benzonase digestion, and viable-cell sterility plating",
+        "Detergent-free 100–300 kDa TFF concentration/diafiltration (or ultracentrifugation) and DLS sizing"
+      ],
+      "equipmentNeeded": [
+        "Shaking incubator (30–37 °C, 220 rpm) with two 2.5 L baffled flasks",
+        "Refrigerated centrifuge (4,000 × g for 500 mL bottles) and sterile 0.45 µm + 0.22 µm PES bottle-top vacuum filters",
+        "Benchtop cross-flow TFF unit (100–300 kDa MWCO Vivaflow 200 or Minimate) OR ultracentrifuge (100,000 × g)",
+        "DLS / NTA instrument, SDS-PAGE (silver stain + Western blot), and Lowry/BCA + anthrone assays"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Chemically Defined Minimal Medium (1 L, GMMA Standard)",
+          "recipe": "M9 salts (6.78 g Na2HPO4, 3 g KH2PO4, 0.5 g NaCl, 1 g NH4Cl in 950 mL water; autoclave). Add sterile-filtered: 10 mL of 50% glycerol (0.5% final; or 0.4% glucose), 2 mL of 1 M MgSO4 (2 mM), 0.1 mL of 1 M CaCl2 (0.1 mM), 1 mL trace elements (and 0.1% casamino acids if strain requires). Minimal media dramatically cuts soluble contaminant load during TFF!"
+        },
+        {
+          "name": "Benzonase Digestion Supplement (1 L Filtrate)",
+          "recipe": "1 M MgCl2 (sterile-filtered, 2 mL added per 1 L filtrate = 2 mM final) + Benzonase endonuclease (250 U/µL stock stored at −20 °C; add ~1 U/mL = 3.8 µL per 950 mL filtrate)."
+        },
+        {
+          "name": "Sterile PBS Formulation Buffer (1 L, pH 7.2)",
+          "recipe": "137 mM NaCl, 2.7 mM KCl, 10 mM Na2HPO4, 1.8 mM KH2PO4, adjust to pH 7.2. Filter (0.22 µm); chill to 4 °C. Used for ≥10 diavolumes of detergent-free TFF and final 2–8 °C vesicle storage (do NOT freeze without cryoprotectant!)."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1 L Hypervesiculating ΔtolR Shake-Flask to Detergent-Free Purified GMMA / geOMVs",
+        "summary": "1) Inoculate two 2.5 L baffled flasks (500 mL defined medium each = 1 L total) with 5 mL each (1:100) of overnight hypervesiculating, lipid-A-detoxified host (e.g., <em>Shigella sonnei</em> Δ<em>tolR</em> Δ<em>htrB</em> for native GMMA [BSL-2], or <em>E. coli</em> Δ<em>tolR</em> Δ<em>waaJ</em>/Δ<em>wbbL</em> carrying <em>S. pneumoniae</em> <em>cps14</em> locus for recombinant geOMVs [BSL-1]). For inducible geOMVs, grow at 37 °C to OD600 = 0.6–0.8, shift to 30 °C, and add IPTG/arabinose (e.g., 0.5 mM IPTG or 0.2% arabinose). Grow total <strong>16–20 h</strong> to late-log/early-stationary phase (OD600 ≈ 3–6). 2) <strong>Gentle cell removal (avoid lysing cells!):</strong> transfer into two 500 mL bottles and spin <strong>4,000 × g, 30 min, 4 °C</strong>. Carefully decant supernatant (~950 mL) without touching the soft pellet; clarify sequentially through a <strong>0.45 µm</strong> then <strong>0.22 µm</strong> PES bottle-top vacuum filter. <strong>Critical sterility check:</strong> plate <strong>100 µL</strong> filtered supernatant onto LB agar (37 °C, 48 h) to verify 0 CFU! 3) <strong>Host DNA digestion:</strong> add <strong>950 µL</strong> of 2 M MgCl2 (final 2 mM) and <strong>950 U Benzonase</strong> (3.8 µL of 250 U/µL stock = 1 U/mL) to ~950 mL filtrate; stir gently at <strong>25 °C for 2 h</strong> (or 37 °C, 1 h). 4) <strong>Detergent-free TFF:</strong> concentrate 950 mL down to <strong>~30 mL</strong> using a pre-equilibrated <strong>100 kDa or 300 kDa MWCO</strong> cross-flow cassette (e.g., Vivaflow 200 or Minimate; keep transmembrane pressure gentle!). Diafilter against <strong>≥10 diavolumes (300 mL)</strong> cold sterile PBS pH 7.2 to strip media components, soluble periplasmic proteins, and digested nucleotides. <em>(No TFF skid? Pellet vesicles at 100,000 × g, 2 h, 4 °C in 38 mL ultracentrifuge tubes, rinse gently once, and resuspend in 5 mL sterile PBS!)</em> 5) Pass purified vesicles through a <strong>0.22 µm PES syringe filter</strong>; measure protein (Lowry/BCA), O-antigen/CPS (anthrone or HPAEC-PAD), and vesicle size (DLS). <strong>Store at 2–8 °C</strong> (never freeze without sucrose/trehalose cryoprotectant — freezing fuses/aggregates vesicles!).",
+        "inputs": [
+          "1 L chemically defined medium (2 × 500 mL in 2.5 L baffled flasks) + 10 mL starter of Δ<em>tolR</em> Δ<em>htrB</em>/<em>msbB</em> strain",
+          "0.45 µm + 0.22 µm sterile PES bottle-top filters + 950 U Benzonase + 950 µL 2 M MgCl2",
+          "100–300 kDa MWCO TFF cassette + 300 mL cold sterile PBS pH 7.2 (≥10 diavolumes)"
+        ],
+        "expectedYield": "20–100 mg total GMMA protein per L (native <em>Shigella</em> GMMA, O-antigen:protein ≈ 0.3–1.5:1 w/w); ~5–20 mg total protein per L for heterologous <em>E. coli</em> geOMVs in shake-flasks (PS:protein ≈ 0.1–0.5:1 w/w)."
+      },
+      "whatSuccessLooksLike": [
+        "DLS / NTA confirms monodisperse <strong>30–150 nm</strong> intact outer-membrane vesicles (PDI <0.25–0.3) with zero large micron-scale aggregates; cryo-TEM shows hollow spherical bilayers.",
+        "Silver-stained SDS-PAGE and anti-O-antigen/anti-CPS Western blot display dense ladder-like glycan attached to lipid A–core, and 100 µL LB sterility plate shows <strong>0 CFU at 48 h</strong>.",
+        "MALDI-TOF lipid A confirms penta-acylated detoxified form (loss of hexa-acylated peak) and human monocyte activation test (MAT) confirms strongly attenuated pyrogenicity vs WT LPS."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Filter clogs instantly during 0.45/0.22 µm clarification",
+          "likelyCause": "Cells lysed during harvest or genomic DNA/EPS increased broth viscosity.",
+          "fix": "Harvest earlier (before late death phase), spin gently at 4,000 × g (do not exceed 6,000 × g on live Δ<em>tolR</em> cells), and pre-digest with Benzonase before the 0.22 µm step if broth is viscous."
+        },
+        {
+          "problem": "Low O-antigen/CPS density on heterologous <em>E. coli</em> geOMVs",
+          "likelyCause": "Poor WaaL ligase efficiency toward non-native reducing-end sugar or competing native O-antigen.",
+          "fix": "Confirm native O-antigen synthesis genes (e.g., <em>wbbL</em>/<em>waaJ</em>) are knocked out, lower induction temperature to 30 °C, and benchmark against parent empty-vector OMVs."
+        },
+        {
+          "problem": "Vesicles aggregate into >500 nm clumps after storage",
+          "likelyCause": "Accidental freezing at −20/−80 °C without cryoprotectant or excessive TFF shear.",
+          "fix": "Store strictly at <strong>2–8 °C</strong> (or add 10% w/v sucrose/trehalose if freezing is unavoidable) and reduce TFF pump speed."
+        }
+      ],
+      "safetyNotes": [
+        "Native <em>Shigella</em> GMMA strains require <strong>BSL-2 containment</strong> until after verified 0.22 µm filtration and 48 h sterility plating confirms zero live cells!",
+        "Do NOT rely solely on LAL assays to judge safety — penta-acylated detoxified lipid A can misread in LAL; always evaluate human TLR4 / Monocyte Activation Test (MAT) before clinical or reactogenicity-sensitive animal studies."
+      ]
+    }
   },
   {
     "id": "vlp-protein-nanoparticle",
@@ -838,7 +1041,72 @@
       "For Qβ/AP205 chemical display, an extra step is required to attach synthetic linker-bearing glycans or SpyTag domains",
       "Encapsulated host RNA inside <em>E. coli</em>-expressed Qβ/AP205 VLPs provides uncontrolled TLR7/8 stimulation that requires tight regulatory definition"
     ],
-    "caveats": "While SpyCatcher-AP205 and mi3 scaffolds have entered human clinical trials carrying protein antigens (malaria, SARS-CoV-2), VLP-displayed and Nano-B5 <em>glycoconjugate</em> vaccines remain largely preclinical. When using bacteriophage Qβ with CuAAC, residual Cu(I)/reactive oxygen species can degrade sensitive glycan epitopes or crosslink capsid subunits unless THPTA and aminoguanidine scavengers are strictly maintained. For in vivo Nano-B5, glycan scope is bounded by the bacterial host's biosynthetic pathway and PglL oligosaccharyltransferase substrate tolerance, so compatibility with challenging <em>Streptococcus pneumoniae</em> glucose-reducing-end CPSs must be verified serotype by serotype."
+    "caveats": "While SpyCatcher-AP205 and mi3 scaffolds have entered human clinical trials carrying protein antigens (malaria, SARS-CoV-2), VLP-displayed and Nano-B5 <em>glycoconjugate</em> vaccines remain largely preclinical. When using bacteriophage Qβ with CuAAC, residual Cu(I)/reactive oxygen species can degrade sensitive glycan epitopes or crosslink capsid subunits unless THPTA and aminoguanidine scavengers are strictly maintained. For in vivo Nano-B5, glycan scope is bounded by the bacterial host's biosynthetic pathway and PglL oligosaccharyltransferase substrate tolerance, so compatibility with challenging <em>Streptococcus pneumoniae</em> glucose-reducing-end CPSs must be verified serotype by serotype.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Plug-and-display SpyCatcher–mi3 / AP205 assembly is extraordinarily simple in a microbiology lab — just mix two purified proteins in PBS at room temperature and polish on Superose 6! (Nano-B5 is also standard <em>E. coli</em> shake-flask expression.)",
+      "prerequisiteSkills": [
+        "Protein mixing, stoichiometric molar calculations, and Superose 6 SEC purification",
+        "SDS-PAGE band-shift assay confirming irreversible covalent isopeptide bond (survives boiling + SDS!)",
+        "DLS particle sizing and endotoxin awareness for <em>E. coli</em>-derived capsids"
+      ],
+      "equipmentNeeded": [
+        "FPLC with Superose 6 Increase 10/300 GL (or Sephacryl S-500) column",
+        "Microcentrifuge/rotator (4–22 °C) and Amicon Ultra-4 (100 kDa MWCO) concentrators",
+        "SDS-PAGE rig, BCA/A280 reader, and DLS (or negative-stain TEM access)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "PBS Nanoparticle Assembly Buffer (500 mL, pH 7.4)",
+          "recipe": "Standard 1× PBS prepared in endotoxin-free water, pH 7.2–7.4, 0.22 µm sterile-filtered (store at 4 °C). Keep strictly within pH 6.8–7.6 to protect VLP capsids and labile O-acetyl epitopes."
+        },
+        {
+          "name": "Cryoprotectant Storage Buffer (Optional Freezing, 50 mL)",
+          "recipe": "PBS pH 7.4 supplemented with 10% (w/v) sucrose (5.0 g/50 mL; or trehalose). Filter (0.22 µm), store at 4 °C. Protects mi3/AP205 capsids during −80 °C storage or lyophilization."
+        },
+        {
+          "name": "Optional Qβ CuAAC Click Reagent Set (Only for Chemical Qβ Route)",
+          "recipe": "Prepare fresh aqueous stocks: 20 mM CuSO4 (5.0 mg CuSO4·5H2O/mL), 50 mM THPTA ligand (21.7 mg/mL), 100 mM aminoguanidine (11.1 mg/mL; suppresses oxidative capsid damage!), and 100 mM sodium ascorbate (19.8 mg/mL, made <strong>immediately</strong> before adding!). Pre-mix CuSO4 + THPTA (1:5 molar ratio) 10 min before adding."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 2.0 mg SpyCatcher–mi3 60-mer Plug-and-Display Glycoconjugate Nanoparticle",
+        "summary": "1) Thaw/equilibrate <strong>2.0 mg</strong> purified monodisperse <strong>SpyCatcher–mi3</strong> 60-mer scaffold (subunit MW ≈ <strong>34.4 kDa</strong> = <strong>58.14 nmol</strong> SpyCatcher sites; intact 60-mer ≈ 2.06 MDa; endotoxin <0.1 EU/µg) in <strong>700 µL</strong> sterile PBS pH 7.4 inside a 1.5 mL low-bind tube. 2) Add <strong>2× molar excess</strong> of purified <code>SpyTag-glycopeptide</code> (e.g., 2.5 kDa synthetic oligosaccharide-SpyTag = <strong>116.3 nmol = 0.29 mg</strong>; or for a 30 kDa <code>SpyTag-glycosylated carrier domain</code> = <strong>3.49 mg</strong>) in PBS pH 7.4; bring final volume to <strong>1.0 mL</strong> with PBS pH 7.4. Verify pH = 7.4. 3) Mix gently on a nutator/rotator at <strong>22 °C for 4 h</strong> (or 4 °C overnight for sensitive O-acetylated glycans). No catalysts, copper, or crosslinkers needed — SpyTag and SpyCatcher spontaneously forge an irreversible covalent <strong>isopeptide bond</strong>! 4) Save a 5 µL aliquot and boil in 2× Laemmli dye: SDS-PAGE confirms the 34.4 kDa SpyCatcher–mi3 monomer shifts quantitatively up by the mass of <code>SpyTag-glycan</code> (proving covalent linkage!). 5) <strong>Remove excess unbound SpyTag-glycan:</strong> load 0.5–1.0 mL onto a <strong>Superose 6 Increase 10/300 GL</strong> column in cold sterile PBS pH 7.4 at 0.5 mL/min. Collect the sharp early-eluting <strong>~25–35 nm nanoparticle peak</strong> (~10–13 mL elution, completely separated from low-MW monomeric SpyTag-glycan near ~18–21 mL). Sterile-filter (0.22 µm low-bind PVDF) and store at 4 °C (or +10% sucrose at −80 °C).",
+        "inputs": [
+          "2.0 mg purified SpyCatcher–mi3 60-mer (58.14 nmol monomer subunits; ~2.06 MDa cage) in 700 µL PBS pH 7.4",
+          "116.3 nmol (2× molar eq.) SpyTag-glycopeptide (2.5 kDa = 0.29 mg; or 30 kDa SpyTag-glycoprotein = 3.49 mg) in 300 µL PBS pH 7.4",
+          "Superose 6 Increase 10/300 GL column + cold sterile PBS pH 7.4 (optional 10% sucrose cryoprotectant)"
+        ],
+        "expectedYield": "1.6–2.0 mg purified decorated nanoparticle (70–85% scaffold recovery; <strong>~50–60 copies per 60-mer</strong>, >85–95% subunit occupancy). With 2.5 kDa glycan, PS:protein mass ratio ≈ 0.06–0.07:1 (or higher with multi-glycan SpyTag-domain)."
+      },
+      "whatSuccessLooksLike": [
+        "Boiled reducing SDS-PAGE shows ≥85–95% depletion of the ~34.4 kDa SpyCatcher–mi3 band and quantitative emergence of the higher-MW covalent SpyCatcher–mi3::SpyTag–glycan adduct.",
+        "Superose 6 SEC shows a single crisp nanoparticle peak cleanly separated from excess SpyTag monomer; DLS confirms uniform <strong>25–40 nm</strong> diameter (PDI <0.2) without aggregation.",
+        "Physical-mixture control (empty mi3 without SpyCatcher + SpyTag-glycan) shows zero shift on SDS-PAGE and elutes as two separate SEC peaks."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Precipitation appears during or right after mixing SpyTag-antigen and SpyCatcher–mi3",
+          "likelyCause": "Multivalent SpyTag-antigen crosslinking adjacent mi3 cages, or high hydrophobic surface exposure at room temperature.",
+          "fix": "Confirm SpyTag-antigen is strictly monomeric (single SpyTag per chain!), slow addition dropwise while mixing, dilute reaction 2- to 5-fold, or incubate at 4 °C in PBS + 5–10% glycerol/sucrose."
+        },
+        {
+          "problem": "Incomplete subunit occupancy (<50%) on SDS-PAGE",
+          "likelyCause": "Steric crowding from bulky high-MW polysaccharide or underestimated SpyTag concentration.",
+          "fix": "Increase SpyTag:SpyCatcher molar ratio to 3:1, extend incubation to 16 h at 22 °C, or use shorter oligosaccharides / longer flexible GS linkers between SpyTag and glycan."
+        },
+        {
+          "problem": "Capsid damage or cross-linking (when using chemical Qβ CuAAC route instead)",
+          "likelyCause": "Reactive oxygen species generated by Cu(I)/O2/ascorbate in absence of scavengers.",
+          "fix": "Always include <strong>THPTA (5× Cu)</strong> and <strong>aminoguanidine (5–10 mM)</strong>, prepare ascorbate fresh, and quench with 5 mM EDTA before desalting; check residual Cu <1 ppm by ICP-MS."
+        }
+      ],
+      "safetyNotes": [
+        "All <em>E. coli</em>-derived VLP/mi3/Nano-B5 scaffolds co-purify endotoxin and encapsulated host RNA — perform Triton X-114 washing during scaffold prep and verify LAL endotoxin (<0.1–1 EU/µg) before mouse dosing.",
+        "For the optional Qβ CuAAC route, dispose of copper-containing desalting waste safely as heavy-metal waste and verify residual Cu removal before animal injection."
+      ]
+    }
   },
   {
     "id": "self-adjuvanting-glycolipid",
@@ -1009,7 +1277,73 @@
       "Immunogenicity against large polymeric bacterial CPSs typically trails high-valency carrier-protein conjugates in durability and avidity",
       "HLA restriction of single minimal CD4+ T-helper peptides complicates universal coverage across genetically diverse human populations (compared to full proteins like CRM197)"
     ],
-    "caveats": "While conceptually elegant as chemically pure vaccines, fully synthetic Pam3CysSK4 and MPLA three-component glycoconjugates remain Tier 4 preclinical platforms. Two key translational hurdles persist: (1) a single minimal T-helper peptide risks poor HLA-II binding across diverse human populations unless broad promiscuous epitopes (e.g., PADRE) are pooled; and (2) absolute antibody titers and memory durability against bacterial CPSs rarely match multivalent protein conjugates or VLPs without co-formulation into liposomes. Careful control of MPLA acyl-chain integrity and Pam3Cys <em>R</em>/<em>S</em> stereochemistry is required, as trace hydrolysis or epimerization collapses TLR agonist potency."
+    "caveats": "While conceptually elegant as chemically pure vaccines, fully synthetic Pam3CysSK4 and MPLA three-component glycoconjugates remain Tier 4 preclinical platforms. Two key translational hurdles persist: (1) a single minimal T-helper peptide risks poor HLA-II binding across diverse human populations unless broad promiscuous epitopes (e.g., PADRE) are pooled; and (2) absolute antibody titers and memory durability against bacterial CPSs rarely match multivalent protein conjugates or VLPs without co-formulation into liposomes. Careful control of MPLA acyl-chain integrity and Pam3Cys <em>R</em>/<em>S</em> stereochemistry is required, as trace hydrolysis or epimerization collapses TLR agonist potency.",
+    "benchGuide": {
+      "feasibility": "synthetic-chem-specialist",
+      "feasibilityLabel": "Synthetic Chemistry Specialist",
+      "feasibilityNote": "Requires Fmoc-SPPS, thioester synthesis, glovebox/argon liposome-assisted native chemical ligation (NCL) in DPC micelles, C4/C8 RP-HPLC with iPrOH/CH3CN gradients, and high-resolution MS/NMR characterization.",
+      "prerequisiteSkills": [
+        "Solid-phase synthesis of glycopeptide thioesters and synthetic Pam3CysSK4 / MPLA lipidated modules",
+        "Argon-degassed detergent/micelle-assisted native chemical ligation (pH 7.2–7.4)",
+        "Semi-preparative C4/C8 RP-HPLC of amphiphilic glycolipids and 100 nm liposome extrusion"
+      ],
+      "equipmentNeeded": [
+        "Peptide synthesizer / SPPS shaker, fume hood, and rotary evaporator + high-vacuum manifold",
+        "Semi-preparative HPLC equipped with <strong>C4 or C8</strong> column (NOT C18 — lipid conjugates stick irreversibly!)",
+        "High-resolution ESI-MS / MALDI-TOF MS, 1H/31P NMR, and mini-extruder (100 nm polycarbonate membranes)",
+        "DLS / zeta potential instrument and HEK-Blue hTLR2 / hTLR4 reporter assay capability"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Degassed Micellar NCL Ligation Buffer (10 mL, pH 7.3)",
+          "recipe": "200 mM Na2HPO4/NaH2PO4 pH 7.3, <strong>100 mM dodecylphosphocholine (DPC)</strong> (351 mg/10 mL — solubilizes hydrophobic Pam3CysSK4!), <strong>30 mM TCEP·HCl</strong> (86 mg), and <strong>50 mM MPAA</strong> (84 mg 4-mercaptophenylacetic acid). Adjust strictly to <strong>pH 7.2–7.4</strong> with 5 M NaOH; sparge vigorously with Ar/N2 for 20 min before adding thiols/peptides."
+        },
+        {
+          "name": "C4 Semi-Prep HPLC Mobile Phases",
+          "recipe": "Solvent A: H2O + 0.1% TFA. Solvent B: 60% isopropanol / 40% CH3CN + 0.1% TFA (or 80% CH3CN/20% iPrOH — iPrOH is essential to elute tri-palmitoyl/MPLA conjugates cleanly!)."
+        },
+        {
+          "name": "Helper Phospholipid Stock (DPPC:Cholesterol 7:3 mol%, 20 mM in CHCl3)",
+          "recipe": "Dissolve 10.28 mg DPPC (MW 734.04 = 14.0 µmol) and 2.32 mg cholesterol (MW 386.65 = 6.0 µmol) in 1.0 mL CHCl3 inside a 25 mL amber flask (fume hood). Total = <strong>20 µmol lipid</strong>."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 2.0 µmol Three-Component MUC1-Tn–T-Helper–Pam3CysSK4 Conjugate (Liposome-Assisted NCL)",
+        "summary": "1) Assemble a <strong>1.0 mL</strong> degassed reaction under argon (glass vial with septum): dissolve <strong>2.0 µmol</strong> purified Pam3CysSK4–Cys–T-helper peptide (e.g., polio KLFAVWKITYKDT or PADRE, MW ≈ 2,800 Da → <strong>5.6 mg</strong>) and <strong>2.4 µmol (1.2× eq.)</strong> glycopeptide C-terminal thioester (e.g., MUC1-Tn-MESNa, MW ≈ 1,400 Da → <strong>3.4 mg</strong>) in <strong>1.0 mL</strong> freshly Ar-sparged micellar NCL buffer (200 mM NaPi pH 7.3, 100 mM DPC, 30 mM TCEP, 50 mM MPAA). Confirm pH = 7.3 (never >7.8 to avoid Pam3Cys/O-acetyl ester hydrolysis!). 2) Flush headspace with argon, seal tightly, and incubate at <strong>37 °C, 300 rpm for 16 h</strong> (monitor reaction by analytical C4 LC-MS at 2, 6, and 16 h). 3) <strong>Purify:</strong> acidify slightly with 50 µL 10% TFA (pH ~3–4; precipitates MPAA if needed — spin briefly or extract gently with ether), load onto a <strong>semi-preparative C4 RP-HPLC column</strong> running H2O/CH3CN/iPrOH gradient (0.1% TFA, 40–95% B), confirm exact <strong>1:1:1</strong> molecular formula by high-res ESI-MS/MALDI-TOF, and lyophilize cleanly. 4) <strong>Liposome formulation:</strong> co-dissolve <strong>0.5 µmol (~2 mg)</strong> purified glycolipid vaccine with <strong>20 µmol DPPC:cholesterol (7:3)</strong> in 2 mL CHCl3/MeOH (9:1) inside a 25 mL round-bottom flask. Rotary evaporate (40 °C, vacuum) and dry under high vacuum overnight (12 h). Hydrate in <strong>1.0 mL</strong> sterile PBS pH 7.4 at <strong>50 °C</strong> (above DPPC Tm = 41 °C!) for 45 min with vortexing, then extrude <strong>21 passes</strong> at 50 °C through a <strong>100 nm polycarbonate membrane</strong>.",
+        "inputs": [
+          "2.0 µmol (5.6 mg) Pam3CysSK4–Cys–T-helper peptide + 2.4 µmol (3.4 mg, 1.2 eq.) glycopeptide-thioester",
+          "1.0 mL Ar-sparged NCL buffer (200 mM NaPi pH 7.3, 100 mM DPC, 30 mM TCEP, 50 mM MPAA)",
+          "20 µmol DPPC:cholesterol (7:3) in CHCl3/MeOH + 1.0 mL PBS pH 7.4 for 100 nm extrusion"
+        ],
+        "expectedYield": "3.0–5.0 mg purified single-molecule 1:1:1 glycolipid (35–60% isolated yield post-C4 HPLC); <strong>100–160 nm</strong> extruded liposomes (PDI <0.2) ready for adjuvant-free mouse immunization."
+      },
+      "whatSuccessLooksLike": [
+        "High-resolution ESI-MS / MALDI-TOF confirms exact 1:1:1 intact molecular mass with zero truncated peptides or deacylated palmitoyl/MPLA chains.",
+        "1H/31P NMR verifies retained glycan stereochemistry, O-acetyl groups, and stereochemically pure Pam3Cys <em>(R)</em> glyceryl isomer (critical for TLR2 potency).",
+        "HEK-Blue hTLR2 (or hTLR4 for MPLA) reporter assay demonstrates strong nanomolar innate potency post-conjugation; DLS shows uniform 100–160 nm vesicles."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Complete loss of product during HPLC purification",
+          "likelyCause": "Used a standard C18 column without isopropanol — amphiphilic Pam3Cys/MPLA irreversibly adsorbs.",
+          "fix": "Switch to a <strong>C4 or C8</strong> column (heated to 40–50 °C if needed) and include 40–60% isopropanol in Solvent B."
+        },
+        {
+          "problem": "Weak TLR2/TLR4 potency despite correct MS mass",
+          "likelyCause": "Epimerization of Pam3Cys <em>(R)</em>→<em>(S)</em> stereocenter or partial deacylation/O-acetyl loss during basic deprotection or high-pH NCL.",
+          "fix": "Source verified <em>(R)</em>-Pam3Cys building blocks, keep NCL strictly at pH 7.2–7.4, and benchmark directly against synthetic Pam3CysSK4/MPLA standards in HEK-Blue assays."
+        },
+        {
+          "problem": "Poor antibody IgG switching in mice",
+          "likelyCause": "Minimal T-helper peptide mismatched mouse MHC-II haplotype (or liposome omitted).",
+          "fix": "Match T-helper epitope to mouse strain (e.g., PADRE/polio/OVA) and include the physical-mixture control to confirm covalent co-delivery benefit."
+        }
+      ],
+      "safetyNotes": [
+        "Perform ALL CHCl3, MeOH, TFA, MPAA (foul-smelling thiol!), and iPrOH/CH3CN manipulations inside a certified chemical fume hood; bleach/dispose of thiol waste separately.",
+        "Self-adjuvanting TLR2/TLR4 conjugates are <strong>potent innate agonists</strong> — calculate dosing carefully to avoid acute systemic reactogenicity in mice, and check residual endotoxin if any non-synthetic component is included."
+      ]
+    }
   },
   {
     "id": "leps-liposomal",
@@ -1195,7 +1529,77 @@
       "Passive encapsulation of large viscous CPS chains suffers variable encapsulation efficiency and potential leakage over shelf life",
       "Independent validation demonstrating equivalence or superiority to covalent PCV20/PCV21/VAX-24 in non-human primates or humans is lacking"
     ],
-    "caveats": "LEPS represents an intriguing chemistry-free co-delivery hypothesis, but it remains Tier 4 due to limited independent replication (corpus count of 6 in targeted OpenAlex search) and the absence of non-human primate or human clinical data. Regulators scrutinize non-covalent DOGS-NTA-Ni–His6 anchoring closely because serum amino acids (especially histidine) and divalent cations can displace His-tagged proteins in vivo, breaking the physical link required for linked-recognition T-cell help—potentially collapsing responses back to T-independent IgM. Next-generation covalent lipid-maleimide protein anchors may be necessary to resolve in vivo shedding before clinical entry."
+    "caveats": "LEPS represents an intriguing chemistry-free co-delivery hypothesis, but it remains Tier 4 due to limited independent replication (corpus count of 6 in targeted OpenAlex search) and the absence of non-human primate or human clinical data. Regulators scrutinize non-covalent DOGS-NTA-Ni–His6 anchoring closely because serum amino acids (especially histidine) and divalent cations can displace His-tagged proteins in vivo, breaking the physical link required for linked-recognition T-cell help—potentially collapsing responses back to T-independent IgM. Next-generation covalent lipid-maleimide protein anchors may be necessary to resolve in vivo shedding before clinical entry.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Directly runnable in a standard microbiology/immunology lab — zero covalent carbohydrate chemistry! Requires only a rotary evaporator (or N2 stream + vacuum desiccator), a handheld mini-extruder, dialysis/SEC, and standard anthrone/BCA assays.",
+      "prerequisiteSkills": [
+        "Safe CHCl3 thin-film evaporation and overnight vacuum drying (fume hood)",
+        "Freeze–thaw cycles and handheld mini-extruder operation (21 odd passes above lipid Tm)",
+        "High-MWCO dialysis / Sepharose CL-4B SEC and Triton X-100 liposome lysis assays"
+      ],
+      "equipmentNeeded": [
+        "Chemical fume hood with rotary evaporator (35–40 °C) and high-vacuum pump / desiccator",
+        "Liquid N2 dewar + 45 °C water bath (for 5× freeze–thaw cycles)",
+        "Handheld mini-extruder with 200 nm polycarbonate membranes and heating block (45 °C)",
+        "Float-A-Lyzer G2 (300–1,000 kDa MWCO) or Sepharose CL-4B SEC column, DLS, and UV-Vis/plate reader"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Chloroform Lipid Stock Solutions (Store −20 °C, Amber Glass Vials)",
+          "recipe": "All weighed/pipetted in fume hood with glass syringes (CHCl3 dissolves plastics!): <strong>DOPC</strong> 25 mg/mL (MW 786.11; 25 mg in 1.0 mL CHCl3), <strong>Cholesterol</strong> 10 mg/mL (MW 386.65; 10 mg in 1.0 mL CHCl3), <strong>DOGS-NTA-Ni</strong> 10 mg/mL (MW 1,056.5; 10 mg in 1.0 mL CHCl3). <em>(Alternative metal-chelating lipid used in <strong>Jones</strong> et al., 2017: 5–10 mol% <strong>Co-PoP</strong> [cobalt porphyrin-phospholipid] — protects against serum His-tag leaching better than DOGS-NTA-Ni!)</em> Optional adjuvant: 1 mol% synthetic MPLA (PHAD, MW ≈ 1,763 g/mol, 1 mg/mL in CHCl3)."
+        },
+        {
+          "name": "Unmodified CPS Hydration Solution (1.0 mg/mL in Sterile PBS)",
+          "recipe": "Dissolve <strong>1.0 mg</strong> lyophilized unmodified bacterial CPS (e.g., <em>S. pneumoniae</em> Glc-reducing-end ST3, ST4, ST14, or ST19F) in <strong>1.0 mL</strong> sterile endotoxin-low PBS pH 7.4 (zero chemical activation!). Rotate gently at RT until completely hydrated/clear."
+        },
+        {
+          "name": "6×His-CRM197 Surface Anchor Stock (5.0 mg/mL, EDTA-/Imidazole-Free!)",
+          "recipe": "Buffer-exchange purified recombinant 6×His-CRM197 (MW ≈ 59.4 kDa; or pneumococcal proteins PspA/GlpO) into PBS pH 7.4 <strong>strictly free of EDTA and imidazole</strong> (both block Ni-NTA/Co-PoP binding!). Verify low endotoxin (<0.1 EU/µg); aliquot at −80 °C."
+        },
+        {
+          "name": "Liposome Lysis Reagent for CPS Quantification (10% v/v Triton X-100)",
+          "recipe": "1.0 mL Triton X-100 in 9.0 mL ultrapure water (mix gently to avoid foam). Add 1:10 (final <strong>1% v/v</strong>) to a 50 µL liposome aliquot (37 °C, 15 min) before running anthrone or phenol-sulfuric acid assay to release encapsulated CPS!"
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 20 µmol DOPC:Chol:DOGS-NTA-Ni LEPS + 1.0 mg CPS + 0.50 mg 6×His-CRM197",
+        "summary": "1) <strong>Thin lipid film (20.0 µmol total = 14.67 mg, fume hood, glass syringes!):</strong> inside a 25 mL round-bottom flask, mix <strong>440 µL</strong> DOPC stock (25 mg/mL = 11.01 mg = <strong>14.0 µmol, 70 mol%</strong>), <strong>155 µL</strong> cholesterol stock (10 mg/mL = 1.55 mg = <strong>4.0 µmol, 20 mol%</strong>), <strong>211 µL</strong> DOGS-NTA-Ni stock (10 mg/mL = 2.11 mg = <strong>2.0 µmol, 10 mol%</strong>; <em>or swap for 5–10 mol% <strong>Co-PoP</strong></em>), and <strong>1.2 mL</strong> fresh CHCl3 (~2.0 mL total). <em>(Optional: add 350 µL of 1 mg/mL PHAD MPLA = 1 mol%.)</em> Rotary evaporate at 35–40 °C (15–30 min) to a smooth translucent film; dry under <strong>high vacuum overnight (12–16 h)</strong> to strip every trace of CHCl3. 2) <strong>Hydration with unmodified CPS:</strong> add <strong>1.0 mL</strong> of 1.0 mg/mL CPS in sterile PBS pH 7.4 (final lipid = 20 mM). Incubate at <strong>45 °C for 45 min</strong> with brief vortexing every 10 min. Run <strong>5 freeze–thaw cycles</strong> (2 min liquid N2 → 3 min 45 °C water bath) to maximize passive lumen encapsulation without degrading O-acetyl groups. 3) <strong>Extrusion (21 odd passes!):</strong> pre-warm mini-extruder with a <strong>200 nm polycarbonate membrane</strong> to 45 °C; pass suspension <strong>21 times</strong> (ending in the opposite syringe leaves unextruded clumps behind!). 4) <strong>Remove unencapsulated free CPS:</strong> dialyze inside a 300 kDa–1,000 kDa MWCO Float-A-Lyzer G2 against <strong>500 mL</strong> sterile PBS pH 7.4 (3 changes over 24 h at 4 °C; or load onto a Sepharose CL-4B SEC column and collect the milky liposome void peak, ~2 mL). 5) <strong>Surface protein display:</strong> add <strong>100 µL</strong> of 5.0 mg/mL <code>6×His-CRM197</code> (<strong>0.50 mg = 8.4 nmol</strong>; zero EDTA/imidazole!) to the CPS-loaded liposomes (~1.0 µmol outer-leaflet NTA-Ni sites = >100× excess sites!). Rotate gently at <strong>22 °C for 2 h</strong> (or 4 °C overnight). 6) <strong>Clear unbound protein:</strong> pass over Sepharose CL-4B SEC in PBS pH 7.4 (collect void-volume LEPS peak, verify size by DLS). Lyse a 50 µL aliquot with 1% Triton X-100 to measure encapsulated CPS (anthrone/phenol-sulfuric) and bound protein (BCA). <strong>Store at 4 °C</strong> (NEVER freeze extruded liposomes!).",
+        "inputs": [
+          "440 µL DOPC (25 mg/mL) + 155 µL cholesterol (10 mg/mL) + 211 µL DOGS-NTA-Ni (10 mg/mL) + 1.2 mL CHCl3 (20.0 µmol total, 70:20:10 mol%)",
+          "1.0 mL unmodified bacterial CPS (1.0 mg/mL in sterile PBS pH 7.4)",
+          "100 µL 6×His-CRM197 (5.0 mg/mL = 0.50 mg = 8.4 nmol; EDTA-/imidazole-free)"
+        ],
+        "expectedYield": "0.20–0.50 mg encapsulated CPS (20–50% encapsulation efficiency) + 0.35–0.45 mg bound CRM197 (70–90% protein capture); final PS:protein mass ratio ≈ <strong>0.4–1.4:1 (w/w)</strong>; vesicle diameter <strong>150–250 nm</strong> (PDI <0.2)."
+      },
+      "whatSuccessLooksLike": [
+        "Opalescent/slightly translucent bluish suspension with DLS diameter <strong>150–250 nm</strong> (PDI <0.2) and zero visible precipitate after 21 extrusion passes.",
+        "Sepharose CL-4B SEC shows complete co-elution of anthrone-positive CPS (revealed post-Triton X-100 lysis) and BCA-positive CRM197 inside the void liposome peak.",
+        "1H NMR of extracted CPS matches native reference CPS (100% preserved O-acetyl/pyruvate epitopes); mouse serum stability check verifies His-tagged protein retention under physiological histidine competition."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Very low CPS encapsulation (<10%) or clogged extrusion membrane",
+          "likelyCause": "Very viscous high-MW CPS (>1 MDa) resisting passive entrapment or 200 nm pore passage.",
+          "fix": "Warm extruder strictly to 45–50 °C, add 3–5 extra freeze–thaw cycles, slightly reduce CPS concentration to 0.5 mg/mL, or step down sequentially through 400 nm then 200 nm membranes."
+        },
+        {
+          "problem": "His-tagged CRM197 fails to bind liposomes",
+          "likelyCause": "Trace EDTA or imidazole left in the protein buffer, or depleted Ni2+ headgroups.",
+          "fix": "Buffer-exchange 6×His-CRM197 thoroughly into pure PBS pH 7.4 before mixing; verify DOGS-NTA-Ni stock freshness (or switch to <strong>Co-PoP</strong> lipids, which offer tighter serum-stable His-tag insertion!)."
+        },
+        {
+          "problem": "In vivo mouse response collapses to weak T-independent IgM",
+          "likelyCause": "Serum free histidine/divalent metals stripped 6×His-CRM197 off DOGS-NTA-Ni in vivo, breaking linked T-cell help.",
+          "fix": "Run an in vitro serum-shedding assay (20–50% mouse serum or 100 µM histidine); consider <strong>Co-PoP</strong> (stronger coordination) or a covalent maleimide-lipid–Cys-protein anchor."
+        }
+      ],
+      "safetyNotes": [
+        "Chloroform (CHCl3) is a suspected carcinogen and volatile CNS depressant — handle ONLY inside a certified chemical fume hood with glass pipettes/syringes; dry films completely under vacuum overnight so zero CHCl3 enters mice.",
+        "Liquid N2 poses cryogenic frostbite and asphyxiation hazards — wear cryo-gloves and safety glasses during freeze–thaw cycles. Monitor residual nickel leaching (DOGS-NTA-Ni) and check endotoxin/sterility before mouse injections."
+      ]
+    }
   },
   {
     "id": "ribosomal-incorporation-gce-fit",
@@ -1400,6 +1804,72 @@
       "Ribosome exit-tunnel and EF-Tu steric constraints strongly restrict internal (elongation-site) incorporation of bulky glycosyl amino acids compared to AUG initiation reprogramming",
       "Requires delicate chemical synthesis of activated glycosyl-dipeptide esters and specialized purified PURE/FIT translation extracts"
     ],
-    "caveats": "IMPORTANT HISTORICAL & SCIENTIFIC DISTINCTION: <strong>Zhiwen Zhang</strong>, <strong>Chi-Huey Wong</strong>, and <strong>Peter G. Schultz</strong> (2004, <em>Science</em>, doi:10.1126/science.1089509; PMID 14726590; isRetracted: true in OpenAlex and PubMed) claimed in vivo amber-suppression incorporation of β-GlcNAc-Ser into proteins in <em>Escherichia coli</em>, but that paper was formally retracted on November 27, 2009 (<em>Science</em> 326:1187, doi:10.1126/science.326.5957.1187-a; PMID 19965450) because the authors and independent researchers could not reproduce the findings. Its 170 OpenAlex citations include both pre-retraction papers and post-retraction cautionary citations and must NOT be cited as validated evidence for in vivo ribosomal glycoprotein synthesis. By contrast, modern cell-free flexizyme/FIT genetic code reprogramming (<strong>Hiroaki Suga</strong>, 2006/2017; <strong>Jason Johansen-Leete</strong> and <strong>Richard J. Payne</strong>, 2026) bypasses evolved in vivo synthetases entirely, charges initiator tRNA directly with chemically verified glycosyl-dipeptides (e.g., ClAc-L-Ser(α-L-Fuc)-L-Phe-CME for P-selectin inhibitors and β-D-GalNAc analogs for ASGPR agonists), and verifies incorporation via high-resolution MS and authentic chemical/functional controls. Even so, modern FIT ribosomal glycopeptide translation is strictly a discovery-scale platform for small sugars on peptides—not a replacement for chemical, chemoenzymatic, or PGCT conjugate vaccine production of polymeric bacterial polysaccharides."
+    "caveats": "IMPORTANT HISTORICAL & SCIENTIFIC DISTINCTION: <strong>Zhiwen Zhang</strong>, <strong>Chi-Huey Wong</strong>, and <strong>Peter G. Schultz</strong> (2004, <em>Science</em>, doi:10.1126/science.1089509; PMID 14726590; isRetracted: true in OpenAlex and PubMed) claimed in vivo amber-suppression incorporation of β-GlcNAc-Ser into proteins in <em>Escherichia coli</em>, but that paper was formally retracted on November 27, 2009 (<em>Science</em> 326:1187, doi:10.1126/science.326.5957.1187-a; PMID 19965450) because the authors and independent researchers could not reproduce the findings. Its 170 OpenAlex citations include both pre-retraction papers and post-retraction cautionary citations and must NOT be cited as validated evidence for in vivo ribosomal glycoprotein synthesis. By contrast, modern cell-free flexizyme/FIT genetic code reprogramming (<strong>Hiroaki Suga</strong>, 2006/2017; <strong>Jason Johansen-Leete</strong> and <strong>Richard J. Payne</strong>, 2026) bypasses evolved in vivo synthetases entirely, charges initiator tRNA directly with chemically verified glycosyl-dipeptides (e.g., ClAc-L-Ser(α-L-Fuc)-L-Phe-CME for P-selectin inhibitors and β-D-GalNAc analogs for ASGPR agonists), and verifies incorporation via high-resolution MS and authentic chemical/functional controls. Even so, modern FIT ribosomal glycopeptide translation is strictly a discovery-scale platform for small sugars on peptides—not a replacement for chemical, chemoenzymatic, or PGCT conjugate vaccine production of polymeric bacterial polysaccharides.",
+    "benchGuide": {
+      "feasibility": "synthetic-chem-specialist",
+      "feasibilityLabel": "Synthetic Chemistry Specialist",
+      "feasibilityNote": "WARNING: Do NOT attempt the RETRACTED 2004 <em>Science</em> in vivo amber-suppression protocol (retracted Nov 2009)! Modern validated ribosomal glycopeptide synthesis uses cell-free Flexizyme/FIT reprogramming — requiring synthetic activated glycosyl-dipeptide esters (DBE/CME), purified PURE/FIT extracts, and high-res MS/MS + authentic standards.",
+      "prerequisiteSkills": [
+        "Organic synthesis of activated glycosyl-dipeptide esters (CME for eFx / DBE for dFx flexizyme)",
+        "RNase-free in vitro transcription (flexizyme & tRNA^fMet_CAU) and high-Mg2+ ice-bath acylation",
+        "Reconstituted Met-free FIT translation, C18 ZipTip desalting, and LC-MS/MS verification against synthetic standards"
+      ],
+      "equipmentNeeded": [
+        "RNase-free workspace, 0 °C cold block / ice bath, and 37 °C incubator",
+        "Urea-PAGE / acidic PAGE apparatus (measuring tRNA acylation %) and benchtop microcentrifuge",
+        "High-resolution MALDI-TOF MS and LC-MS/MS (mandatory — intact MS alone misled historical studies!)",
+        "Organic synthesis fume hood (preparing DBE/CME glycosyl-dipeptide donors)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Flexizyme Acylation Reaction Buffer (5×, 1 mL, RNase-Free)",
+          "recipe": "250 mM HEPES-KOH <strong>pH 7.5</strong> (dFx/eFx) + 3.0 M MgCl2 (working 1×: 50 mM HEPES-KOH pH 7.5, <strong>600 mM MgCl2</strong>). Filter (0.22 µm), verify RNase-free, store at 4 °C (3 months)."
+        },
+        {
+          "name": "Activated Glycosyl-Dipeptide Donor Stock (25 mM in Dry DMSO)",
+          "recipe": "Dissolve HPLC-/NMR-verified <code>ClAc-L-Ser(α-L-Fuc)-L-Phe-CME</code> (or <code>β-D-GalNAc</code> / <code>O-GlcNAc</code> dipeptide ester — <strong>dipeptides</strong> dramatically outperform bulky monosaccharide amino acids for ribosome initiation!) in anhydrous DMSO to 25 mM. Aliquot 2 µL, store at <strong>−80 °C</strong> (hydrolyzes rapidly in moisture!)."
+        },
+        {
+          "name": "Acidic tRNA Precipitation & Resuspension Buffers",
+          "recipe": "0.3 M sodium acetate <strong>pH 5.2</strong> (keeps acyl-ester stable during EtOH precipitation!) and 70% EtOH (with 0.1 M NaOAc pH 5.2) chilled at −20 °C. Resuspend dry charged tRNA pellets gently in <strong>1 mM NaOAc pH 5.2</strong> right before translation."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 50 µL Cell-Free Flexizyme/FIT Initiation-Codon Screening (NOT the Retracted 2004 In Vivo Protocol)",
+        "summary": "IMPORTANT: <strong>Zhiwen Zhang</strong>, <strong>Chi-Huey Wong</strong>, and <strong>Peter G. Schultz</strong> (2004, <em>Science</em>) was formally <strong>retracted in November 2009</strong> for non-reproducibility — use modern <strong>cell-free Flexizyme/FIT AUG initiation reprogramming</strong> (<strong>Hiroaki Suga</strong>, 2006/2017; <strong>Jason Johansen-Leete</strong> & <strong>Richard J. Payne</strong>, 2026) strictly at analytical discovery scale: 1) <strong>Anneal flexizyme + initiator tRNA (total 10 µL scaled to feed 50 µL translation):</strong> mix 5 µL RNase-free water, 1 µL 0.5 M HEPES-KOH pH 7.5, 250 pmol <strong>tRNA^fMet_CAU</strong> (minus fMet; 25 µM final), and 250 pmol <strong>eFx</strong> (for CME ester; or dFx for DBE; 25 µM final). Heat 95 °C, 2 min → cool RT 5 min; add 2 µL 3 M MgCl2 (600 mM final), incubate RT 5 min, then chill on ice 2 min. 2) <strong>Acylation (0 °C, 6 h):</strong> add <strong>2.0 µL</strong> of 25 mM activated glycosyl-dipeptide ester in dry DMSO (<strong>5 mM final, 20% DMSO</strong>). Leave strictly <strong>on ice (0 °C)</strong> for 6 h (optimize 2–12 h; verify <strong>≥20–60% acylation</strong> by acidic urea-PAGE on a 1 µL aliquot!). 3) <strong>Isolate charged tRNA:</strong> add 40 µL cold 0.3 M NaOAc pH 5.2 + 100 µL cold 100% EtOH; spin 15,000 × g, 15 min, 4 °C. Wash pellet 2× with cold 70% EtOH (0.1 M NaOAc pH 5.2), brief air-dry (do NOT over-dry!), dissolve in <strong>5 µL of 1 mM NaOAc pH 5.2</strong> on ice (gives ~25–50 µM charged initiator tRNA depending on yield). 4) <strong>Met-free FIT translation (50 µL):</strong> assemble commercial/reconstituted <strong>methionine-free</strong> PURE/FIT mix (lacking Met and MetRS/fMet donor to prevent competing wild-type initiation!), add <strong>1.2 µM mRNA template</strong> (<code>AUG</code>…<code>Cys</code> for spontaneous chloroacetamide macrocyclization) and the freshly dissolved <strong>glycosyl-dipeptidyl-tRNA^fMet_CAU</strong> (25–50 µM final). Incubate <strong>37 °C, 30–60 min</strong>. 5) <strong>Strict MS/MS validation (lesson of the 2004 retraction!):</strong> desalt 10 µL via C18 ZipTip; acquire high-resolution MALDI-TOF MS AND LC-MS/MS alongside (i) <strong>minus-tRNA control</strong>, (ii) <strong>unmodified initiator control</strong>, and (iii) an <strong>authentic SPPS-synthesized glycopeptide standard</strong> verifying identical retention time and fragmentation!",
+        "inputs": [
+          "250 pmol tRNA^fMet_CAU + 250 pmol eFx/dFx flexizyme + 2.0 µL of 25 mM activated glycosyl-dipeptide ester (5 mM, 20% DMSO, 0 °C)",
+          "50 µL reconstituted <strong>methionine-free</strong> FIT / PURE cell-free translation extract",
+          "1.2 µM synthetic mRNA template (reprogrammed initiating <code>AUG</code> + downstream <code>Cys</code> for macrocyclization)"
+        ],
+        "expectedYield": "Picomole–nanomole (<strong>~10–500 pmol</strong> per 50 µL reaction) cyclic glycopeptide — strictly analytical / mRNA display (RaPID) discovery scale, <strong>NOT</strong> gram-scale protein or bacterial CPS vaccine manufacturing."
+      },
+      "whatSuccessLooksLike": [
+        "Acidic urea-PAGE shows a clear retarded aminoacyl-tRNA band (≥20–60% acylation efficiency) relative to uncharged tRNA^fMet_CAU.",
+        "High-resolution MALDI-TOF MS displays the exact intact mass of the glycosyl-dipeptide-initiated cyclic peptide with zero competing fMet-initiated byproduct and zero deglycosylation.",
+        "LC-MS/MS fragmentation AND co-elution against a chemically synthesized SPPS authentic standard confirm identical site, linkage, and independent reproducibility (preventing false-positive artifacts)."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Zero acylated tRNA band on acidic urea-PAGE",
+          "likelyCause": "Activated ester hydrolyzed during storage, mismatched flexizyme/leaving group (eFx pairs with CME; dFx pairs with DBE), or RNase contamination.",
+          "fix": "Confirm intact ester by NMR/LC-MS before use, match eFx↔CME or dFx↔DBE strictly, and work RNase-free strictly on ice (0 °C)."
+        },
+        {
+          "problem": "Strong unmodified peptide peak matching fMet-initiated product",
+          "likelyCause": "Residual methionine/MetRS contamination in the FIT extract or rapid hydrolysis of charged tRNA^fMet_CAU.",
+          "fix": "Verify minus-tRNA control produces zero peptide, use purified reconstituted Met-free FIT/PURE components, keep resuspended charged tRNA strictly at pH 5.2 on ice until the instant of addition."
+        },
+        {
+          "problem": "Attempting internal (elongation-site) insertion of bulky oligosaccharides fails",
+          "likelyCause": "EF-Tu and ribosome exit-tunnel sterics sharply reject bulky glycans during elongation (unlike initiation).",
+          "fix": "Keep glycosyl-dipeptide incorporation at the initiating <code>AUG</code> codon, or switch to post-translational Cys→dehydroalanine + thiol-sugar addition (<strong>Jongkees</strong> et al., 2017)."
+        }
+      ],
+      "safetyNotes": [
+        "Activated benzyl esters, chloroacetyl handles, and organic solvents (DMSO, CH2Cl2, TFA) are irritants/alkylating agents — handle inside a certified chemical fume hood wearing gloves and eye protection.",
+        "CRITICAL SCIENTIFIC INTEGRITY NOTE: Never cite or follow <strong>Zhang</strong>, <strong>Wong</strong> & <strong>Schultz</strong> (2004, <em>Science</em>, retracted Nov 2009) as a validated in vivo glycoprotein synthesis method; require authentic chemical standards and MS/MS proof on every hit."
+      ]
+    }
   }
 ]

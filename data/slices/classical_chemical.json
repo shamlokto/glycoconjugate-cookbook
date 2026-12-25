@@ -185,7 +185,94 @@
       "NaBH3CN introduces toxic cyanide waste requiring validated removal assays for human vaccines.",
       "CRM197 lysine modification can alter T-cell epitopes or cause aggregation if over-substituted."
     ],
-    "caveats": "For <em>Streptococcus pneumoniae</em> serotypes with glucose at the reducing end or internal 1,2-/1,4-linked hexoses, over-oxidation with NaIO4 must be strictly avoided because cleavage of cyclic diols destroys conformational B-cell epitopes. Note also that serotype 5 (which contains a ketone/sugar sensitive to borohydride) and O-acetylated serotypes (e.g., 9V, 11A, 15B, 18C, or <em>Neisseria meningitidis</em> MenA/C) require careful optimization of pH during NaBH4 capping and alternative borane reductants (e.g., 2-picoline borane) where cyanide-free workflows are preferred."
+    "caveats": "For <em>Streptococcus pneumoniae</em> serotypes with glucose at the reducing end or internal 1,2-/1,4-linked hexoses, over-oxidation with NaIO4 must be strictly avoided because cleavage of cyclic diols destroys conformational B-cell epitopes. Note also that serotype 5 (which contains a ketone/sugar sensitive to borohydride) and O-acetylated serotypes (e.g., 9V, 11A, 15B, 18C, or <em>Neisseria meningitidis</em> MenA/C) require careful optimization of pH during NaBH4 capping and alternative borane reductants (e.g., 2-picoline borane) where cyanide-free workflows are preferred.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Runs comfortably in a standard microbiology or immunology lab with a chemical fume hood (for NaBH₃CN/NaBH₄), dialysis cassettes or spin concentrators, and a pH meter.",
+      "prerequisiteSkills": [
+        "Accurate small-mass weighing, micropipetting, and pH checking with narrow-range strips or a micro electrode",
+        "Buffer exchange via dialysis cassettes or centrifugal ultrafiltration (Amicon Ultra)",
+        "Basic SDS-PAGE, BCA/Lowry protein assay, and colorimetric carbohydrate assay (anthrone or phenol-sulfuric acid)"
+      ],
+      "equipmentNeeded": [
+        "Certified chemical fume hood (mandatory for weighing and dispensing NaBH₃CN and NaBH₄)",
+        "Calibrated pH meter (or pH 5.0–9.0 narrow-range strips) and analytical balance (0.1 mg readability)",
+        "Benchtop refrigerated centrifuge (4 °C) with swing-bucket rotor for Amicon Ultra-4 concentrators (or magnetic stirrer + cold room for dialysis)",
+        "End-over-end rotator or nutator inside a 37 °C incubator",
+        "Plate reader/spectrophotometer (for BCA and anthrone assays) and FPLC/SEC column (Superdex 200 or Sephacryl S-400 HR) for polishing"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Oxidation Buffer (100 mM sodium acetate, pH 5.5)",
+          "recipe": "Dissolve 0.820 g anhydrous sodium acetate (or 1.361 g trihydrate) in 80 mL ultrapure water, adjust pH to 5.5 with glacial acetic acid, bring to 100 mL, and 0.22 µm sterile-filter. Store at 4 °C for up to 3 months."
+        },
+        {
+          "name": "Coupling Buffer (100 mM sodium phosphate, pH 7.2; amine-free)",
+          "recipe": "Dissolve 1.93 g Na₂HPO₄·7H₂O and 0.39 g NaH₂PO₄·H₂O in 80 mL ultrapure water, verify pH 7.2 (adjust with NaOH/H₃PO₄), bring to 100 mL, and 0.22 µm filter. Store at 4 °C (strictly NO Tris, glycine, or ammonium salts)."
+        },
+        {
+          "name": "NaIO₄ Stock (10 mM, fresh)",
+          "recipe": "Weigh 2.14 mg sodium metaperiodate into a 2 mL amber microcentrifuge tube (or foil-wrapped tube) and dissolve in 1.00 mL ultrapure water immediately before use. Protect from light; discard leftover stock after the run."
+        },
+        {
+          "name": "Ethylene Glycol Quench (1.0 M)",
+          "recipe": "Mix 55.8 µL neat ethylene glycol (MW 62.07, d = 1.113 g/mL) with 944 µL ultrapure water. Prepare fresh or store at RT in a tightly capped tube for 1 month."
+        },
+        {
+          "name": "NaBH₃CN Stock (20 mg/mL in pH 7.2 phosphate, fresh)",
+          "recipe": "Inside a fume hood, weigh 10.0 mg NaBH₃CN into a 1.5 mL tube and dissolve gently in 500 µL 100 mM sodium phosphate, pH 7.2 (check pH stays 7.0–7.4). Use immediately; optionally substitute lower-toxicity 2-picoline borane if cyanide-free handling is preferred."
+        },
+        {
+          "name": "NaBH₄ Capping Stock (10 mg/mL in 1 mM NaOH, fresh & cold)",
+          "recipe": "Inside a fume hood, dissolve 1.0 mg NaBH₄ in 100 µL ice-cold 1 mM NaOH immediately before capping (bubbles slowly as H₂ forms; never cap tightly). Discard remainder after quenching."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5 mg CPS + 5 mg CRM197 (Direct Pipettable Scale)",
+        "summary": "Assumes a representative capsular polysaccharide (CPS) repeat unit (RU) MW of 700 Da (substitute your serotype's exact RU MW, e.g., ~689 Da for <em>Streptococcus pneumoniae</em> serotype 14, ~614 Da for 19F). (1) In a foil-wrapped 2 mL screw-cap tube, dissolve 5.0 mg CPS (7.14 µmol RU) in 1.00 mL 100 mM sodium acetate, pH 5.5 (5.0 mg/mL). Add 107 µL freshly prepared 10 mM NaIO₄ (1.07 µmol, 0.229 mg = 0.15 eq/RU; total vol 1.11 mL). Check pH ≈ 5.5 and incubate 60 min at 4 °C in the dark. (2) Quench with 10.7 µL of 1.0 M ethylene glycol (10.7 µmol, 10× excess over NaIO₄) for 30 min at RT. Dialyze in a 3.5–10 kDa MWCO cassette against 3 × 1 L cold 100 mM sodium phosphate, pH 7.2 (≥4 h each, 4 °C; or 6 × 3.5 mL washes in a 10 kDa Amicon Ultra-4 at 4,000 × g, 4 °C). Quantify recovered oxidized CPS (typically 4.0–4.5 mg in ~0.8–1.0 mL). (3) In a 2 mL screw-cap tube, combine 4.0 mg oxidized CPS in 800 µL 100 mM sodium phosphate, pH 7.2 with 5.0 mg CRM197 (85.6 nmol; 500 µL of 10 mg/mL stock in the same buffer). In the fume hood, add 300 µL freshly prepared 20 mg/mL NaBH₃CN (6.0 mg, 95.5 µmol = 1.5 mg per mg CPS). Total volume = 1.60 mL (CRM197 = 3.1 mg/mL, CPS = 2.5 mg/mL, 0.8:1 PS:protein mass ratio). Verify pH 7.0–7.4 on a strip; rotate gently at 37 °C for 48–72 h (pull 15 µL aliquots at 0, 24, 48 h for SDS-PAGE/SEC). (4) Chill on ice in the fume hood and cautiously add 4.1 µL cold 10 mg/mL NaBH₄ (41 µg, 1.08 µmol ≈ 1.0 eq vs. initial NaIO₄). Leave loosely vented for 10 min (H₂ gas release), verify pH ≤ 8.5 (adjust with cold 0.1 M NaH₂PO₄ if needed), and hold 90 min at 4 °C. (5) Buffer-exchange in a 30 kDa MWCO Amicon Ultra-4 (6 × 3.5 mL cold PBS, pH 7.2) or dialyze against 3 × 2 L cold PBS (30 kDa MWCO, 24 h) to deplete residual cyanide and borate. Polish on Superdex 200 Increase 10/300 GL (or Sephacryl S-400 HR) in PBS, pool the high-MW conjugate peak, 0.22 µm PVDF sterile-filter, and store at 2–8 °C.",
+        "inputs": [
+          "5.0 mg purified CPS (assumed RU MW 700 Da → 7.14 µmol RU) in 1.00 mL 100 mM NaOAc, pH 5.5",
+          "107 µL of 10 mM NaIO₄ (1.07 µmol = 0.15 eq/RU), quenched with 10.7 µL of 1.0 M ethylene glycol",
+          "4.0 mg recovered oxidized CPS (800 µL) + 5.0 mg CRM197 (85.6 nmol; 500 µL of 10 mg/mL) in 100 mM sodium phosphate, pH 7.2",
+          "300 µL of 20 mg/mL NaBH₃CN (6.0 mg, 95.5 µmol) → 1.60 mL reaction; capped with 4.1 µL of 10 mg/mL NaBH₄ (1.08 µmol)"
+        ],
+        "expectedYield": "Typically 2.5–4.0 mg total conjugate protein recovered (50–80% protein yield after SEC polishing) with a PS:protein mass ratio of 0.5:1 to 1.2:1 and <15–20% free saccharide."
+      },
+      "whatSuccessLooksLike": [
+        "Clear, colorless solution throughout oxidation and coupling with no visible haze, flaking, or precipitation (if cloudy, over-crosslinking or aggregation has begun).",
+        "SDS-PAGE (4–12% Bis-Tris, Coomassie): the sharp ~58 kDa CRM197 monomer band largely disappears and shifts into a high-MW smear (>150 kDa to stacking/well interface), absent in the minus-NaBH₃CN control.",
+        "Analytical SEC-HPLC (A280): >80% of CRM197 signal shifts earlier into the void/high-MW conjugate region with minimal remaining monomeric CRM197 peak.",
+        "Purpald assay (post-step 2) confirms generated aldehydes before coupling, and post-purification dot-blot/ELISA with serotype-specific mAb confirms intact protective CPS epitopes."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "No shift in CRM197 band on SDS-PAGE after 72 h",
+          "likelyCause": "Tris/glycine/ammonium trace left in CPS or protein buffer quenching aldehydes, expired NaIO₄, or too-low degree of oxidation (<2%).",
+          "fix": "Confirm both CPS and CRM197 are in amine-free sodium phosphate buffer, remake fresh NaIO₄ in the dark, and verify aldehyde generation with Purpald assay before repeating with 0.25 eq NaIO₄/RU."
+        },
+        {
+          "problem": "White precipitate or gel during 37 °C coupling",
+          "likelyCause": "Over-oxidation (>25–30% RU) causing excessive multi-point lattice crosslinking, or protein concentration too high.",
+          "fix": "Lower NaIO₄ to 0.05–0.10 eq/RU, halve incubation time (or oxidize at 4 °C), and dilute total reaction concentration to 1.5–2.0 mg/mL protein and CPS."
+        },
+        {
+          "problem": "Loss of mAb binding or O-acetyl NMR signal after conjugation",
+          "likelyCause": "Periodate cleaved a critical cyclic diol epitope, or pH rose above 8.5 during NaBH₄ capping causing O-acetyl saponification.",
+          "fix": "Run a NaIO₄ titration series (0.02, 0.05, 0.10, 0.20 eq/RU) screened by mAb inhibition ELISA; keep NaBH₄ strictly cold and buffered at pH ≤ 8.5 (or switch to CDAP)."
+        },
+        {
+          "problem": "Weak/broad foaming during NaBH₄ capping",
+          "likelyCause": "Rapid H₂ evolution from excess NaBH₄ reacting with acidic buffer pockets.",
+          "fix": "Chill mixture to 0–4 °C, add NaBH₄ in two smaller aliquots with gentle swirling, and keep the tube loosely vented inside the fume hood for 15 min."
+        }
+      ],
+      "safetyNotes": [
+        "NaBH₃CN releases toxic HCN gas on contact with strong acid — weigh and handle exclusively in a certified fume hood, keep reaction pH ≥ 7.0, and collect aqueous cyanide-containing filtrates/washes separately for hazardous waste (never acidify or mix with bleach unless following an approved alkaline hypochlorite quench protocol).",
+        "NaBH₄ evolves flammable H₂ gas on contact with water or acid — keep away from sparks, store desiccated, and never tightly cap tubes during active quenching.",
+        "For mouse immunogenicity studies, use endotoxin-free water/buffers, pyrogen-free glassware or new sterile plastics, and verify final sterile-filtered conjugate endotoxin (<0.5 EU/µg protein or per institutional IACUC/mouse-dose threshold) by LAL assay."
+      ]
+    }
   },
   {
     "id": "cdap-cyanylation",
@@ -401,7 +488,90 @@
       "Brief pH 9.0-9.5 pulse is sensitive to mixing time, scale-up heat/pH gradients, and competes with rapid CDAP hydrolysis.",
       "DMAP byproduct interferes with A280 readings if incompletely cleared, and some serotypes (e.g., heavily sterically hindered or acidic CPS) show variable efficiency."
     ],
-    "caveats": "Because CDAP reacts with hydroxyls rather than the reducing end, it is broadly compatible with <em>Streptococcus pneumoniae</em> CPS containing glucose at the reducing end. However, activation efficiency varies strongly by serotype — neutral, sterically crowded, or phosphodiester-rich CPS may require elevated CDAP:PS ratios, risking crosslinking or partial de-O-acetylation during the pH 9.0-9.5 pulse. Using an automated pH-stat or cooled activation vessel (0-4 °C) significantly improves lot-to-lot consistency and O-acetyl preservation."
+    "caveats": "Because CDAP reacts with hydroxyls rather than the reducing end, it is broadly compatible with <em>Streptococcus pneumoniae</em> CPS containing glucose at the reducing end. However, activation efficiency varies strongly by serotype — neutral, sterically crowded, or phosphodiester-rich CPS may require elevated CDAP:PS ratios, risking crosslinking or partial de-O-acetylation during the pH 9.0-9.5 pulse. Using an automated pH-stat or cooled activation vessel (0-4 °C) significantly improves lot-to-lot consistency and O-acetyl preservation.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Fastest and safest classical vaccine method for a standard microbiology lab — no toxic CNBr or NaBH₃CN, requiring only a responsive micro pH probe, stir plate, and fume hood for small-volume acetonitrile/TEA.",
+      "prerequisiteSkills": [
+        "Rapid, calm pH monitoring and dropwise titration on a stirring 1 mL vessel using a timer",
+        "Buffer exchange with Amicon Ultra centrifugal filters or desalting columns",
+        "UV-Vis A280 monitoring of permeate (to verify DMAP clearance), SDS-PAGE, and anthrone/BCA assays"
+      ],
+      "equipmentNeeded": [
+        "Calibrated rapid-response micro pH electrode and meter (must read accurately in ~0.5–1.0 mL)",
+        "Mini magnetic stir plate and micro Teflon stir bar (2 × 5 mm or 3 × 8 mm)",
+        "5 mL flat-bottom glass vial (clear glass for visibility) and stopwatch/digital timer",
+        "Fume hood (for preparing CDAP in acetonitrile and diluting TEA), refrigerated centrifuge (4 °C), and 0.22 µm PVDF syringe filters",
+        "UV-Vis spectrophotometer/NanoDrop and Superdex 200 or Sephacryl S-400 HR SEC column"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "CDAP Stock (100 mg/mL in anhydrous acetonitrile, fresh)",
+          "recipe": "Equilibrate desiccated CDAP bottle (-20 °C) to RT before opening to prevent moisture hydrolysis. In a fume hood, weigh 10.0 mg CDAP into a dry glass vial and dissolve in 100 µL anhydrous acetonitrile (426 mM). Keep tightly capped and use within 1–2 h."
+        },
+        {
+          "name": "Activation Base (0.2 M triethylamine, TEA)",
+          "recipe": "In a fume hood, add 279 µL neat TEA (MW 101.19, d = 0.726 g/mL) to 9.72 mL ultrapure water and vortex well. Store tightly capped at 4 °C for up to 1 month (discard if phase-separated or pH drifts)."
+        },
+        {
+          "name": "Coupling Buffer (0.2 M HEPES, pH 8.5; amine-free)",
+          "recipe": "Dissolve 4.77 g HEPES free acid in 80 mL ultrapure water, adjust pH to 8.5 with 1 M NaOH, bring to 100 mL, and 0.22 µm filter. Store at 4 °C (never substitute Tris, glycine, or ammonium bicarbonate)."
+        },
+        {
+          "name": "Quench Solution (0.5 M ethanolamine, pH 8.2)",
+          "recipe": "Mix 302 µL neat ethanolamine (MW 61.08, d = 1.012 g/mL) into 7 mL ultrapure water, carefully adjust pH to 8.2 with 1 M HCl (exothermic), bring to 10.0 mL, and 0.22 µm filter. Store at 4 °C for up to 3 months."
+        },
+        {
+          "name": "Saline CPS Solvent (0.15 M NaCl, amine-free)",
+          "recipe": "Dissolve 0.877 g NaCl in 100 mL endotoxin-free ultrapure water and 0.22 µm sterile-filter. Store at RT."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5 mg CPS + 5 mg CRM197 (Direct Pipettable Scale)",
+        "summary": "Pre-warm/calibrate your micro pH probe and run a 1-minute dry-run on 500 µL plain 0.15 M NaCl + 50 µL MeCN to learn how many µL of 0.2 M TEA jump the pH straight to 9.2 without overshooting. (1) Dissolve 5.0 mg amine-free CPS in 500 µL 0.15 M NaCl (10 mg/mL) in a 5 mL glass vial with a micro stir bar; immerse the micro pH electrode. At RT (or 4 °C on an ice-water bath for O-acetyl-sensitive CPS), add 50 µL freshly prepared 100 mg/mL CDAP in MeCN (5.0 mg CDAP, 21.3 µmol = 1.0 mg CDAP/mg CPS; total vol 550 µL, 9.1% MeCN). Stir rapidly for exactly 30 s. (2) Start stopwatch at t = 0 s. Immediately add 0.2 M TEA dropwise (~25–60 µL total; use your blank-run estimate first) to hit pH 9.0–9.5 within 15 s. Hold strictly at pH 9.0–9.5 for 2.0 min total (add 2–5 µL TEA drops only as needed as pH drifts downward from CDAP hydrolysis). (3) At t = 2.0 min, promptly add 5.0 mg CRM197 (85.6 nmol) in 500 µL of 0.2 M HEPES, pH 8.5 (10 mg/mL stock; 1:1 mass ratio). Check final pH immediately: target 8.0–8.5 (or 7.5–8.0 for O-acetylated CPS); tweak gently with 0.1 M NaOH or 0.1 M HCl if outside range. Final volume ≈ 1.10 mL (CRM197 ≈ 4.5 mg/mL, CPS ≈ 4.5 mg/mL). Stir gently at RT for 3 h (or overnight at 4 °C). (4) Quench unreacted cyanate esters by adding 275 µL of 0.5 M ethanolamine, pH 8.2 (final ~0.10 M; total vol ≈ 1.38 mL) and mix 1 h at RT. (5) Transfer to a 30 kDa MWCO Amicon Ultra-4 and perform 8 × 3.5 mL washes with cold PBS, pH 7.2 (4,000 × g, 4 °C). Measure permeate A280 after wash 6 and 8 — keep washing until A280 < 0.01 (DMAP absorbs intensely near 280 nm!). Polish on Superdex 200 Increase 10/300 GL (or Sephacryl S-400 HR) in PBS, pool high-MW conjugate, 0.22 µm PVDF sterile-filter, and store at 2–8 °C.",
+        "inputs": [
+          "5.0 mg amine-free CPS in 500 µL 0.15 M NaCl (10 mg/mL), 5 mL glass vial with micro stir bar",
+          "50 µL of 100 mg/mL CDAP in anhydrous MeCN (5.0 mg, 21.3 µmol = 1.0 mg/mg CPS); ~25–60 µL 0.2 M TEA for 2.0 min pH 9.0–9.5 pulse",
+          "5.0 mg CRM197 (85.6 nmol) in 500 µL 0.2 M HEPES, pH 8.5 (1:1 mass ratio; final pH 8.0–8.5)",
+          "275 µL of 0.5 M ethanolamine, pH 8.2 quench (0.10 M final) → 8 × 3.5 mL PBS UF washes until permeate A280 < 0.01"
+        ],
+        "expectedYield": "Typically 2.5–4.0 mg conjugate protein (50–80% yield after SEC) with PS:protein mass ratio 0.6:1 to 1.4:1 and <10–20% free CPS."
+      },
+      "whatSuccessLooksLike": [
+        "Solution stays optically clear (slight opalescence can appear with very high-MW CPS, but no flaky precipitate); pH stays locked between 9.0–9.5 during the 2 min activation pulse.",
+        "UF permeate A280 drops cleanly to <0.01 before BCA/A280 protein quantification (proves DMAP is cleared so protein readings are not inflated).",
+        "SDS-PAGE (4–12% Bis-Tris) shows robust depletion of ~58 kDa CRM197 into a high-MW smear (>150 kDa), absent in a pre-quenched CDAP control.",
+        "SEC-HPLC reveals a clear high-MW shift (>80% CRM197 incorporated) and intact serotype-specific mAb binding by ELISA."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Very low conjugation yield (mostly free CRM197 left on gel/SEC)",
+          "likelyCause": "Wet/hydrolyzed CDAP reagent, activation pulse held too long (>3–4 min), or trace Tris/ammonium in CPS/protein buffer.",
+          "fix": "Buy fresh desiccated CDAP (store at -20 °C over Drierite), strictly time the pH 9.0–9.5 pulse to 90–150 s, pre-test TEA volume on a blank, and re-dialyze CPS/protein into amine-free saline/HEPES."
+        },
+        {
+          "problem": "Artificially high protein reading by A280 (weirdly low PS:protein ratio)",
+          "likelyCause": "Residual 4-dimethylaminopyridine (DMAP) byproduct absorbing strongly near 280 nm.",
+          "fix": "Perform 2–4 extra UF/DF washes until permeate A280 < 0.01, and quantify final protein by BCA or Lowry rather than A280 alone."
+        },
+        {
+          "problem": "Precipitation or gelation right after adding CRM197",
+          "likelyCause": "Excessive CDAP:CPS ratio (>1.5 mg/mg) causing rapid multi-point crosslinking of high-MW CPS.",
+          "fix": "Drop CDAP to 0.5–0.75 mg/mg CPS, chill activation to 0–4 °C, and dilute CPS to 5 mg/mL prior to activation."
+        },
+        {
+          "problem": "Partial loss of O-acetyl groups on sensitive serotypes",
+          "likelyCause": "pH overshot above 9.5 or prolonged coupling at pH 9.0 at RT.",
+          "fix": "Run the activation pulse on ice (0–4 °C) with strict pH ≤ 9.3 for 90 s, and immediately drop coupling pH to 7.5–8.0 at 4 °C overnight."
+        }
+      ],
+      "safetyNotes": [
+        "Handle anhydrous acetonitrile and neat TEA inside a certified fume hood (flammable, irritating vapor; use nitrile gloves and splash goggles). Dispose of acetonitrile/DMAP-containing organic wastes in appropriate solvent waste streams.",
+        "CDAP is moisture-sensitive and an irritant — avoid inhaling powder, keep tightly sealed with desiccant at -20 °C, and rinse contaminated vials with dilute ethanolamine/water.",
+        "Use endotoxin-free saline, HEPES, and PBS, plus new sterile plastics for mouse vaccine prep; confirm final endotoxin by LAL assay prior to animal dosing."
+      ]
+    }
   },
   {
     "id": "cnbr-adh",
@@ -587,7 +757,79 @@
       "Generates unstable isourea intermediates alongside cyclic imidocarbonates, with potential slow ligand leaching.",
       "Risk of protein self-crosslinking during the subsequent EDAC coupling step."
     ],
-    "caveats": "Although CNBr technically modifies hydroxyls rather than requiring a specific reducing end, the pH 10.5-11.0 activation step makes it unsuitable for O-acetyl-dependent vaccines and risky for <em>Streptococcus pneumoniae</em> or <em>Haemophilus influenzae</em> CPS prone to base-catalyzed depolymerization or reducing-end peeling. For new preclinical and GMP programs, CDAP cyanylation accomplishes essentially the same cyanate-ester activation under far milder, safer conditions."
+    "caveats": "Although CNBr technically modifies hydroxyls rather than requiring a specific reducing end, the pH 10.5-11.0 activation step makes it unsuitable for O-acetyl-dependent vaccines and risky for <em>Streptococcus pneumoniae</em> or <em>Haemophilus influenzae</em> CPS prone to base-catalyzed depolymerization or reducing-end peeling. For new preclinical and GMP programs, CDAP cyanylation accomplishes essentially the same cyanate-ester activation under far milder, safer conditions.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Mechanically straightforward but requires strict hazardous-chemical infrastructure (certified fume hood, dedicated cyanide waste handling, alkaline bleach quench bath, and automated pH-stat) typically found in a chemistry or biochemistry core — prefer CDAP for routine bench work.",
+      "prerequisiteSkills": [
+        "Certified training in handling volatile, acutely toxic cyanogen halides (CNBr) and cyanide-waste neutralization",
+        "Rapid pH-stat maintenance at extreme alkaline pH (10.5–11.0) on ice",
+        "TNBS colorimetric hydrazide assay and two-stage UF/DF plus SEC purification"
+      ],
+      "equipmentNeeded": [
+        "Certified, alarm-verified chemical fume hood dedicated to volatile toxins (with alkaline hypochlorite/NaOH quench bath inside)",
+        "Automated pH-stat or rapid-response alkaline-tolerant micro pH electrode with temperature compensation",
+        "Ice-water jacketed reaction vessel, magnetic stir plate, and dedicated CNBr waste containers",
+        "TNBS assay spectrophotometer (335/420 nm), refrigerated centrifuge/UF-DF setup, and preparative SEC (Sephacryl S-400 HR / Superdex 200)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "CNBr Stock (50 mg/mL in anhydrous acetonitrile, fume hood only)",
+          "recipe": "Strictly inside a certified fume hood over an alkaline bleach quench tray, dissolve 50 mg crystalline CNBr in 1.00 mL anhydrous acetonitrile (472 mM) in a sealed vial. Prepare fresh immediately before use; keep sealed and chilled."
+        },
+        {
+          "name": "Alkaline Bleach Quench Bath (10% household bleach + 1 M NaOH)",
+          "recipe": "Inside the fume hood before opening CNBr, mix 100 mL commercial sodium hypochlorite (5–6% NaOCl) with 400 mL water and dissolve 20 g NaOH. Immerse all CNBr-contaminated tips, spatulas, and vials overnight to oxidize cyanide to cyanate."
+        },
+        {
+          "name": "ADH Spacer Solution (0.5 M in water/NaHCO₃, pH 8.5)",
+          "recipe": "Dissolve 0.871 g adipic acid dihydrazide (MW 174.20) in 8 mL ultrapure water (warm gently to 37 °C if slow to dissolve), adjust pH to 8.5 with 1 M NaOH/HCl, bring to 10.0 mL. Store at RT/4 °C (re-warm briefly if crystals appear)."
+        },
+        {
+          "name": "pH Adjustment Solutions (0.5 M NaOH and 0.5 M HCl)",
+          "recipe": "Prepare fresh carbonate-free 0.5 M NaOH (2.0 g NaOH in 100 mL water) and 0.5 M HCl (4.1 mL conc. HCl diluted cautiously into 95.9 mL water) for fast pH-stat control."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 10 mg CPS + 10 mg TT (Legacy CNBr + ADH Core Scale)",
+        "summary": "Conduct Steps 1–2 entirely inside a certified fume hood with an active alkaline bleach quench bath beside the vessel. (1) Chill 10.0 mg CPS in 1.50 mL 0.15 M NaCl (6.7 mg/mL) in an ice-water bath (0–4 °C) with stirring. Add 100 µL of 50 mg/mL CNBr in MeCN (5.0 mg CNBr, 47.2 µmol = 0.5 mg/mg CPS). Immediately titrate pH to 10.5–11.0 with cold 0.5 M NaOH and hold strictly at 10.5–11.0 (never >11.2) for 8 min using a rapid-response pH-stat. (2) Immediately drop pH to 8.5 with cold 0.5 M HCl and add 1.00 mL of 0.5 M ADH, pH 8.5 (87.1 mg, 500 µmol ≈ 10.6× molar eq over CNBr to suppress CPS–CPS crosslinking). Stir gently overnight (14–16 h) at 4 °C. (3) Dialyze/UF-DF (3–10 kDa MWCO) exhaustively against 3 × 2 L 0.15 M NaCl then 1 × 2 L water at 4 °C until permeate tests negative by TNBS assay (target CPS–ADH loading: 2–8% wt/wt ADH). (4) Combine recovered CPS–ADH (~8–9 mg) with 10.0 mg tetanus toxoid (66.7 nmol; 1:1 mass ratio) in 2.0 mL total 0.15 M NaCl (or 0.1 M MES) and adjust pH to 5.6. Add 150 µL freshly prepared 0.5 M EDC·HCl (14.4 mg, 75 µmol; ~37 mM final) and maintain pH 5.5–5.8 for 3 h at RT. (5) Neutralize to pH 7.2, dialyze/UF-DF against PBS (30 kDa MWCO), polish on Sephacryl S-400 HR in PBS, and 0.22 µm sterile-filter.",
+        "inputs": [
+          "10.0 mg CPS in 1.50 mL 0.15 M NaCl, chilled to 0–4 °C (pH 10.5–11.0 for 8 min)",
+          "100 µL of 50 mg/mL CNBr in MeCN (5.0 mg, 47.2 µmol), quenched into 1.00 mL of 0.5 M ADH, pH 8.5 (500 µmol, 10.6× excess)",
+          "~8–9 mg purified TNBS-verified CPS–ADH + 10.0 mg tetanus toxoid (66.7 nmol) in 2.0 mL 0.15 M NaCl, pH 5.6",
+          "150 µL of 0.5 M EDC·HCl (14.4 mg, 75 µmol; ~37 mM final) for 3 h at RT"
+        ],
+        "expectedYield": "Typically 4–7 mg total conjugate protein (40–70% yield) with PS:protein mass ratio 0.6:1 to 1.5:1 (often higher polydispersity than CDAP)."
+      },
+      "whatSuccessLooksLike": [
+        "CPS–ADH intermediate tests cleanly positive by TNBS assay (2–8% wt/wt hydrazide incorporation), while the final UF/dialysis permeate tests completely TNBS-negative (no free ADH carryover).",
+        "SEC-HPLC after EDC step shows clear conversion of monomeric TT (~150 kDa) into a higher-MW conjugate peak, absent in the no-EDC control.",
+        "Residual cyanide testing (ion-selective electrode/HPLC) confirms safe clearance, and native CPS epitope ELISA confirms survival of protective epitopes despite pH 10.5–11.0 exposure."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Low protein coupling despite good CNBr dose",
+          "likelyCause": "Free ADH left in CPS–ADH stock consumes EDC and caps TT carboxyls as dead-end protein–ADH.",
+          "fix": "Confirm permeate is completely TNBS-negative before Step 4; add 2–3 extra dialysis changes against 0.5 M NaCl then water."
+        },
+        {
+          "problem": "Degraded CPS molecular weight or abolished antigenicity",
+          "likelyCause": "pH drifted above 11.2 or hold exceeded 10 min, causing alkaline peeling, phosphodiester cleavage, or O-acetyl stripping.",
+          "fix": "Keep temperature at 0–4 °C, cap activation strictly at pH 10.5–10.8 for 6 min, or switch permanently to CDAP cyanylation (pH 9.0–9.5, 2 min)."
+        },
+        {
+          "problem": "Protein precipitation during Step 4 (EDAC)",
+          "likelyCause": "Excessive EDC concentration (>50 mM) or high TT concentration promoting carrier self-crosslinking.",
+          "fix": "Reduce EDC to 15–25 mM, run coupling at 4 °C, and include a TT + EDC mock control to verify monomeric stability."
+        }
+      ],
+      "safetyNotes": [
+        "CNBr is EXTREMELY toxic by inhalation, ingestion, and skin absorption (volatile tear-gas/cyanide hazard; lethal at low doses) — never work outside a certified, functioning fume hood, never use CNBr on an open bench, and wear double gloves plus eye protection.",
+        "Decompose ALL CNBr-exposed solids, tips, and glassware overnight in the alkaline sodium hypochlorite quench bath (never acidify cyanide solutions, which releases lethal HCN gas). Segregate waste as acutely toxic hazardous waste per EHS rules.",
+        "For any in vivo mouse work, verify residual cyanide clearance, free ADH depletion, and endotoxin (<0.5 EU/µg protein) via LAL assay."
+      ]
+    }
   },
   {
     "id": "carbodiimide-edc",
@@ -773,7 +1015,93 @@
       "O-acylisourea intermediates hydrolyze rapidly in water or rearrange irreversibly to stable N-acylureas (neutralized with Sulfo-NHS).",
       "Polyanionic CPS can strongly complex basic proteins electrostatically, complicating purification and free-PS assays."
     ],
-    "caveats": "When working with carboxyl-containing <em>Streptococcus pneumoniae</em> CPS (uronic acids in serotypes 1, 3, 5, 8, 9V, 12F, 22F; acid-labile pyruvate ketal in serotype 4) or <em>Salmonella</em> Typhi Vi, EDC/Sulfo-NHS works well without disturbing glucose reducing ends. Always use a two-step activation/desalt sequence when coupling directly to protein lysines to prevent carrier self-polymerization, and avoid hydroxylamine quenching on O-acetylated serotypes (use glycine or ethanolamine instead)."
+    "caveats": "When working with carboxyl-containing <em>Streptococcus pneumoniae</em> CPS (uronic acids in serotypes 1, 3, 5, 8, 9V, 12F, 22F; acid-labile pyruvate ketal in serotype 4) or <em>Salmonella</em> Typhi Vi, EDC/Sulfo-NHS works well without disturbing glucose reducing ends. Always use a two-step activation/desalt sequence when coupling directly to protein lysines to prevent carrier self-polymerization, and avoid hydroxylamine quenching on O-acetylated serotypes (use glycine or ethanolamine instead).",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Ideal starter conjugation for acidic (uronic/sialic-acid) CPS in a standard microbiology lab — low-toxicity water-soluble reagents, gentle pH 5.5–7.2, and zero cyanides or volatile solvents.",
+      "prerequisiteSkills": [
+        "Precision weighing of moisture-sensitive solids (EDC·HCl, Sulfo-NHS) and pH verification",
+        "Fast desalting spin-column handling (Zeba 7 kDa) and centrifugal UF/DF (Amicon Ultra)",
+        "SDS-PAGE, BCA/anthrone quantitation, and TNBS assay (if using the EDC + ADH spacer route)"
+      ],
+      "equipmentNeeded": [
+        "Analytical balance (0.1 mg readability), pH meter (or narrow-range strips pH 5.0–8.0), and microcentrifuge",
+        "Refrigerated benchtop centrifuge (4 °C) for Zeba desalting columns and Amicon Ultra-4 concentrators",
+        "End-over-end rotator or gentle shaker (RT / 4 °C) and ice bucket",
+        "UV-Vis spectrophotometer/plate reader (BCA, anthrone, TNBS) and SEC column (Superdex 200 or Sephacryl S-400 HR)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Activation Buffer (0.1 M MES, 0.15 M NaCl, pH 5.6; amine- & phosphate-free)",
+          "recipe": "Dissolve 1.95 g MES free acid (or 2.13 g monohydrate) and 0.877 g NaCl in 80 mL ultrapure water, adjust pH to 5.6 with 1 M NaOH, bring to 100 mL, and 0.22 µm filter. Store at 4 °C for up to 3 months."
+        },
+        {
+          "name": "Coupling Buffer (0.1 M sodium phosphate, 0.15 M NaCl, pH 7.2)",
+          "recipe": "Dissolve 1.93 g Na₂HPO₄·7H₂O, 0.39 g NaH₂PO₄·H₂O, and 0.877 g NaCl in 80 mL ultrapure water, confirm pH 7.2, bring to 100 mL, and 0.22 µm filter. Store at 4 °C."
+        },
+        {
+          "name": "Sulfo-NHS Stock (200 mM in MES pH 5.6, fresh)",
+          "recipe": "Equilibrate Sulfo-NHS (-20 °C desiccated) to RT. Dissolve 4.34 mg Sulfo-NHS (MW 217.13) in 100 µL 0.1 M MES, pH 5.6 immediately before use."
+        },
+        {
+          "name": "EDC·HCl Stock (100 mM for activation; 0.5 M for ADH second step, fresh)",
+          "recipe": "Equilibrate EDC·HCl (-20 °C desiccated) to RT (hygroscopic — work quickly!). For 100 mM: dissolve 1.92 mg in 100 µL MES pH 5.6. For 0.5 M: dissolve 9.59 mg in 100 µL MES pH 5.6. Always prepare fresh immediately before adding to CPS."
+        },
+        {
+          "name": "ADH Spacer Stock (0.25 M in 0.1 M MES, pH 5.6 — for EDC + ADH route)",
+          "recipe": "Dissolve 43.6 mg adipic acid dihydrazide (MW 174.20) in 1.00 mL 0.1 M MES, pH 5.6 (warm gently at 37 °C to dissolve fully, then cool to RT and check pH 5.6). Store at RT/4 °C up to 1 month."
+        },
+        {
+          "name": "Quench Solution (1.0 M ethanolamine, pH 7.2)",
+          "recipe": "Mix 60.4 µL neat ethanolamine into 800 µL ultrapure water, adjust pH carefully to 7.2 with 1 M HCl, and bring to 1.00 mL. Use ethanolamine or glycine (NOT hydroxylamine) for O-acetylated CPS."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5 mg Acidic CPS + 5 mg CRM197 (Two-Step Direct & EDC + ADH Routes)",
+        "summary": "Assumes an acidic CPS with 1 carboxyl per 700 Da repeat unit (7.14 µmol COOH in 5.0 mg; adjust proportionally for your serotype, e.g., ~19.3 µmol COOH for 5.0 mg <em>Salmonella</em> Typhi Vi, RU 259 Da). <strong>Route A — Direct Two-Step EDC/Sulfo-NHS (no protein self-crosslinking):</strong> (1) In a 2 mL tube, dissolve 5.0 mg acidic CPS in 900 µL 0.1 M MES, 0.15 M NaCl, pH 5.6. Add 50 µL of 200 mM Sulfo-NHS (2.17 mg, 10.0 µmol; 10 mM final) followed immediately by 50 µL freshly prepared 100 mM EDC·HCl (0.96 mg, 5.0 µmol; 5 mM final, 0.70 eq per RU COOH). Total vol = 1.00 mL. Mix gently 20 min at RT. (2) Immediately pass the 1.00 mL reaction through a chilled 5 mL Zeba Spin Desalting Column (7 kDa MWCO) pre-equilibrated in 0.1 M sodium phosphate, 0.15 M NaCl, pH 7.2 (1,000 × g, 2 min, 4 °C; complete in <8 min to prevent ester hydrolysis). (3) Immediately combine the ~1.0 mL desalted activated CPS with 500 µL of 10 mg/mL CRM197 in the same pH 7.2 buffer (5.0 mg, 85.6 nmol; 1:1 mass ratio; total vol 1.50 mL). Verify pH 7.0–7.4; rotate 3 h at RT (or overnight at 4 °C). (4) Quench with 75 µL of 1.0 M ethanolamine, pH 7.2 (~48 mM final; 30 min RT). Buffer-exchange in a 30 kDa Amicon Ultra-4 (6 × 3.5 mL cold PBS, pH 7.2), polish on Superdex 200 / Sephacryl S-400 HR, and 0.22 µm PVDF sterile-filter. <strong>Route B — Classic EDC + ADH Spacer (preferred when direct coupling is sterically crowded):</strong> Run Step 1 identically (5.0 mg CPS + 10.0 µmol Sulfo-NHS + 5.0 µmol EDC in 1.00 mL MES pH 5.6, 20 min RT), then skip desalting and add 500 µL of 0.25 M ADH in MES pH 5.6 (21.8 mg, 125 µmol = 25× molar eq over EDC to suppress CPS–CPS crosslinking). Rotate 3 h at RT, dialyze exhaustively (10 kDa MWCO, 3 × 2 L 0.15 M NaCl, 4 °C) until permeate is TNBS-negative, recover ~4.5 mg CPS–ADH in ~1.0 mL 0.1 M MES pH 5.5, add 500 µL CRM197 (5.0 mg in MES pH 5.5 or 0.15 M NaCl), adjust pH to 5.5–5.8, and initiate coupling with 75 µL freshly prepared 0.5 M EDC·HCl (7.19 mg, 37.5 µmol; ~24 mM final) for 2–3 h at RT. Neutralize to pH 7.2 and purify by 30 kDa UF/DF + SEC as above.",
+        "inputs": [
+          "5.0 mg acidic CPS (assumed 1 COOH / 700 Da RU → 7.14 µmol COOH) in 900 µL 0.1 M MES, 0.15 M NaCl, pH 5.6",
+          "50 µL of 200 mM Sulfo-NHS (2.17 mg, 10.0 µmol) + 50 µL fresh 100 mM EDC·HCl (0.96 mg, 5.0 µmol) → 1.00 mL activation",
+          "5.0 mg CRM197 (85.6 nmol; 500 µL of 10 mg/mL) in pH 7.2 phosphate (Route A) or pH 5.5 MES (Route B second step)",
+          "Route B spacer: 500 µL of 0.25 M ADH (21.8 mg, 125 µmol = 25× EDC), then 75 µL of 0.5 M EDC·HCl (7.19 mg, 37.5 µmol)"
+        ],
+        "expectedYield": "Typically 2.5–4.0 mg conjugate protein (50–80% yield after SEC) with PS:protein mass ratio 0.5:1 to 1.2:1; Route A minimizes carrier homodimerization."
+      },
+      "whatSuccessLooksLike": [
+        "Clear solution with no gelation or electrostatic flocculation after mixing polyanionic CPS with CRM197 (include 0.15–0.5 M NaCl if slight turbidity appears).",
+        "SDS-PAGE (4–12% Bis-Tris): CRM197 monomer (~58 kDa) shifts upward into a high-MW smear (>150 kDa); the no-EDC control stays strictly at ~58 kDa, and the CRM197-only + EDC control (Route A) shows minimal dimerization.",
+        "SEC-HPLC shows >75–85% conversion into the earlier-eluting conjugate peak, with clean separation from free protein.",
+        "Route B intermediate: CPS–ADH is strongly TNBS-positive while the final dialysis permeate is completely TNBS-negative before adding CRM197."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Heavy precipitate forms as soon as CRM197 is added to acidic CPS",
+          "likelyCause": "Strong electrostatic complexation between polyanionic CPS (e.g., <em>Salmonella</em> Typhi Vi or hyaluronic/alginate CPS) and protein.",
+          "fix": "Increase NaCl concentration in activation and coupling buffers to 0.3–0.5 M to screen electrostatic attraction, and keep CPS concentration ≤ 3–4 mg/mL."
+        },
+        {
+          "problem": "Protein-only control forms huge dimers/aggregates on SDS-PAGE",
+          "likelyCause": "One-pot coupling (excess EDC still present when protein is added) driving Asp/Glu-to-Lys self-crosslinking.",
+          "fix": "Switch to Route A two-step Zeba desalting (<8 min, 4 °C) or lower EDC to 0.3–0.5 eq per carboxyl; in Route B, drop second-step pH to 5.0–5.5 where ADH (pKa ≈ 2.5) dramatically outcompetes Lys (pKa ≈ 10.5)."
+        },
+        {
+          "problem": "Little or no conjugate formed",
+          "likelyCause": "CPS lacks free carboxyls (neutral CPS), old/wet EDC·HCl powder, or trace phosphate/Tris during Step 1.",
+          "fix": "Confirm CPS structure contains uronic/sialic acids (neutral CPS require CDAP or reductive amination first), use freshly opened desiccated EDC·HCl, and verify Step 1 uses MES (not phosphate/Tris)."
+        },
+        {
+          "problem": "O-acetyl loss detected by NMR or ELISA",
+          "likelyCause": "Hydroxylamine used for quenching (hydroxylamine cleaves esters rapidly).",
+          "fix": "Replace hydroxylamine with ethanolamine or glycine at pH 7.2 for quenching."
+        }
+      ],
+      "safetyNotes": [
+        "EDC·HCl and Sulfo-NHS are skin/respiratory sensitizers and irritants — wear nitrile gloves and safety glasses, avoid aerosolizing fine powder, and dispense inside a fume hood or weigh enclosure when preparing large stocks.",
+        "Do NOT use hydroxylamine if working with O-acetylated CPS; if hydroxylamine is ever used on non-acetylated targets, keep it dilute and neutralized (concentrated free hydroxylamine is unstable/hazardous).",
+        "Prepare all buffers with endotoxin-free water and sterile-filter before conjugation; verify final mouse-ready conjugate endotoxin by LAL assay (<0.5 EU/µg protein)."
+      ]
+    }
   },
   {
     "id": "thioether-sidea",
@@ -947,7 +1275,80 @@
       "Bigeneric thioether involves multi-step modification of both CPS and protein, plus oxygen/EDTA control to prevent thiol oxidation.",
       "Maleimide variants carry minor retro-Michael thiol-exchange risk in vivo unless the succinimide ring is hydrolyzed post-conjugation."
     ],
-    "caveats": "For <em>Streptococcus pneumoniae</em> CPS bearing glucose at the reducing end, the SIDEA workflow opens the terminal glucose ring during ammonium acetate reductive amination — acceptable when the oligosaccharide is >=8-12 repeat units long, though potentially altering epitopes in ultra-short synthetic oligosaccharides. The bigeneric CDI/bromoacetyl-thiol method avoids ring opening entirely, making it well-suited for high-MW polysaccharides when an orthogonal thioether analytical signature is desired."
+    "caveats": "For <em>Streptococcus pneumoniae</em> CPS bearing glucose at the reducing end, the SIDEA workflow opens the terminal glucose ring during ammonium acetate reductive amination — acceptable when the oligosaccharide is >=8-12 repeat units long, though potentially altering epitopes in ultra-short synthetic oligosaccharides. The bigeneric CDI/bromoacetyl-thiol method avoids ring opening entirely, making it well-suited for high-MW polysaccharides when an orthogonal thioether analytical signature is desired.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Doable in a well-equipped microbiology/immunology lab using a chemical fume hood for ethyl acetate washes and dry DMSO (SIDEA route) or N₂-sparged buffers and Ellman's assay (thioether route); most demanding step is removing free SIDEA completely before adding protein.",
+      "prerequisiteSkills": [
+        "Handling anhydrous organic solvents (DMSO, ethyl acetate) and centrifugal pellet washing",
+        "Buffer exchange/desalting and lyophilization (or speed-vac drying)",
+        "SDS-PAGE, intact MALDI-TOF MS (optional/core), or Ellman's free-thiol assay (bigeneric thioether route)"
+      ],
+      "equipmentNeeded": [
+        "Chemical fume hood (for DMSO, TEA, ethyl acetate precipitation, and optional NaBH₃CN amination)",
+        "Benchtop centrifuge compatible with solvent-resistant polypropylene/glass tubes and a vacuum desiccator/lyophilizer",
+        "Glass Hamilton syringes or solvent-compatible positive-displacement tips for anhydrous DMSO",
+        "Refrigerated centrifuge (4 °C) with Amicon Ultra-4 concentrators (10–30 kDa MWCO) and SEC column"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "SIDEA Stock (100 mM in anhydrous DMSO, fresh)",
+          "recipe": "Dissolve 34.0 mg SIDEA (di-N-hydroxysuccinimidyl adipate, MW 340.29) in 1.00 mL anhydrous DMSO (stored over molecular sieves) inside a dry vial immediately before use. Protect from moisture."
+        },
+        {
+          "name": "Coupling Buffer (100 mM sodium phosphate, pH 7.2; amine-free)",
+          "recipe": "Dissolve 1.93 g Na₂HPO₄·7H₂O and 0.39 g NaH₂PO₄·H₂O in 100 mL ultrapure water, verify pH 7.2, and 0.22 µm filter. Store at 4 °C."
+        },
+        {
+          "name": "Ice-Cold Ethyl Acetate Wash Solvent",
+          "recipe": "Chill 50 mL HPLC-grade ethyl acetate in a tightly capped glass bottle on ice (0–4 °C) inside the fume hood for precipitating SIDEA-activated oligosaccharide and removing free SIDEA."
+        },
+        {
+          "name": "Glycine Quench (0.5 M, pH 7.2)",
+          "recipe": "Dissolve 0.375 g glycine in 8 mL ultrapure water, adjust pH to 7.2 with 1 M NaOH, bring to 10.0 mL, and 0.22 µm filter. Store at 4 °C."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5 mg Sized Oligosaccharide-NH₂ (MW ~4 kDa) + 5 mg CRM197 (SIDEA Route)",
+        "summary": "Assumes a lyophilized, desalted mono-aminated oligosaccharide (MW ~4,000 Da → 1.25 µmol NH₂, prepared by prior NH₄OAc/NaBH₃CN amination and lyophilization; scale moles to your DP). (1) In a dry 2 mL glass vial under minimal air exposure, dissolve 5.0 mg amine-oligosaccharide (1.25 µmol) in 250 µL anhydrous DMSO (20 mg/mL) containing 0.87 µL neat TEA (6.25 µmol = 5 eq). Add 150 µL freshly prepared 100 mM SIDEA in anhydrous DMSO (5.10 mg, 15.0 µmol = 12 eq to prevent oligo–oligo dimerization). Total vol = 400 µL. Stir 2 h at RT. (2) Inside a fume hood, precipitate the mono-activated oligosaccharide-NHS ester by adding the 400 µL DMSO solution dropwise into 4.0 mL ice-cold ethyl acetate in a glass centrifuge tube. Vortex gently, pellet (3,000 × g, 5 min, 4 °C), carefully decant supernatant (contains free bis-reactive SIDEA!), and wash the pellet 3 × 3 mL ice-cold ethyl acetate. Dry pellet briefly (10–15 min) under vacuum in a desiccator until solvent-free (do not wait hours!). (3) Immediately dissolve the dry activated oligosaccharide pellet in 1.00 mL CRM197 solution (5.0 mg, 85.6 nmol; 5.0 mg/mL in 100 mM sodium phosphate, pH 7.2; ~14.6 mol oligo per mol CRM197 — keep DMSO carryover ≤ 10% v/v!). Rotate gently 16 h (overnight) at RT (20–25 °C). (4) Quench residual NHS esters with 50 µL of 0.5 M glycine, pH 7.2 (~24 mM final, 30 min RT). Buffer-exchange in a 10–30 kDa Amicon Ultra-4 (6 × 3.5 mL cold PBS, pH 7.2) to clear free oligosaccharide, polish by SEC if needed, 0.22 µm sterile-filter, and store at 2–8 °C.",
+        "inputs": [
+          "5.0 mg dried mono-aminated oligosaccharide (assumed MW 4,000 Da → 1.25 µmol) in 250 µL anhydrous DMSO + 0.87 µL TEA",
+          "150 µL of 100 mM SIDEA in anhydrous DMSO (5.10 mg, 15.0 µmol = 12 eq); precipitated & washed 3× with ice-cold ethyl acetate",
+          "5.0 mg CRM197 (85.6 nmol; 1.00 mL of 5 mg/mL) in 100 mM sodium phosphate, pH 7.2 (~14.6 mol oligo : 1 mol CRM197)",
+          "50 µL of 0.5 M glycine, pH 7.2 quench → 6 × 3.5 mL PBS washes (10–30 kDa MWCO)"
+        ],
+        "expectedYield": "Typically 3.0–4.2 mg monomeric glycoconjugate protein (60–84% yield) carrying 4–10 oligosaccharide chains per CRM197 (PS:protein mass ratio ≈ 0.3:1 to 0.7:1 for 4 kDa oligosaccharides)."
+      },
+      "whatSuccessLooksLike": [
+        "Crisp white, easily pelleted oligosaccharide-NHS precipitate after ethyl acetate washes; control test of final wash supernatant with blank CRM197 shows zero crosslinking.",
+        "SDS-PAGE (4–12% Bis-Tris): CRM197 migrates as a relatively tight, upward-shifted ladder/band (typically 70–100 kDa for 4–10 copies of 4 kDa oligo) with NO massive stacker/well aggregate.",
+        "Intact MALDI-TOF MS (optional via core) shows discrete +~4 kDa spacing confirming comb-like, non-crosslinked attachment.",
+        "For the bigeneric thioether alternative: Ellman's assay confirms free thiol count on carrier protein before coupling, and AAA detects S-(carboxymethyl)homocysteine (SCMHC)."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Massive crosslinking / CRM197 trapped at top of SDS-PAGE gel",
+          "likelyCause": "Free bis-reactive SIDEA carried over due to insufficient ethyl acetate washing.",
+          "fix": "Increase washes to 4 × 4 mL ice-cold ethyl acetate (fully resuspend pellet with gentle vortexing each wash) and test a dried aliquot of the final supernatant with blank CRM197."
+        },
+        {
+          "problem": "Very weak mass shift (CRM197 mostly unmodified)",
+          "likelyCause": "Moisture in DMSO hydrolyzed SIDEA before Step 2, or pellet sat too long before adding CRM197.",
+          "fix": "Use freshly opened anhydrous DMSO over 4 Å molecular sieves, dry the washed pellet briefly (10–15 min), and immediately resuspend directly in pH 7.2 CRM197."
+        },
+        {
+          "problem": "Low yield or sticky pellet with larger (>15 kDa) polysaccharides",
+          "likelyCause": "Large polysaccharides precipitate poorly or dissolve poorly in DMSO.",
+          "fix": "Use SIDEA for sized oligosaccharides (DP 5–30) and switch to CDAP or bigeneric CDI/bromoacetyl-thiol thioether for intact high-MW CPS."
+        }
+      ],
+      "safetyNotes": [
+        "Ethyl acetate is highly flammable — perform all precipitation, decanting, and drying steps strictly inside a certified fume hood away from ignition sources; keep vacuum pumps vented into the hood.",
+        "DMSO penetrates intact skin rapidly and can carry dissolved reagents with it — always wear double nitrile (or butyl) gloves and discard contaminated PPE immediately.",
+        "For mouse studies, verify complete clearance of DMSO and ethyl acetate via exhaustive UF/DF into endotoxin-free PBS and run LAL endotoxin testing."
+      ]
+    }
   },
   {
     "id": "squarate",
@@ -1140,7 +1541,79 @@
       "Not well suited to native high-MW unfunctionalized bacterial CPS without first installing sparse amine handles.",
       "Rigid, planar aromatic-like squaramide linker can occasionally act as a minor neo-epitope/hapten suppressing weak sugar responses."
     ],
-    "caveats": "Squarate chemistry is arguably the gold-standard academic method for coupling synthetic oligosaccharides (including glucose-reducing-end mimics synthesized as aminoalkyl glycosides) to carrier proteins. However, the prolonged pH 9.0-9.5 coupling step is incompatible with O-acetyl-sensitive antigens unless lowered toward pH 8.5 (with slower kinetics) or replaced with milder active esters/click chemistry."
+    "caveats": "Squarate chemistry is arguably the gold-standard academic method for coupling synthetic oligosaccharides (including glucose-reducing-end mimics synthesized as aminoalkyl glycosides) to carrier proteins. However, the prolonged pH 9.0-9.5 coupling step is incompatible with O-acetyl-sensitive antigens unless lowered toward pH 8.5 (with slower kinetics) or replaced with milder active esters/click chemistry.",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Very approachable in a microbiology lab for pre-synthesized amine-tagged oligosaccharides — non-toxic, inexpensive reagents, simple UV-Vis monitoring, and zero crosslinking (though you need a C18 SPE cartridge or LH-20 column between stages).",
+      "prerequisiteSkills": [
+        "Basic solid-phase extraction (C18 Sep-Pak cartridge) and TLC/ninhydrin spotting (or core LC-MS check)",
+        "Accurate pH preparation (pH 7.0 phosphate and pH 9.0 borate) and UV-Vis absorbance checking (254 vs. 270 nm)",
+        "Centrifugal UF/DF (Amicon Ultra) and SDS-PAGE (plus MALDI-TOF MS via core if exact copy number is needed)"
+      ],
+      "equipmentNeeded": [
+        "Rotary evaporator or vacuum concentrator (SpeedVac) / lyophilizer for gentle solvent removal after Stage 1",
+        "C18 Sep-Pak cartridge (e.g., 100–500 mg) or small Sephadex LH-20 / Bio-Gel P-2 desalting column",
+        "UV-Vis spectrophotometer/NanoDrop (254 nm and 270–280 nm monitoring) and TLC chamber with UV lamp (254 nm)",
+        "Refrigerated benchtop centrifuge (4 °C), Amicon Ultra-4 concentrators (10–30 kDa MWCO), and gentle rotator"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Diethyl Squarate Stock (10 mg/mL in ethanol, fresh)",
+          "recipe": "Dissolve 10.0 mg diethyl squarate (MW 170.16, d = 1.158 g/mL; ~8.6 µL liquid) in 1.00 mL anhydrous ethanol (58.8 mM). Store tightly capped at 4 °C, protected from moisture; prepare fresh if aged."
+        },
+        {
+          "name": "Stage 1 Buffer (50 mM sodium phosphate, pH 7.0)",
+          "recipe": "Dissolve 0.822 g Na₂HPO₄·7H₂O and 0.267 g NaH₂PO₄·H₂O in 100 mL ultrapure water, verify pH 7.0, and 0.22 µm filter. Mix 1:1 with ethanol if oligosaccharide or squarate needs cosolvent."
+        },
+        {
+          "name": "Stage 2 Buffer (0.5 M sodium borate, pH 9.0–9.2; amine-free)",
+          "recipe": "Dissolve 3.09 g boric acid (H₃BO₃) in 75 mL ultrapure water, adjust pH to 9.0–9.2 with 5 M NaOH (dissolves cleanly as pH rises), bring to 100 mL, and 0.22 µm filter. Store at RT."
+        },
+        {
+          "name": "PBS Storage Buffer (pH 7.2)",
+          "recipe": "Standard sterile, endotoxin-free 1× PBS, pH 7.2 for final UF/DF exchange and 2–8 °C storage."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 2.0 µmol Amine-Oligosaccharide (MW 1 kDa) + 5 mg CRM197",
+        "summary": "Assumes a pure synthetic oligosaccharide bearing a single aminoalkyl aglycone (MW 1,000 Da → 2.0 mg = 2.0 µmol NH₂; adjust mass to your oligosaccharide's exact MW). <strong>Stage 1 (neutral mono-amidation):</strong> (1) Dissolve 2.0 mg amine-oligosaccharide (2.0 µmol) in 200 µL of 1:1 ethanol/50 mM sodium phosphate, pH 7.0 (10 mM glycan). Add 51 µL of 10 mg/mL diethyl squarate in ethanol (0.51 mg, 3.0 µmol = 1.5 eq). Stir at RT for 2 h until TLC (ninhydrin) shows starting amine consumed and a strong UV-active (254 nm) mono-ester spot. (2) Blow off ethanol gently under N₂/SpeedVac at RT (do not overheat!), load aqueous residue onto a pre-conditioned C18 Sep-Pak (100–500 mg), wash with water to remove salts, and elute pure mono-squaramate ester with 20–50% MeOH/water (confirm free diethyl squarate is absent by TLC/LC-MS!). Lyophilize pure intermediate (typical recovery ~1.7–1.9 µmol). <strong>Stage 2 (pH 9.0 protein conjugation):</strong> (3) Dissolve 5.0 mg CRM197 (85.6 nmol) in 500 µL of 0.5 M sodium borate, pH 9.0–9.2 (10 mg/mL). Add the lyophilized mono-squaramate ester (1.71 µmol = 20 mol eq over CRM197, targeting ~8–14 attached glycans depending on time) dissolved in 200 µL of 0.5 M borate buffer, pH 9.0 (total vol 700 µL; CRM197 ≈ 7.1 mg/mL). Incubate gently at RT for 48 h; pull 5–10 µL aliquots at 16, 24, and 48 h for MALDI-TOF MS (or check UV shift from ~254 nm toward ~270 nm). (4) Transfer to a 10–30 kDa Amicon Ultra-4 and wash 6 × 3.5 mL with cold PBS, pH 7.2 (save the first 2 permeates to recover precious unreacted mono-ester on C18!). Sterile-filter (0.22 µm PVDF) and store at 2–8 °C.",
+        "inputs": [
+          "2.0 mg synthetic amine-oligosaccharide (assumed MW 1,000 Da → 2.0 µmol) in 200 µL 1:1 EtOH/50 mM phosphate, pH 7.0",
+          "51 µL of 10 mg/mL diethyl squarate in EtOH (0.51 mg, 3.0 µmol = 1.5 eq); purified via C18 Sep-Pak & lyophilized",
+          "1.71 µmol recovered mono-squaramate ester + 5.0 mg CRM197 (85.6 nmol) in 700 µL 0.5 M sodium borate, pH 9.0–9.2 (20 eq)",
+          "48 h RT coupling → 6 × 3.5 mL PBS UF washes (10–30 kDa MWCO); optional ligand recovery from permeates 1–2"
+        ],
+        "expectedYield": "Typically 3.5–4.5 mg monomeric conjugate protein (70–90% yield) carrying 8–14 oligosaccharides per CRM197 (narrow Gaussian distribution, zero crosslinking)."
+      },
+      "whatSuccessLooksLike": [
+        "Stage 1 TLC: ninhydrin-positive amine spot vanishes cleanly while a UV-active (254 nm) mono-squaramate spot appears, fully separated from unreacted diethyl squarate.",
+        "Stage 2 MALDI-TOF MS (via core): clean, single-envelope mass shift matching +n × (MW_oligo + ~124 Da squaramide linker), with zero covalent protein dimer at ~117 kDa.",
+        "SDS-PAGE (4–12% Bis-Tris): crisp, tight upward band shift of CRM197 (e.g., ~70–78 kDa for ~10–14 copies of 1 kDa glycan) with no streaking/aggregation."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Covalent protein dimers or precipitate in Stage 2",
+          "likelyCause": "Free diethyl squarate carried over from Stage 1 (acts as a homobifunctional crosslinker at pH 9.0).",
+          "fix": "Ensure complete removal of free diethyl squarate by C18/LH-20/silica chromatography and verify absence by TLC or LC-MS before touching CRM197."
+        },
+        {
+          "problem": "Very low glycan loading (<2 copies/protein) after 48 h",
+          "likelyCause": "Stage 2 pH dropped below 8.8 or protein concentration was too dilute (<2 mg/mL).",
+          "fix": "Confirm borate buffer pH is 9.0–9.5 (re-measure after mixing!), concentrate CRM197 to 8–15 mg/mL, or extend incubation to 72 h (tracking by MALDI-TOF MS)."
+        },
+        {
+          "problem": "De-O-acetylation of synthetic glycan",
+          "likelyCause": "Prolonged 24–72 h incubation at pH 9.0–9.5 hydrolyzes base-labile O-acetyl esters.",
+          "fix": "Lower Stage 2 to pH 8.5 (slower; monitor loading carefully) or switch to neutral-pH SPAAC click or SIDEA active ester."
+        }
+      ],
+      "safetyNotes": [
+        "Diethyl squarate is a mild skin/eye irritant — wear nitrile gloves and safety goggles, and perform evaporation/ethanol steps in a fume hood.",
+        "0.5 M sodium borate is a reproductive toxin hazard at high chronic exposure — handle with gloves, avoid generating aerosols, and dispose of borate wastes per local EHS guidelines.",
+        "Verify final conjugate sterility (0.22 µm) and endotoxin (LAL assay) before mouse immunization; consider running an anti-squarate linker ELISA control."
+      ]
+    }
   },
   {
     "id": "acyl-azide-ime",
@@ -1302,7 +1775,80 @@
       "Hydrophobic 8-methoxycarbonyloctyl linker can induce non-specific anti-linker antibodies or lower solubility at high copy number.",
       "IME reagents slowly hydrolyze in water and have been largely superseded by squarate, NHS active esters, and click linkers."
     ],
-    "caveats": "Both acyl azide and IME chemistries preserve glucose reducing-end ring stereochemistry impeccably because conjugation proceeds through a pre-installed synthetic aglycone linker. Note, however, that the strongly nucleophilic hydrazine reagent used to prepare acyl hydrazides is incompatible with O-acetyl-modified oligosaccharides, restricting acyl azide primarily to deprotected/stable synthetic antigens."
+    "caveats": "Both acyl azide and IME chemistries preserve glucose reducing-end ring stereochemistry impeccably because conjugation proceeds through a pre-installed synthetic aglycone linker. Note, however, that the strongly nucleophilic hydrazine reagent used to prepare acyl hydrazides is incompatible with O-acetyl-modified oligosaccharides, restricting acyl azide primarily to deprotected/stable synthetic antigens.",
+    "benchGuide": {
+      "feasibility": "synthetic-chem-specialist",
+      "feasibilityLabel": "Synthetic Chemistry Specialist",
+      "feasibilityNote": "Requires organic-synthesis infrastructure (anhydrous DMF under Ar/N₂, -20 °C cooling bath, hydrazine handling, IR spectroscopy, and HCl/dioxane), best performed by or in collaboration with a synthetic carbohydrate chemistry lab.",
+      "prerequisiteSkills": [
+        "Air-free anhydrous organic chemistry (Schlenk line/inert gas, dry DMF, -20 °C bath, cannula/syringe transfers)",
+        "Safe handling of toxic/carcinogenic hydrazine hydrate (prior ester-to-hydrazide synthesis) and tert-butyl nitrite",
+        "FT-IR monitoring (~2130 cm⁻¹ acyl azide stretch) and TLC/NMR verification of synthetic glycosides"
+      ],
+      "equipmentNeeded": [
+        "Certified fume hood with Ar/N₂ manifold, dry-ice/acetone or chiller bath (-20 to -10 °C), and dry glassware",
+        "FT-IR spectrometer (to track the ~2130 cm⁻¹ acyl azide band vs. Curtius isocyanate)",
+        "Glass Hamilton syringes, anhydrous DMF over molecular sieves, and dialysis/UF-DF setup",
+        "Native PAGE / IEF gel rig (especially to confirm charge preservation in IME amidination) and MALDI-TOF MS access"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Cold Activation Acid (4 M HCl in anhydrous dioxane)",
+          "recipe": "Use commercial anhydrous 4 M HCl/dioxane (Aldrich/Thermo) under N₂; transfer strictly via dry glass syringe inside a fume hood. Store sealed at 4 °C."
+        },
+        {
+          "name": "Nitrosation Reagent (tert-butyl nitrite, tBuONO)",
+          "recipe": "Use commercial ≥90% tBuONO stored cold (4 °C) in the dark under N₂. Prepare a 10% v/v working dilution in anhydrous DMF right before use if pipetting small µmol quantities."
+        },
+        {
+          "name": "Coupling Buffer (0.2 M sodium borate, pH 8.8–9.0, chilled)",
+          "recipe": "Dissolve 1.24 g boric acid in 75 mL ultrapure water, adjust pH to 8.9 with 5 M NaOH, bring to 100 mL, filter, and chill strictly to 0–4 °C."
+        },
+        {
+          "name": "Anhydrous DMF",
+          "recipe": "Freshly dispensed septum-sealed anhydrous DMF stored over activated 4 Å molecular sieves under Ar/N₂."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 3.0 µmol 8-Methoxycarbonyloctyl Glycoside Hydrazide + 10 mg BSA",
+        "summary": "Starts from purified, O-acetyl-free acyl hydrazide (prepared separately by hydrazine treatment of the 8-methoxycarbonyloctyl glycoside; assumed MW ~500 Da → 1.50 mg = 3.0 µmol, targeting ≤20 eq vs. 10 mg BSA). (1) In a flame-dried 5 mL round-bottom flask under Ar/N₂, dissolve 1.50 mg acyl hydrazide (3.0 µmol) in 150 µL anhydrous DMF. Cool to -15 to -20 °C in a dry-ice/brine or chiller bath. (2) Add 2.0 µL of 4 M HCl/dioxane (8.0 µmol ≈ 2.7 eq) via dry syringe, followed by 3.9 µmol tert-butyl nitrite (4.6 µL of a 10% v/v tBuONO/DMF working solution). Stir 20 min at -20 to 0 °C; optionally verify ~2130 cm⁻¹ acyl azide stretch by IR (keep cold to prevent Curtius rearrangement!). (3) Optional: add 0.5 mg solid sulfamic acid to consume trace nitrite (avoid excess acid). Immediately add the cold ~160 µL DMF solution dropwise over 2–3 min into vigorously stirred, ice-cold BSA (10.0 mg, 151 nmol; 1.50 mL of 6.7 mg/mL in 0.2 M sodium borate, pH 8.9 — final DMF ≈ 9.6% v/v, 19.9 mol glycan : 1 mol BSA). Check pH stays 8.5–9.0; stir 12 h (overnight) at 4 °C. (4) Dialyze exhaustively in a 10–30 kDa MWCO cassette against 3 × 2 L cold PBS, pH 7.2 (24 h, 4 °C), 0.22 µm sterile-filter, and store at 2–8 °C. (For the simpler aqueous IME route, dissolve lyophilized IME 1-thioglycoside directly into 10 mg BSA in 0.2 M borate pH 9.0 at RT for 18 h — no DMF/acid/nitrous step needed.)",
+        "inputs": [
+          "1.50 mg purified acyl hydrazide (assumed MW 500 Da → 3.0 µmol) in 150 µL anhydrous DMF under Ar/N₂ (-20 °C)",
+          "2.0 µL 4 M HCl/dioxane (8.0 µmol) + 4.6 µL of 10% v/v tBuONO/DMF (3.9 µmol, 1.3 eq) → 20 min cold activation",
+          "10.0 mg BSA (151 nmol) in 1.50 mL ice-cold 0.2 M sodium borate, pH 8.9 (19.9 eq glycan; 9.6% v/v final DMF)",
+          "12 h coupling at 4 °C → exhaustive 10–30 kDa dialysis vs. 3 × 2 L PBS, pH 7.2"
+        ],
+        "expectedYield": "Typically 7.0–9.0 mg monomeric neoglycoprotein (70–90% protein yield) with 6–14 glycans attached per BSA and preserved anomeric stereochemistry."
+      },
+      "whatSuccessLooksLike": [
+        "FT-IR confirms emergence of the diagnostic acyl azide stretch near 2130 cm⁻¹ (without dominant isocyanate band near 2270 cm⁻¹).",
+        "MALDI-TOF MS shows discrete monomeric neoglycoprotein mass shifts (e.g., +6 to +14 glycan copies) with zero crosslinking.",
+        "IME route specifically shows preserved pI / native-PAGE mobility (charge-preserving amidine), unlike amide-forming acyl azide which shifts pI more acidic.",
+        "Lectin-binding ELISA or SPR confirms strong recognition of the intact anomeric epitope."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Low loading or unexpected urea byproducts / crosslinking",
+          "likelyCause": "Reaction warmed above 0 °C during diazotization, triggering Curtius rearrangement of acyl azide into reactive isocyanate.",
+          "fix": "Maintain temperature strictly at -20 to 0 °C throughout Step 2, shorten activation to 15 min, and keep protein coupling at 0–4 °C."
+        },
+        {
+          "problem": "BSA precipitated upon adding DMF solution",
+          "likelyCause": "DMF added too fast as a single bolus or final DMF exceeded 12–15% v/v.",
+          "fix": "Add the cold DMF solution dropwise into rapidly stirring cold protein buffer and keep final DMF ≤ 10% v/v."
+        },
+        {
+          "problem": "Loss of O-acetyl groups on synthetic antigen",
+          "likelyCause": "Hydrazine hydrate used in the upstream hydrazide synthesis quantitatively cleaves O-acetyl esters.",
+          "fix": "Switch to squarate, SIDEA, or SPAAC click linkers for O-acetylated oligosaccharides."
+        }
+      ],
+      "safetyNotes": [
+        "Hydrazine (prior synthetic step), anhydrous HCl/dioxane, DMF, and tert-butyl nitrite are severely toxic/flammable/mutagenic hazards — execute strictly inside a certified fume hood wearing appropriate PPE (nitrile/butyl gloves, splash goggles, lab coat).",
+        "Acyl azides can be thermally unstable and shock-sensitive when concentrated neat at scale — never isolate neat dry acyl azide on >10 mg scale; keep in cold DMF solution and quench immediately into buffered protein.",
+        "Exhaustively clear DMF and nitrite-derived byproducts by dialysis before any cellular or in vivo mouse assay; test endotoxin by LAL."
+      ]
+    }
   },
   {
     "id": "diazonium",
@@ -1457,6 +2003,77 @@
       "Aromatic azo linkers are strongly immunogenic haptens that can divert immune responses away from the carbohydrate antigen.",
       "Incompatible with acid-labile sialic acids/ketals and base-labile O-acetyl esters."
     ],
-    "caveats": "Diazonium coupling is included in Tier 2 strictly because of its foundational historical validation and continued utility in niche tyrosine-labeling research (see Site-Selective Tyrosine entry). For contemporary vaccine development — especially involving O-acetylated or acid-sensitive <em>Streptococcus pneumoniae</em> CPS — classic azo coupling has been wholly replaced by milder Tier 1 chemistries (reductive amination, CDAP, EDC/Sulfo-NHS, SIDEA)."
+    "caveats": "Diazonium coupling is included in Tier 2 strictly because of its foundational historical validation and continued utility in niche tyrosine-labeling research (see Site-Selective Tyrosine entry). For contemporary vaccine development — especially involving O-acetylated or acid-sensitive <em>Streptococcus pneumoniae</em> CPS — classic azo coupling has been wholly replaced by milder Tier 1 chemistries (reductive amination, CDAP, EDC/Sulfo-NHS, SIDEA).",
+    "benchGuide": {
+      "feasibility": "synthetic-chem-specialist",
+      "feasibilityLabel": "Synthetic Chemistry Specialist",
+      "feasibilityNote": "Retained primarily for historical context and specialized Tyr-probe synthesis; requires hazardous acidic nitrous-acid/aryldiazonium handling (potential shock/decomposition hazard if dried) and strict fume-hood control — use reductive amination, CDAP, or EDC for modern vaccines.",
+      "prerequisiteSkills": [
+        "Safe cold aqueous diazotization of aryl amines (0–4 °C dark) and starch-iodide endpoint testing",
+        "Handling corrosive mineral acid (HCl), toxic NaNO₂, and light-sensitive azo-dyed conjugates",
+        "UV-Vis colorimetric loading estimation (350–450 nm) and exhaustive dialysis"
+      ],
+      "equipmentNeeded": [
+        "Certified fume hood with ice-water bath and dark/foil-wrapped glassware",
+        "Starch-iodide test paper, thermometer, and micro pH electrode",
+        "UV-Vis spectrophotometer (350–450 nm azo chromophore check) and cold-room dialysis setup"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Cold Diazotization Acid (0.2 M HCl)",
+          "recipe": "Carefully dilute 1.66 mL conc. HCl (12 M) into 98.3 mL ultrapure water; chill strictly to 0–4 °C on ice."
+        },
+        {
+          "name": "NaNO₂ Stock (100 mM in water, fresh & chilled)",
+          "recipe": "Dissolve 6.90 mg sodium nitrite (MW 69.00) in 1.00 mL ice-cold ultrapure water immediately before use. Keep on ice and protected from light."
+        },
+        {
+          "name": "Alkaline Coupling Buffer (0.2 M sodium borate/carbonate, pH 8.8, chilled)",
+          "recipe": "Dissolve 1.24 g boric acid in 75 mL water, adjust pH to 8.8 with 5 M NaOH, bring to 100 mL, and chill strictly to 0–4 °C."
+        },
+        {
+          "name": "Excess Nitrous Acid Quench (Sulfamic acid, solid)",
+          "recipe": "Dry crystalline sulfamic acid (MW 97.09); add 0.5–1.0 mg portions on ice until starch-iodide paper stays white."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5 mg p-Aminophenyl β-D-Glucopyranoside + 10 mg BSA (Historical Prototype)",
+        "summary": "Keep ALL steps on ice (0–4 °C) in foil-wrapped tubes inside a fume hood. (1) Dissolve 5.0 mg <em>p</em>-aminophenyl β-D-glucopyranoside (MW 271.27 → 18.4 µmol) in 500 µL ice-cold 0.2 M HCl (pH < 2). Slowly add 203 µL freshly prepared ice-cold 100 mM NaNO₂ (20.3 µmol = 1.10 eq) dropwise while keeping temp ≤ 4 °C. Stir 25 min in the dark; verify slight excess HNO₂ turns starch-iodide paper pale blue-black. (2) Cautiously quench excess nitrous acid by adding tiny crystals (~0.5 mg at a time) of solid sulfamic acid until starch-iodide paper shows NO blue color (prevents Tyr/Trp nitrosation on the protein; note gentle N₂ bubbling). (3) Add the cold diazonium solution dropwise into 1.50 mL vigorously stirred, ice-cold BSA (10.0 mg, 151 nmol; 6.7 mg/mL in 0.2 M borate, pH 8.8), maintaining pH 8.5–9.0 with tiny drops of cold 0.5 M NaOH. An immediate vivid yellow-orange azo color develops! Hold 2 h at 4 °C in the dark. (4) Dialyze exhaustively in the dark at 4 °C against 4 × 2 L PBS, pH 7.2 (10–30 kDa MWCO) until dialysate is completely colorless. Record UV-Vis (350–450 nm) and store protected from light at 2–8 °C.",
+        "inputs": [
+          "5.0 mg p-aminophenyl β-D-glucopyranoside (18.4 µmol) in 500 µL cold 0.2 M HCl (0–4 °C, dark)",
+          "203 µL cold 100 mM NaNO₂ (20.3 µmol, 1.10 eq), quenched with sulfamic acid until starch-iodide negative",
+          "10.0 mg BSA (151 nmol) in 1.50 mL ice-cold 0.2 M borate, pH 8.8 (final pH 8.5–9.0; vivid yellow-orange color)",
+          "2 h dark coupling at 4 °C → 4 × 2 L dark PBS dialysis (10–30 kDa MWCO)"
+        ],
+        "expectedYield": "Typically 6.5–8.5 mg yellow-orange colored conjugate protein (65–85% recovery), with heterogeneous Tyr/His/Lys modification (high lot-to-lot variability)."
+      },
+      "whatSuccessLooksLike": [
+        "Immediate appearance of vivid yellow-orange-red color when diazonium solution meets alkaline BSA (diagnostic azo coupling onto Tyr ortho positions).",
+        "Starch-iodide paper turns cleanly negative after sulfamic acid addition (confirming zero residual HNO₂ to nitrosate protein).",
+        "Dialysate runs completely colorless while retentate retains strong absorbance band at 350–450 nm."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Muted brown/muddy color or heavy protein precipitation",
+          "likelyCause": "Diazotization warmed above 4 °C (diazonium decomposed to phenols/tars) or excess unquenched HNO₂ damaged protein.",
+          "fix": "Maintain strict 0–4 °C ice bath, keep tubes foil-wrapped, and confirm negative starch-iodide test before coupling."
+        },
+        {
+          "problem": "Antisera cross-react strongly against unrelated p-aminophenyl antigens",
+          "likelyCause": "Aromatic azo spacer acts as a dominant haptenic neo-epitope.",
+          "fix": "Include an anti-linker ELISA control; for modern vaccine studies, replace with spacer-free reductive amination or CDAP."
+        },
+        {
+          "problem": "Low reactivity or cleaved sugars on acidic/O-acetylated antigens",
+          "likelyCause": "Harsh pH < 2 diazotization hydrolyzes sialic acids/ketals and pH 8.8 strips O-acetyls.",
+          "fix": "Use milder modern Tier 1/2 chemistries (reductive amination, CDAP, EDC, or SPAAC)."
+        }
+      ],
+      "safetyNotes": [
+        "NEVER dry or isolate solid aryldiazonium salts — they can be violently shock-sensitive and explosive! Keep strictly dilute, aqueous, and chilled (0–4 °C) at all times.",
+        "NaNO₂ is toxic and forms corrosive nitrous acid/NOₓ vapors with HCl; handle exclusively inside a certified fume hood with splash goggles and gloves. Do not pour strong nitrite wastes down un-neutralized acidic drains.",
+        "Not recommended for preclinical vaccine candidates intended for translational GMP progression."
+      ]
+    }
   }
 ]

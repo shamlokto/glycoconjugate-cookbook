@@ -72,10 +72,34 @@ REQUIRED_ENTRY_KEYS = {
     "citationMetrics",
     "papers",
     "protocol",
+    "benchGuide",
     "pros",
     "cons",
     "caveats",
 }
+
+VALID_FEASIBILITY_LABELS: dict[str, str] = {
+    "microbiology-lab-ready": "Bench Ready (Microbiology Lab)",
+    "biochem-core-needed": "Biochem / Protein-Eng Core",
+    "synthetic-chem-specialist": "Synthetic Chemistry Specialist",
+}
+
+REQUIRED_BENCH_GUIDE_KEYS = {
+    "feasibility",
+    "feasibilityLabel",
+    "feasibilityNote",
+    "prerequisiteSkills",
+    "equipmentNeeded",
+    "reagentRecipes",
+    "workedExample",
+    "whatSuccessLooksLike",
+    "troubleshooting",
+    "safetyNotes",
+}
+
+REQUIRED_REAGENT_RECIPE_KEYS = {"name", "recipe"}
+REQUIRED_WORKED_EXAMPLE_KEYS = {"title", "summary", "inputs", "expectedYield"}
+REQUIRED_TROUBLESHOOTING_KEYS = {"problem", "likelyCause", "fix"}
 
 REQUIRED_INVENTOR_KEYS = {"name", "affiliation", "year", "contribution"}
 
@@ -206,6 +230,8 @@ PLACEHOLDER_RE = re.compile(
     re.IGNORECASE,
 )
 
+RAW_ENTITY_RE = re.compile(r"&(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);")
+
 STOPWORDS = {
     "a", "an", "the", "of", "in", "on", "for", "to", "and", "or", "by", "with",
     "from", "at", "as", "into", "via", "is", "are", "be", "using", "based",
@@ -315,6 +341,162 @@ def check_placeholders(text: str, loc: str, errors: list[str]) -> None:
     hits = sorted({m.group(0) for m in PLACEHOLDER_RE.finditer(text)})
     if hits:
         errors.append(f"{loc}: placeholder token(s) detected: {', '.join(hits)}")
+
+
+def check_raw_entities_recursive(obj: Any, loc: str, errors: list[str]) -> None:
+    if isinstance(obj, str):
+        hits = sorted({m.group(0) for m in RAW_ENTITY_RE.finditer(obj)})
+        if hits:
+            errors.append(f"{loc}: raw HTML entity detected ({', '.join(hits)}); use real Unicode")
+    elif isinstance(obj, list):
+        for i, item in enumerate(obj):
+            check_raw_entities_recursive(item, f"{loc}[{i}]", errors)
+    elif isinstance(obj, dict):
+        for k, v in obj.items():
+            check_raw_entities_recursive(v, f"{loc}.{k}", errors)
+
+
+def validate_bench_guide(
+    bg: Any,
+    ctx: str,
+    errors: list[str],
+    warnings: list[str],
+) -> None:
+    if not isinstance(bg, dict):
+        errors.append(f"{ctx} 'benchGuide' must be an object")
+        return
+
+    bmiss = REQUIRED_BENCH_GUIDE_KEYS - set(bg.keys())
+    if bmiss:
+        errors.append(f"{ctx}.benchGuide missing keys: {sorted(bmiss)}")
+
+    feas = bg.get("feasibility")
+    if feas not in VALID_FEASIBILITY_LABELS:
+        errors.append(
+            f"{ctx}.benchGuide.feasibility invalid: {feas!r} "
+            f"(must be one of {sorted(VALID_FEASIBILITY_LABELS)})"
+        )
+    else:
+        flabel = bg.get("feasibilityLabel")
+        expected_flabel = VALID_FEASIBILITY_LABELS[feas]
+        if flabel != expected_flabel:
+            errors.append(
+                f"{ctx}.benchGuide.feasibilityLabel mismatch for {feas!r}: "
+                f"got {flabel!r}, expected {expected_flabel!r}"
+            )
+
+    fnote = bg.get("feasibilityNote")
+    if not isinstance(fnote, str) or not fnote.strip():
+        errors.append(f"{ctx}.benchGuide.feasibilityNote must be a non-empty string")
+    else:
+        check_placeholders(fnote, f"{ctx}.benchGuide.feasibilityNote", errors)
+        check_html_balance(fnote, f"{ctx}.benchGuide.feasibilityNote", errors)
+        check_british_spelling(fnote, f"{ctx}.benchGuide.feasibilityNote", warnings)
+
+    for list_key, min_len in (
+        ("prerequisiteSkills", 2),
+        ("equipmentNeeded", 3),
+        ("whatSuccessLooksLike", 3),
+        ("safetyNotes", 2),
+    ):
+        lv = bg.get(list_key)
+        if not isinstance(lv, list) or len(lv) < min_len:
+            errors.append(
+                f"{ctx}.benchGuide.{list_key} must have at least {min_len} items "
+                f"(got {len(lv) if isinstance(lv, list) else type(lv).__name__})"
+            )
+        else:
+            for i, item in enumerate(lv):
+                iloc = f"{ctx}.benchGuide.{list_key}[{i}]"
+                if not isinstance(item, str) or not item.strip():
+                    errors.append(f"{iloc} must be a non-empty string")
+                else:
+                    check_placeholders(item, iloc, errors)
+                    check_html_balance(item, iloc, errors)
+                    check_british_spelling(item, iloc, warnings)
+
+    # reagentRecipes >= 3
+    rr = bg.get("reagentRecipes")
+    if not isinstance(rr, list) or len(rr) < 3:
+        errors.append(
+            f"{ctx}.benchGuide.reagentRecipes must have at least 3 items "
+            f"(got {len(rr) if isinstance(rr, list) else type(rr).__name__})"
+        )
+    else:
+        for i, rec in enumerate(rr):
+            rloc = f"{ctx}.benchGuide.reagentRecipes[{i}]"
+            if not isinstance(rec, dict):
+                errors.append(f"{rloc} must be an object")
+                continue
+            rmiss = REQUIRED_REAGENT_RECIPE_KEYS - set(rec.keys())
+            if rmiss:
+                errors.append(f"{rloc} missing keys: {sorted(rmiss)}")
+            for sk in ("name", "recipe"):
+                sv = rec.get(sk)
+                if not isinstance(sv, str) or not sv.strip():
+                    errors.append(f"{rloc}.{sk} must be a non-empty string")
+                else:
+                    check_placeholders(sv, f"{rloc}.{sk}", errors)
+                    check_html_balance(sv, f"{rloc}.{sk}", errors)
+                    check_british_spelling(sv, f"{rloc}.{sk}", warnings)
+
+    # workedExample
+    we = bg.get("workedExample")
+    if not isinstance(we, dict):
+        errors.append(f"{ctx}.benchGuide.workedExample must be an object")
+    else:
+        wloc = f"{ctx}.benchGuide.workedExample"
+        wmiss = REQUIRED_WORKED_EXAMPLE_KEYS - set(we.keys())
+        if wmiss:
+            errors.append(f"{wloc} missing keys: {sorted(wmiss)}")
+        for sk in ("title", "summary", "expectedYield"):
+            sv = we.get(sk)
+            if not isinstance(sv, str) or not sv.strip():
+                errors.append(f"{wloc}.{sk} must be a non-empty string")
+            else:
+                check_placeholders(sv, f"{wloc}.{sk}", errors)
+                check_html_balance(sv, f"{wloc}.{sk}", errors)
+                check_british_spelling(sv, f"{wloc}.{sk}", warnings)
+        inputs = we.get("inputs")
+        if not isinstance(inputs, list) or len(inputs) < 3:
+            errors.append(
+                f"{wloc}.inputs must have at least 3 items "
+                f"(got {len(inputs) if isinstance(inputs, list) else type(inputs).__name__})"
+            )
+        else:
+            for i, item in enumerate(inputs):
+                iloc = f"{wloc}.inputs[{i}]"
+                if not isinstance(item, str) or not item.strip():
+                    errors.append(f"{iloc} must be a non-empty string")
+                else:
+                    check_placeholders(item, iloc, errors)
+                    check_html_balance(item, iloc, errors)
+                    check_british_spelling(item, iloc, warnings)
+
+    # troubleshooting >= 3
+    tr = bg.get("troubleshooting")
+    if not isinstance(tr, list) or len(tr) < 3:
+        errors.append(
+            f"{ctx}.benchGuide.troubleshooting must have at least 3 items "
+            f"(got {len(tr) if isinstance(tr, list) else type(tr).__name__})"
+        )
+    else:
+        for i, item in enumerate(tr):
+            tloc = f"{ctx}.benchGuide.troubleshooting[{i}]"
+            if not isinstance(item, dict):
+                errors.append(f"{tloc} must be an object")
+                continue
+            tmiss = REQUIRED_TROUBLESHOOTING_KEYS - set(item.keys())
+            if tmiss:
+                errors.append(f"{tloc} missing keys: {sorted(tmiss)}")
+            for sk in ("problem", "likelyCause", "fix"):
+                sv = item.get(sk)
+                if not isinstance(sv, str) or not sv.strip():
+                    errors.append(f"{tloc}.{sk} must be a non-empty string")
+                else:
+                    check_placeholders(sv, f"{tloc}.{sk}", errors)
+                    check_html_balance(sv, f"{tloc}.{sk}", errors)
+                    check_british_spelling(sv, f"{tloc}.{sk}", warnings)
 
 
 def load_and_validate_slices(
@@ -593,6 +775,12 @@ def load_and_validate_slices(
                                 if sk in ("details", "title"):
                                     check_html_balance(sv, f"{sctx}.{sk}", errors)
                                     check_british_spelling(sv, f"{sctx}.{sk}", warnings)
+
+            # Raw HTML entity check across ALL string fields in this entry
+            check_raw_entities_recursive(entry, ctx, errors)
+
+            # Bench Guide
+            validate_bench_guide(entry.get("benchGuide"), ctx, errors, warnings)
 
             # Pros / Cons
             for pc_key in ("pros", "cons"):
@@ -919,6 +1107,9 @@ def compute_rankings_and_merge(
 
     cat_counts = Counter(e["categoryId"] for e in protocols_ranked)
     tier_counts = Counter(str(e["tier"]) for e in protocols_ranked)
+    feas_counts = Counter(
+        (e.get("benchGuide") or {}).get("feasibility", "unknown") for e in protocols_ranked
+    )
     retracted_count = sum(1 for s in sources_list if s["isRetracted"])
 
     generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -940,6 +1131,9 @@ def compute_rankings_and_merge(
             cat_id: cat_counts.get(cat_id, 0) for _, _, cat_id in EXPECTED_SLICES
         },
         "tierCounts": {str(t): tier_counts.get(str(t), 0) for t in (1, 2, 3, 4)},
+        "feasibilityCounts": {
+            fk: feas_counts.get(fk, 0) for fk in VALID_FEASIBILITY_LABELS
+        },
     }
 
     return {"meta": meta, "protocols": protocols_ranked}, sources_list

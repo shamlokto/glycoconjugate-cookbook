@@ -191,7 +191,73 @@
       "Large-scale supply of complex purified N-glycan oxazolines (often 10-30 eq. needed due to competing hydrolysis) drives high raw-material cost.",
       "EndoS/EndoS2 are highly selective for IgG Fc; remodeling non-IgG glycoproteins requires EndoA/EndoM/EndoF3/EndoD mutants, often with lower catalytic efficiency."
     ],
-    "caveats": "Because oxazolines are mildly electrophilic and acid-labile, reactions must be maintained at pH 7.0-7.4 and rigorously controlled against non-enzymatic lysine side reactions when large donor excesses are used. ENGase remodeling excels for homogeneous therapeutic antibodies and linker-defined glyco-ADCs rather than high-MW bacterial capsular polysaccharide vaccines."
+    "caveats": "Because oxazolines are mildly electrophilic and acid-labile, reactions must be maintained at pH 7.0-7.4 and rigorously controlled against non-enzymatic lysine side reactions when large donor excesses are used. ENGase remodeling excels for homogeneous therapeutic antibodies and linker-defined glyco-ADCs rather than high-MW bacterial capsular polysaccharide vaccines.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Requires recombinant EndoS/EndoS2 WT and glycosynthase mutant enzymes, synthetic/DMC-activated glycan oxazolines, Protein A affinity chromatography, and intact LC-ESI-MS to verify >95% remodeling.",
+      "prerequisiteSkills": [
+        "Intact antibody Protein A purification and rapid low-pH neutralization",
+        "Handling moisture- and acid-sensitive sugar oxazolines at 0–4 °C",
+        "Deconvoluted intact/reduced LC-ESI-MS monitoring of IgG Fc Asn297 glycoforms"
+      ],
+      "equipmentNeeded": [
+        "Temperature-controlled thermomixer (0 °C ice bath, 25–37 °C reaction)",
+        "FPLC or gravity Protein A affinity column (1–5 mL MabSelect SuRe) and desalting columns",
+        "Freeze-dryer/lyophilizer (for storing purified glycan oxazoline donors dry at −80 °C)",
+        "High-resolution intact LC-ESI-MS (Q-TOF or Orbitrap) and optional HILIC-FLD"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Aqueous DMC Glycan Oxazoline Prep (10 mg Free N-Glycan Scale)",
+          "recipe": "Dissolve 10 mg unprotected reducing-GlcNAc N-glycan (e.g., S2G2, MW ≈ 2,223 Da = 4.5 µmol) in 200 µL water on ice; add 25 µL triethylamine (Et3N, ~180 µmol, ~40 eq.) and 15 mg DMC (2-chloro-1,3-dimethylimidazolinium chloride, MW 169.05 = 89 µmol, ~20 eq.). Stir strictly at 0 °C for 1 h. Desalt immediately on Sephadex G-25 (1% Et3N or dilute NH4OH pH 8.5 mobile phase — NEVER acidic water!), lyophilize immediately, store dry at −80 °C (use within 1–2 weeks)."
+        },
+        {
+          "name": "Trimming & Transglycosylation Buffer (100 mL)",
+          "recipe": "50 mM Tris-HCl, 100 mM NaCl, adjust strictly to pH 7.4 (trimming) or pH 7.2 (transglycosylation — avoid pH <6.5 which destroys oxazolines!). Filter (0.22 µm), store at 4 °C (1 month)."
+        },
+        {
+          "name": "Protein A Elution & Immediate Neutralization Set",
+          "recipe": "Elution: 100 mM glycine-HCl pH 3.4 (100 mL). Neutralizer: 1 M Tris-HCl pH 9.0 (20 mL); pre-add 100 µL per 1 mL fraction to neutralize within seconds and protect terminal sialic acids."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5.0 mg Homogeneous S2G2-Remodeled IgG1 Antibody",
+        "summary": "1) Dilute 5.0 mg native human IgG1 (MW 150 kDa = 33.3 nmol antibody; 66.7 nmol Fc Asn297 glycan sites) to 10 mg/mL (500 µL total) in 50 mM Tris-HCl pH 7.4, 100 mM NaCl inside a 1.5 mL tube. 2) Add 33.3 µg WT EndoS2 (1:150 w/w; e.g., 6.7 µL of 5.0 mg/mL stock; optionally add 50 µg <em>Lactobacillus casei</em> AlfC α-fucosidase to remove core fucose). Incubate at 37 °C, 300 rpm for 1.5 h. Check complete trimming to GlcNAc-IgG by reduced LC-MS (zero residual native glycoforms). 3) Bind immediately onto a 1 mL Protein A column at 4 °C; wash thoroughly with 15 CV (15 mL) cold PBS pH 7.4 (critical: eliminates EVERY trace of WT EndoS2 hydrolase to prevent product re-hydrolysis!). Elute rapidly in 100 mM glycine-HCl pH 3.4 into tubes containing 10% (v/v) 1 M Tris-HCl pH 9.0; check pH 7.2 and buffer-exchange into 50 mM Tris-HCl pH 7.2 (500 µL, ~10 mg/mL, assume ~4.5 mg / 60 nmol Asn297 sites recovered). 4) Add 90 µg EndoS2-D184M glycosynthase (2% w/w; 18 µL of 5.0 mg/mL stock). Prepare S2G2-oxazoline (MW ≈ 2,205 Da; target 20× eq. per Asn297 site = 1.20 µmol = 2.65 mg) as a 20 mM aqueous stock (44.1 mg/mL in ice-cold pH 7.4 buffer, prepared right before use = 60 µL total). Add in two portions (30 µL at t = 0, 30 µL at t = 30 min) to outcompete spontaneous oxazoline hydrolysis. Incubate at 30 °C, 300 rpm for 60–90 min; verify >95% conversion by reduced LC-MS. 5) Bind remodeled IgG1 to a dedicated clean Protein A column (NEVER reuse the WT EndoS2 column!), wash 15 CV PBS pH 7.4 to remove EndoS2-D184M and hydrolyzed free glycan, elute with rapid neutralization, and exchange into PBS pH 6.8–7.2 (Amicon Ultra-4, 30 kDa MWCO).",
+        "inputs": [
+          "5.0 mg intact human IgG1 (33.3 nmol; 66.7 nmol Asn297 sites) at 10 mg/mL (500 µL)",
+          "33.3 µg WT EndoS2 (1:150 w/w) for trimming + dedicated WT-free Protein A cleanup",
+          "90 µg EndoS2-D184M glycosynthase (2% w/w) + 2.65 mg (1.20 µmol, 20 eq./site) freshly dissolved S2G2-oxazoline (2 × 30 µL of 20 mM stock)"
+        ],
+        "expectedYield": "3.5–4.3 mg homogeneous single-glycoform IgG1 (70–86% protein recovery; >95% Asn297 conversion to S2G2; exact 2.0 glycans/IgG molecule)."
+      },
+      "whatSuccessLooksLike": [
+        "Reduced LC-ESI-MS heavy-chain spectrum collapses from heterogeneous G0F/G1F/G2F peaks to a single GlcNAc-HC intermediate (+203 Da) after step 2, then >95% single S2G2-HC peak (+2,408 Da vs deglycosylated HC) after step 4.",
+        "No-enzyme control (GlcNAc-IgG + oxazoline alone) shows <2% non-enzymatic lysine glycation, proving strictly enzymatic Asn297 remodeling.",
+        "SEC-HPLC shows ≥97% intact monomeric IgG1 with preserved antigen-binding affinity and expected FcγRIIIa/FcRn binding shift."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Remodeling stalls at 30–50% or product disappears after 60 min",
+          "likelyCause": "Trace WT EndoS2 carried over into the transglycosylation step (re-hydrolyzing product) or oxazoline degraded in storage/acidic buffer.",
+          "fix": "Use two separate Protein A columns (one strictly for WT trimming, one strictly for glycosynthase cleanup), wash ≥15–20 CV, keep pH 7.0–7.4, and prepare fresh oxazoline aliquots stored dry at −80 °C."
+        },
+        {
+          "problem": "Extra +2,205 Da peaks on light chain or non-Asn297 heavy-chain peptides",
+          "likelyCause": "Non-enzymatic electrophilic glycation of surface lysines driven by excessive oxazoline concentration or prolonged >30 °C incubation.",
+          "fix": "Add oxazoline portionwise (2–3 aliquots of 5–10 eq./site), stop promptly once LC-MS hits >95%, and run a no-enzyme control to quantify background."
+        },
+        {
+          "problem": "Incomplete trimming of fucosylated core or non-IgG substrate",
+          "likelyCause": "EndoS/EndoS2 are highly selective for IgG Fc; steric clash with core fucose slows remodeling unless paired with AlfC.",
+          "fix": "Co-incubate WT EndoS2 with <em>L. casei</em> AlfC for afucosylation; for non-IgG glycoproteins switch to EndoA/EndoM/EndoF3 glycosynthase mutants."
+        }
+      ],
+      "safetyNotes": [
+        "Handle DMC (2-chloro-1,3-dimethylimidazolinium chloride) and triethylamine (Et3N) inside a certified chemical fume hood with nitrile gloves and splash goggles — both are corrosive and irritating to eyes/airways.",
+        "Human-derived or therapeutic IgG stocks should follow standard laboratory chemical/biological hygiene; dispose of Et3N/organic desalting waste in regulated chemical waste."
+      ]
+    }
   },
   {
     "id": "opme-capsular-polymerase",
@@ -452,7 +518,73 @@
       "High cost of stoichiometric nucleotide sugars (UDP-/CMP-/CDP-sugars) unless paired with efficient cofactor-regeneration modules.",
       "Enzymatic synthesis produces the glycan antigen only; a separate downstream conjugation step is still needed to attach the carrier protein."
     ],
-    "caveats": "OPME and capsule polymerase workflows decouple antigen synthesis from pathogenic fermentation and offer exceptional control over O-acetylation and DP—even enabling enzymatic total synthesis of MenA, MenX, and Hib—but remain bottlenecked by enzyme discovery for structurally diverse pathogens such as the >90 <em>Streptococcus pneumoniae</em> serotypes. Note that the seminal 1991 <strong>Yoshitaka Ichikawa</strong> and <strong>Chi-Huey Wong</strong> paper is indexed in OpenAlex without a PubMed PMID."
+    "caveats": "OPME and capsule polymerase workflows decouple antigen synthesis from pathogenic fermentation and offer exceptional control over O-acetylation and DP—even enabling enzymatic total synthesis of MenA, MenX, and Hib—but remain bottlenecked by enzyme discovery for structurally diverse pathogens such as the >90 <em>Streptococcus pneumoniae</em> serotypes. Note that the seminal 1991 <strong>Yoshitaka Ichikawa</strong> and <strong>Chi-Huey Wong</strong> paper is indexed in OpenAlex without a PubMed PMID.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Requires recombinantly expressed, purified bacterial capsule polymerases (e.g., MenA CsaB + CsaC, MenX CsxA, or Hib Bcs3), expensive UDP-/CDP-sugar donors, and HPAEC-PAD or 1H/31P NMR verification.",
+      "prerequisiteSkills": [
+        "Recombinant enzyme expression/purification and kinetic activity monitoring by HPLC/AEC",
+        "Handling Mg2+-dependent nucleotide-sugar reactions at neutral pH to protect phosphodiester repeats",
+        "Preparative anion-exchange (AEX) DP fractionation and downstream CRM197 coupling"
+      ],
+      "equipmentNeeded": [
+        "Thermomixer/water bath (25–37 °C) and analytical HPLC (anion-exchange UV 260 nm or HPAEC-PAD)",
+        "FPLC with Mono Q / HiTrap Q HP (for DP sizing) and HiPrep desalting / Bio-Gel P-2 columns",
+        "Lyophilizer and refrigerated centrifuge (Amicon Ultra 10–30 kDa MWCO)",
+        "Access to 1H/31P NMR spectrometer (verifying stereochemistry, phosphodiester bonds, and O-acetylation)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "OPME / Polymerase Reaction Buffer (10×, 50 mL)",
+          "recipe": "500 mM Tris-HCl (or HEPES-NaOH), pH 7.6, 150 mM MgCl2 (1.52 g MgCl2·6H2O). Filter (0.22 µm), store at 4 °C (3 months). Working 1× buffer: 50 mM Tris pH 7.6, 15 mM MgCl2."
+        },
+        {
+          "name": "Nucleotide-Sugar Donor Stock (100 mM UDP-ManNAc or UDP-GlcNAc)",
+          "recipe": "For MenA (CsaB): dissolve 32.6 mg UDP-ManNAc disodium salt (MW ≈ 651.3 g/mol) in 500 µL ultrapure water (100 mM). For MenX (CsxA): use UDP-GlcNAc (same MW). Aliquot 50 µL, store at −80 °C (6 months); avoid freeze–thaw cycles."
+        },
+        {
+          "name": "Acetyl-CoA Stock for MenA CsaC O-Acetylation (50 mM)",
+          "recipe": "Dissolve 20.2 mg acetyl-CoA trilithium/sodium salt (MW ≈ 809.6 g/mol, anhydrous basis) in 500 µL cold water (adjust to pH 6.0 if needed for stability); store single-use aliquots at −80 °C."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1.0 mL Cell-Free MenA Oligosaccharide (DP ≈ 15–20) with CsaB + CsaC O-Acetylation",
+        "summary": "1) Assemble a 1.0 mL reaction in a 2.0 mL tube on ice: 100 µL 10× polymerase buffer (50 mM Tris-HCl pH 7.6, 15 mM MgCl2 final), 200 µL of 100 mM UDP-ManNAc (20 µmol = 20 mM final = 13.0 mg donor; or 20 mM UDP-GlcNAc + CsaA epimerase), 20 µL of 50 mM reducing-end aminohexyl-linker primer (1.0 µmol = 1.0 mM final; <strong>donor:primer = 20:1</strong> programs target DP ≈ 15–20!), 5 µL inorganic pyrophosphatase PmPpA (0.5 U), and 100 µg purified recombinant MenA capsule polymerase CsaB (e.g., 20 µL of 5 mg/mL stock). Bring to 1.0 mL with ultrapure water (655 µL); verify pH 7.5–7.6. 2) Incubate at 30 °C, 300 rpm for 4–6 h while pulling 5 µL aliquots to track UMP release vs UDP-ManNAc depletion by AEC-HPLC (UV 260 nm). 3) Enzymatic O-acetylation: once UDP-ManNAc is ≥90% consumed, adjust pH gently to <strong>7.2</strong> (protects O-acetyl groups!) with dilute Tris/HCl; add 300 µL of 50 mM acetyl-CoA (15 µmol = 0.75 eq. per ManNAc-P repeat; targets physiological ~60–75% O-Ac occupancy) and 100 µg purified recombinant <strong>CsaC</strong> O-acetyltransferase (20 µL of 5 mg/mL). Incubate at 25 °C for 2 h (strictly avoid pH >8.0!). 4) Quench/remove His-tagged enzymes by spinning through an Amicon Ultra-4 (30 kDa MWCO, 4,000 × g, 4 °C) — collect <strong>filtrate</strong> containing DP 15–20 oligosaccharide (~4.5–6 kDa) while enzymes remain in the retentate! (For high-MW polymeric CPS >30 kDa, omit MWCO filtration and capture His-tagged enzymes on Ni-NTA instead.) 5) Purify and narrow DP dispersity on Mono Q 5/50 GL (0–600 mM NaCl in 20 mM Tris pH 7.0, 4 °C), pool the DP 15–20 peak, desalt on Bio-Gel P-2 / Sephadex G-25 in water (or 5 mM NH4HCO3 pH 7.0), lyophilize, and confirm intact α1,6-ManNAc-1-phosphate + O-Ac by 1H/31P NMR before coupling to CRM197 via mild SIDEA/PNP ester.",
+        "inputs": [
+          "1.0 µmol (20 µL of 50 mM) linker-bearing priming oligosaccharide (target DP ≈ 20)",
+          "20 µmol (200 µL of 100 mM; 13.0 mg) UDP-ManNAc + 100 µg purified CsaB + 0.5 U PmPpA in 1.0 mL Tris/MgCl2 pH 7.6",
+          "15 µmol (300 µL of 50 mM) acetyl-CoA + 100 µg purified CsaC O-acetyltransferase at pH 7.2"
+        ],
+        "expectedYield": "3.5–5.0 mg purified O-acetylated MenA DP 15–20 oligosaccharide (theoretical max ~5.7–6.0 mg including phosphate & ~70% O-Ac; 60–85% isolated yield post-AEX/desalting), completely pathogen- and endotoxin-free."
+      },
+      "whatSuccessLooksLike": [
+        "AEC-HPLC (UV 260 nm) shows >90% conversion of UDP-ManNAc to UMP byproduct and a clean, bell-shaped DP 15–20 ladder centered near the programmed 20:1 donor:primer ratio.",
+        "1H and 31P NMR overlays with native MenA CPS, confirming α1,6-phosphodiester resonances and characteristic C3/C4 O-acetyl methyl signals (~2.0–2.2 ppm).",
+        "Downstream LAL assay confirms negligible endotoxin (<0.05 EU/µg glycan) — dramatically cleaner than fermentation-derived MenA CPS."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Very broad DP distribution or spontaneous primer-independent polymerization",
+          "likelyCause": "Contaminating endogenous donor/primer in the enzyme prep, suboptimal donor:primer ratio, or distributive enzyme dissociation.",
+          "fix": "Run a no-primer negative control; dialyze/SEC-polish CsaB to remove residual oligosaccharides, add inorganic pyrophosphatase, or immobilize polymerase on beads (solid-phase controlled synthesis)."
+        },
+        {
+          "problem": "Low O-acetylation (<30%) after CsaC incubation",
+          "likelyCause": "pH crept above 7.8 (hydrolyzing acetyl-CoA and newly installed O-acetyls) or acetyl-CoA degraded during storage.",
+          "fix": "Use freshly thawed −80 °C acetyl-CoA aliquots, monitor pH strictly at 7.0–7.3, and purify/lyophilize promptly at 4 °C."
+        },
+        {
+          "problem": "Target <em>Streptococcus pneumoniae</em> serotype lacks an available polymerase",
+          "likelyCause": "Complex multi-branched Gram-positive CPS polymerases remain largely uncharacterized recombinantly.",
+          "fix": "Source native CPS (paired with mild chemical conjugation or PglS in vivo bioconjugation) or evaluate automated glycan assembly (<code>synthetic-oligosaccharide-aga</code>) for minimal protective oligomers."
+        }
+      ],
+      "safetyNotes": [
+        "Cell-free polymerase synthesis completely eliminates BSL-2/BSL-3 pathogenic fermentation (<em>Neisseria meningitidis</em>, <em>Haemophilus influenzae</em> type b) — standard BSL-1 bench hygiene applies once enzymes are purified.",
+        "Verify absence of residual host DNA/LPS from the <em>E. coli</em> expression prep before conjugating synthetic CPS for mouse immunization."
+      ]
+    }
   },
   {
     "id": "sortase-a-transpeptidation",
@@ -669,7 +801,78 @@
       "Restricted primarily to exposed N- or C-termini (typically 1-2 glycans per carrier), which can be too low a saccharide-to-protein valence for traditional multivalent antibacterial CPS vaccines without branched/dendrimeric carriers.",
       "Leaves a permanent 5-6 amino acid LPXTGG scar motif (potentially immunogenic in repeat-dose therapeutics) and requires pre-synthesizing a peptide-linked glycan."
     ],
-    "caveats": "SrtA requires pre-installing an oligoglycine or LPXTG peptide linker on the carbohydrate before ligation, meaning it handles chemoenzymatic conjugation rather than unmodified native polysaccharides. For high-valency bacterial CPS vaccines (where 5-15 chains per carrier are typically preferred), terminal-only sortagging often needs a multivalent scaffold (such as VLPs or self-assembling nanoparticles)."
+    "caveats": "SrtA requires pre-installing an oligoglycine or LPXTG peptide linker on the carbohydrate before ligation, meaning it handles chemoenzymatic conjugation rather than unmodified native polysaccharides. For high-valency bacterial CPS vaccines (where 5-15 chains per carrier are typically preferred), terminal-only sortagging often needs a multivalent scaffold (such as VLPs or self-assembling nanoparticles).",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Exceptionally approachable for microbiology labs — eSrtA (SrtA5*) is widely available (Addgene/commercial), requires only a neutral Tris/NaCl/CaCl2 buffer in a microcentrifuge tube, and cleans up in one subtractive Ni-NTA step.",
+      "prerequisiteSkills": [
+        "Pipetting accurate µL volumes and running Tris-buffered (phosphate-free) enzymatic reactions",
+        "Spin desalting (Zeba) and subtractive Ni-NTA affinity cleanup",
+        "SDS-PAGE band-shift kinetics and Amicon centrifugal buffer exchange"
+      ],
+      "equipmentNeeded": [
+        "Thermomixer or heat block (25–30 °C, 300 rpm) and microcentrifuge tubes (1.5 mL)",
+        "Refrigerated centrifuge (4,000 × g for Amicon Ultra-4 and Zeba spin columns)",
+        "Ni-NTA agarose (1 mL spin/gravity column) and SDS-PAGE system",
+        "Spectrophotometer (A280 / BCA) and optional MALDI-TOF / intact ESI-MS"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "10× Sortagging Buffer — Phosphate-Free! (50 mL)",
+          "recipe": "3.029 g Tris base (500 mM), 4.383 g NaCl (1.5 M), 0.735 g CaCl2·2H2O (100 mM) in 40 mL water; adjust to pH 7.5 with HCl and bring to 50 mL. Filter (0.22 µm), store at 4 °C (3 months). Working 1× buffer: 50 mM Tris-HCl pH 7.5, 150 mM NaCl, 10 mM CaCl2. NEVER use PBS — calcium phosphate precipitates instantly!"
+        },
+        {
+          "name": "His6-eSrtA (SrtA5*) Stock (5.0 mg/mL, ~278 µM)",
+          "recipe": "Purify recombinant pentamutant His6-eSrtA (MW ≈ 18.0 kDa) from <em>E. coli</em> BL21(DE3) in 50 mM Tris-HCl pH 7.5, 150 mM NaCl, 10% (v/v) glycerol. Aliquot 50 µL, flash-freeze in liquid N2, store at −80 °C (≥1 year; avoid >3 freeze–thaw cycles)."
+        },
+        {
+          "name": "GGG-Oligosaccharide Nucleophile Stock (10 mM)",
+          "recipe": "For a 2.0 kDa GGG-glycan (MW = 2,000 g/mol): dissolve 2.0 mg lyophilized solid in 100 µL ultrapure water (20 mg/mL = 10 mM). Store at −20 °C (3–6 months). Confirm neutral pH with pH paper so it does not acidify the reaction."
+        },
+        {
+          "name": "Ca2+-Free Subtractive Ni-NTA Wash Buffer (100 mL)",
+          "recipe": "50 mM Tris-HCl pH 7.5, 150 mM NaCl, 10 mM imidazole (0.068 g). Filter (0.22 µm), store at 4 °C (1 month). Keep EDTA out of this buffer so Ni2+ stays on the agarose resin during subtractive cleanup."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5.0 mg CRM197-GS-LPETG-His6 + 10× GGG-Oligosaccharide (1.0 mL Reaction)",
+        "summary": "1) Buffer-exchange CRM197-GS-LPETG-His6 (MW = 60.0 kDa) into Ca2+-free 50 mM Tris-HCl pH 7.5, 150 mM NaCl at 10.0 mg/mL (5.0 mg = 83.3 nmol). 2) Assemble a <strong>1.0 mL</strong> reaction inside a 1.5 mL microcentrifuge tube (exact pipetting sum = 1,000.0 µL): add <strong>286.7 µL</strong> ultrapure water, <strong>100.0 µL</strong> 10× sortagging buffer (final 50 mM Tris pH 7.5, 150 mM NaCl, 10 mM CaCl2), <strong>500.0 µL</strong> carrier stock (5.0 mg = 83.3 nmol = 83.3 µM final), and <strong>83.3 µL</strong> of 10 mM GGG-oligosaccharide (833.3 nmol = 1.67 mg = <strong>10× molar excess</strong>). Mix gently and check pH = 7.5 with a narrow-range strip. 3) Start reaction by adding <strong>30.0 µL</strong> of 5.0 mg/mL His6-eSrtA (150 µg = 8.33 nmol = <strong>0.1 molar eq.</strong>). Incubate at 25 °C (or 30 °C), 300 rpm for <strong>2 h</strong>. Pull 5 µL aliquots at 0, 30, 60, and 120 min into 5 µL 2× Laemmli dye + 20 mM EDTA to track kinetics by SDS-PAGE before reversible hydrolysis erodes yield! 4) <strong>Stop & remove Ca2+ (avoids EDTA stripping Ni-NTA!):</strong> immediately pass the 1.0 mL reaction through a chilled 5 mL Zeba spin desalting column (7 kDa MWCO, pre-equilibrated in Ca2+-free 50 mM Tris pH 7.5, 150 mM NaCl, 10 mM imidazole; 1,000 × g, 2 min, 4 °C). (Alternatively, quench with 25 µL 0.5 M EDTA ONLY if using EDTA-resistant Ni Sepharose excel resin.) 5) Subtractive Ni-NTA cleanup: incubate the Ca2+-free eluate with <strong>0.5 mL</strong> settled Ni-NTA agarose in a 5 mL spin/gravity column for 30 min at 4 °C with end-over-end rotation. Drain <strong>flow-through</strong> + 2 × 0.5 mL washes (Ca2+-free wash buffer): successfully ligated CRM197-LPET-GGG-glycan <strong>lacks <code>-G-His6</code></strong> and flows straight through, while unreacted CRM197-LPETG-His6 AND His6-eSrtA remain bound! 6) Clear excess free GGG-oligosaccharide and cleaved <code>G-His6</code> peptide (~0.9 kDa) via Amicon Ultra-4 (30 kDa MWCO, 4,000 × g, 4 °C): run 6 × 3.5 mL washes in sterile PBS pH 7.2–7.4 (>10^4-fold small-molecule clearance). Filter through 0.22 µm PVDF and verify by SDS-PAGE (plus intact MS if available).",
+        "inputs": [
+          "500.0 µL CRM197-GS-LPETG-His6 (10.0 mg/mL = 5.0 mg = 83.3 nmol; 83.3 µM final)",
+          "83.3 µL GGG-oligosaccharide (10 mM, 2.0 kDa = 1.67 mg = 833.3 nmol; 10× molar eq.)",
+          "30.0 µL His6-eSrtA (5.0 mg/mL = 150 µg = 8.33 nmol; 0.1 molar eq.)",
+          "100.0 µL 10× phosphate-free sortagging buffer + 286.7 µL water (total = 1,000.0 µL)"
+        ],
+        "expectedYield": "3.5–4.5 mg purified site-specific conjugate (70–90% mass recovery; 75–90% ligation conversion). At 1:1 loading of a 2.0 kDa glycan onto 60 kDa carrier, PS:protein mass ratio ≈ 0.033:1 (w/w) (for a 15 kDa fragment, ≈0.25:1 w/w)."
+      },
+      "whatSuccessLooksLike": [
+        "Reaction stays crystal clear throughout (no cloudy white calcium phosphate precipitate) and shows progressive time-dependent conversion on SDS-PAGE over 30–120 min.",
+        "Subtractive Ni-NTA flow-through contains clean conjugate depleted of both the ~18 kDa His6-eSrtA band and the anti-His6-reactive unreacted carrier.",
+        "Intact ESI-MS / MALDI-TOF confirms exact single mass shift (loss of <code>-G-His6</code> + gain of <code>GGG-glycan</code>), with zero internal lysine modification and preserved O-acetyl epitopes."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Cloudy white precipitate appears upon adding 10× sortagging buffer",
+          "likelyCause": "Carrier or glycan stock contained residual phosphate buffer (PBS), which precipitates Ca2+ as Ca3(PO4)2.",
+          "fix": "Always desalt/buffer-exchange all components into Tris-HCl or HEPES (pH 7.5) before adding CaCl2, or switch to a Ca2+-independent eSrtA mutant."
+        },
+        {
+          "problem": "Conversion peaks at 40% then drops back down over time",
+          "likelyCause": "Reversible SrtA transpeptidation and competing water hydrolysis converting the acyl-enzyme intermediate into dead-end LPET-OH.",
+          "fix": "Halt the reaction at the kinetic optimum (60–120 min with eSrtA), increase GGG-glycan excess to 15–20×, or perform reactions inside a dialysis cassette to remove cleaved <code>G-His6</code> leaving peptide."
+        },
+        {
+          "problem": "His6-eSrtA and unreacted carrier leak into the flow-through during Ni-NTA cleanup",
+          "likelyCause": "Reaction was quenched with EDTA before loading onto standard Ni-NTA agarose, stripping Ni2+ ions off the resin.",
+          "fix": "Remove Ca2+ by quick Zeba spin desalting instead of adding EDTA, or use EDTA-tolerant Ni Sepharose excel resin."
+        }
+      ],
+      "safetyNotes": [
+        "Very safe aqueous enzymatic workflow — no volatile toxins, oxidants, or heavy metals; handle <em>Staphylococcus aureus</em>-derived recombinant eSrtA (BSL-1 expression) under standard lab hygiene.",
+        "For mouse studies, verify LAL endotoxin on both recombinant carrier and eSrtA (apply Triton X-114 washing during protein prep) and sterile-filter the final PBS conjugate (0.22 µm)."
+      ]
+    }
   },
   {
     "id": "microbial-transglutaminase-conjugation",
@@ -856,7 +1059,78 @@
       "Risk of unintended intra- or intermolecular Gln-Lys protein cross-linking and Gln deamidation if amine excess or pH is suboptimal.",
       "Substrate specificity depends on local protein flexibility rather than a strict rigid sequence motif, so each new carrier protein requires empirical mapping/Q-tag optimization."
     ],
-    "caveats": "Crude commercial mTGase preparations frequently contain bacterial proteases and dextrin fillers; always use purified recombinant mTGase for vaccine or biotherapeutic conjugation. When conjugating large polysaccharides directly, steric hindrance around the mTGase active site often favors a two-step chemoenzymatic strategy (mTGase installation of a small amine-azide/DBCO linker followed by SPAAC)."
+    "caveats": "Crude commercial mTGase preparations frequently contain bacterial proteases and dextrin fillers; always use purified recombinant mTGase for vaccine or biotherapeutic conjugation. When conjugating large polysaccharides directly, steric hindrance around the mTGase active site often favors a two-step chemoenzymatic strategy (mTGase installation of a small amine-azide/DBCO linker followed by SPAAC).",
+    "benchGuide": {
+      "feasibility": "microbiology-lab-ready",
+      "feasibilityLabel": "Bench Ready (Microbiology Lab)",
+      "feasibilityNote": "Highly practical in a standard microbiology/biochem lab — purified recombinant <em>Streptomyces mobaraensis</em> mTGase is inexpensive, Ca2+-independent, works in ordinary PBS/HEPES tubes, and separates cleanly from CRM197 on HiTrap Q.",
+      "prerequisiteSkills": [
+        "Accurate µL pipetting and neutral-pH enzyme incubation (no Ca2+ or toxic reagents)",
+        "Ion-exchange (HiTrap Q HP) or Amicon spin purification to separate 38 kDa mTGase from 58.4 kDa CRM197",
+        "SDS-PAGE check for absence of high-MW dimer/multimer cross-linking"
+      ],
+      "equipmentNeeded": [
+        "Thermomixer (25–37 °C, 300 rpm) and 1.5 mL microcentrifuge tubes",
+        "FPLC with 1 mL HiTrap Q HP (or Capto Q) anion-exchange column and PBS buffer",
+        "Refrigerated centrifuge (4,000 × g) with Amicon Ultra-4 (30 kDa MWCO) filters",
+        "SDS-PAGE system, UV-Vis/BCA reader, and access to intact ESI-MS"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "10× mTGase Reaction Buffer (50 mL, Ca2+-Free)",
+          "recipe": "5.958 g HEPES (500 mM; or 3.029 g Tris base) + 4.383 g NaCl (1.5 M) in 40 mL water; adjust strictly to <strong>pH 7.0</strong> with NaOH/HCl, bring to 50 mL. Filter (0.22 µm), store at 4 °C (3 months). Working 1× buffer: 50 mM HEPES pH 7.0, 150 mM NaCl."
+        },
+        {
+          "name": "Purified Recombinant mTGase Stock (2.0 mg/mL ≈ 40 U/mL)",
+          "recipe": "Use <strong>chromatographically purified recombinant</strong> <em>S. mobaraensis</em> mTGase (NEVER crude food-grade powder containing dextrins and proteases!). Reconstitute/dilute to 2.0 mg/mL (specific activity ~20 U/mg) in 50 mM HEPES pH 7.0, 150 mM NaCl, 10% glycerol. Aliquot 50 µL, store at −80 °C (≥1 year). Verify activity with Z-Gln-Gly/hydroxylamine assay if stored long term."
+        },
+        {
+          "name": "Amine-PEG4-Azide Linker Stock (50 mM, Two-Step Route)",
+          "recipe": "Dissolve 13.12 mg amine-PEG4-azide (MW = 262.3 g/mol) in 1.0 mL ultrapure water (50 mM). Aliquot and store at −20 °C (6 months). (Alternative direct 1-step route: 10 mM aqueous stock of a 2.0 kDa amine-oligosaccharide = 20 mg/mL.)"
+        },
+        {
+          "name": "HiTrap Q HP Separation Buffers (pH 7.2)",
+          "recipe": "Buffer A (250 mL): 20 mM Tris-HCl pH 7.2. Buffer B (250 mL): 20 mM Tris-HCl pH 7.2, 1.0 M NaCl. Filter (0.22 µm), degas, store at 4 °C. At pH 7.2, mTGase (pI ~8.9) flows through while CRM197 (pI ~5.9) binds and elutes cleanly!"
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5.0 mg CRM197 Site-Selective mTGase Activation (2-Step Ready for Any DBCO-CPS)",
+        "summary": "1) Assemble a <strong>1.0 mL</strong> reaction in a 1.5 mL microcentrifuge tube (exact pipetting sum = 1,000.0 µL): add <strong>315.8 µL</strong> ultrapure water, <strong>100.0 µL</strong> 10× reaction buffer (final 50 mM HEPES pH 7.0, 150 mM NaCl), <strong>500.0 µL</strong> CRM197 stock (10.0 mg/mL = <strong>5.0 mg = 85.62 nmol</strong>; MW 58.4 kDa; 85.6 µM final), and <strong>34.2 µL</strong> of 50 mM amine-PEG4-azide (<strong>1.71 µmol = 0.449 mg = 20× molar excess</strong>, suppressing unwanted Gln–Lys self-cross-linking!). <em>(Direct 1-step option for a small 2.0 kDa amine-oligosaccharide at 10× eq.: swap linker for 85.6 µL of 10 mM glycan [= 1.71 mg] and adjust water to 264.4 µL.)</em> 2) Verify pH = 7.0 with a narrow-range pH strip. Initiate by adding <strong>50.0 µL</strong> purified recombinant mTGase stock (2.0 mg/mL = <strong>100 µg = 2.0 U</strong>, 1:50 w/w enzyme:carrier; final <strong>2.0 U/mL</strong>). 3) Incubate at <strong>30 °C, 300 rpm for 4 h</strong> (or 25 °C overnight; check 5 µL aliquot by SDS-PAGE to confirm zero protein-dimer band above ~115 kDa). 4) <strong>Separate mTGase from CRM197 by pI:</strong> dilute reaction 1:4 with 3.0 mL Buffer A (20 mM Tris-HCl pH 7.2) to lower NaCl <40 mM, load onto a 1 mL HiTrap Q HP column (flow 1 mL/min, 4 °C). Basic mTGase (pI ~8.9, ~38 kDa) flows straight through; acidic CRM197 (pI ~5.9, ~58.4 kDa) binds tightly and elutes cleanly with a 0–500 mM NaCl linear gradient over 15 CV. 5) Pool CRM197-azide fractions, wash away excess small-molecule amine-PEG4-azide using Amicon Ultra-4 (30 kDa MWCO, 5 × 3.5 mL PBS pH 7.2, 4,000 × g, 4 °C), and sterile-filter (0.22 µm). <em>(Optional Step 2 SPAAC coupling to Glc-reducing-end CPS: mix 4.0 mg [~68 nmol] CRM197-azide with 5× eq. [340 nmol = 6.8 mg] of 20 kDa DBCO-CPS in 1.0 mL PBS pH 7.2 at 22 °C overnight; polish on Superdex 200!)</em>",
+        "inputs": [
+          "500.0 µL CRM197 (10.0 mg/mL = 5.0 mg = 85.62 nmol; 85.6 µM final)",
+          "34.2 µL amine-PEG4-azide (50 mM = 1.71 µmol = 0.449 mg; 20× molar eq.)",
+          "50.0 µL purified recombinant <em>S. mobaraensis</em> mTGase (2.0 mg/mL = 2.0 U = 100 µg; 1:50 w/w)",
+          "100.0 µL 10× HEPES/NaCl pH 7.0 buffer + 315.8 µL water (total = 1,000.0 µL)"
+        ],
+        "expectedYield": "3.8–4.5 mg recovered CRM197-azide (76–90% mass recovery; typically 1–2 site-selective handles/CRM197, <5% cross-linked dimer). After Step 2 SPAAC with 20 kDa DBCO-CPS, typical PS:protein mass ratio ≈ 0.3–0.6:1 (w/w)."
+      },
+      "whatSuccessLooksLike": [
+        "SDS-PAGE shows intact ~58 kDa CRM197 monomer with <5% cross-linked dimer (~117 kDa) and zero proteolytic fragments (confirming protease-free recombinant mTGase).",
+        "HiTrap Q elution removes the ~38 kDa mTGase completely (confirmed in flow-through lane) and delivers crisp monomeric CRM197-azide.",
+        "Intact ESI-MS detects discrete +245 Da shift per incorporated amine-PEG4-azide (loss of NH3 [−17 Da] + gain of 262 Da linker), absent in the no-enzyme control."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "High-MW smear or heavy CRM197 dimer/oligomer formation on SDS-PAGE",
+          "likelyCause": "Amine-nucleophile excess too low, enzyme dose too high, or pH drifted above 7.8, favoring inter-protein Gln–Lys cross-linking.",
+          "fix": "Increase amine excess to 30–50× molar eq., lower mTGase to 0.5–1 U/mL, keep pH strictly 6.5–7.0, and shorten incubation to 2–4 h."
+        },
+        {
+          "problem": "CRM197 fragments into smaller bands during incubation",
+          "likelyCause": "Used crude commercial food-grade transglutaminase powder containing contaminating bacterial proteases.",
+          "fix": "Switch to chromatographically purified recombinant mTGase and check protease activity on BSA/CRM197 alone before running precious glycans."
+        },
+        {
+          "problem": "Negligible coupling when attempting direct 1-step conjugation of large (>20 kDa) bacterial CPS",
+          "likelyCause": "Steric hindrance around the mTGase active site blocks bulky polysaccharide chains from entering the catalytic tunnel.",
+          "fix": "Use the two-step workflow above: install small amine-PEG4-azide first with mTGase, then couple DBCO-functionalized CPS via copper-free SPAAC."
+        }
+      ],
+      "safetyNotes": [
+        "Avoid inhaling lyophilized mTGase powder (potential respiratory sensitizer/allergen); handle stock preparation gently and wear gloves/mask when weighing.",
+        "Keep azide-containing wastes (amine-PEG4-azide) away from heavy metals and strong acids; use low-endotoxin carrier and water stocks prior to mouse immunization."
+      ]
+    }
   },
   {
     "id": "fge-aldehyde-tag-hips",
@@ -1043,7 +1317,72 @@
       "In vitro FGE conversion uses optimal mildly basic pH (~9.0) and copper cofactor; requires a separate buffer exchange before HIPS coupling at pH 5.5-6.0.",
       "HIPS-functionalized bulky CPS synthesis requires custom chemical linker preparation; still more mature for ADCs than for multivalent antibacterial conjugate vaccines."
     ],
-    "caveats": "While FGE itself avoids chemical damage to sugars, the conventional pH 9.0 in vitro FGE buffer can hydrolyze base-labile O-acetyl epitopes if the glycan is already present—therefore always run FGE conversion on the <em>protein alone</em> prior to HIPS coupling at pH 5.5-6.0. Similarly, avoid prolonged exposure to pH < 5.0 when conjugating acid-sensitive sialic acid or phosphodiester antigens."
+    "caveats": "While FGE itself avoids chemical damage to sugars, the conventional pH 9.0 in vitro FGE buffer can hydrolyze base-labile O-acetyl epitopes if the glycan is already present—therefore always run FGE conversion on the <em>protein alone</em> prior to HIPS coupling at pH 5.5-6.0. Similarly, avoid prolonged exposure to pH < 5.0 when conjugating acid-sensitive sialic acid or phosphodiester antigens.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Requires engineered LCTPSR-tagged carrier protein, copper-reconstituted recombinant FGE, custom HIPS (indolyl-alkylhydrazine) glycan/click linkers, and LC-MS verification of the −18 Da Cys→fGly shift.",
+      "prerequisiteSkills": [
+        "Two-step pH-switched protein chemistry (pH 9.0 FGE oxidation → desalting → pH 5.5 HIPS ligation)",
+        "Careful removal of DTT/TCEP reducing agents prior to hydrazine/HIPS coupling",
+        "Intact LC-ESI-MS tracking of −18 Da (fGly) / +18 Da (hydrate) conversion and conjugation"
+      ],
+      "equipmentNeeded": [
+        "Thermomixer (25–37 °C) and Zeba spin desalting columns (7 kDa MWCO, 5 mL)",
+        "Refrigerated centrifuge (4,000 × g) and Amicon Ultra-4 (30 kDa MWCO) filters",
+        "Analytical HPLC / SEC column (Superdex 200) and high-resolution intact LC-ESI-MS"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "In Vitro FGE Conversion Buffer (100 mL, pH 9.0)",
+          "recipe": "50 mM Tris-HCl, 50 mM NaCl, adjust to pH 9.0 (for <strong>protein-alone</strong> step — NEVER include base-labile O-acetylated glycans at pH 9.0!). Add 1 mM DTT (10 µL of 1 M fresh stock per 10 mL) right before reaction. Pre-reconstitute FGE with 1.0–1.5 eq. CuSO4 on ice (20 min) if activity is low."
+        },
+        {
+          "name": "HIPS Ligation Buffer (100 mL, pH 5.5)",
+          "recipe": "50 mM sodium citrate (1.47 g trisodium citrate dihydrate in 90 mL water; adjust to <strong>pH 5.5</strong> with citric acid), 50 mM NaCl. Filter (0.22 µm), store at 4 °C (1 month). Verify acid-sensitive sialic acids remain intact at pH 5.5 before long runs."
+        },
+        {
+          "name": "HIPS-Glycan / HIPS-Azide Stock (10 mM in DMSO)",
+          "recipe": "Dissolve HIPS-functionalized oligosaccharide or HIPS-PEG-azide handle in anhydrous DMSO to 10 mM; store single-use aliquots at −20 °C protected from light (3–6 months). Keep final DMSO ≤5–10% (v/v) during protein ligation."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5.0 mg CRM197-LCTPSR In Vitro FGE Conversion & HIPS Ligation",
+        "summary": "1) <strong>In vitro FGE conversion (protein alone!):</strong> Buffer-exchange 5.0 mg CRM197-LCTPSR (MW = 59.0 kDa = <strong>84.7 nmol</strong>) into 50 mM Tris-HCl pH 9.0, 50 mM NaCl at 5.0 mg/mL (1.0 mL total) in a 1.5 mL tube. Add 1 µL of 1 M DTT (1 mM final) and <strong>190 µg Cu-loaded recombinant FGE</strong> (MW ≈ 33.6 kDa = 5.65 nmol = <strong>1:15 molar eq.</strong>). Incubate at 37 °C, 300 rpm for <strong>3 h</strong>; confirm ≥85–95% Cys→fGly conversion (−18 Da shift or +18 Da hydrate peak) by intact LC-MS. 2) <strong>Critical buffer exchange & DTT removal:</strong> pass the 1.0 mL reaction through a 5 mL Zeba spin desalting column (7 kDa MWCO, pre-equilibrated in <strong>50 mM sodium citrate pH 5.5, 50 mM NaCl</strong>; 1,000 × g, 2 min, 4 °C) to remove DTT and adjust pH from 9.0 down to 5.5. (Optional: pass through Ni-NTA if His-tagged FGE needs complete depletion.) Assume ~4.5 mg (76.3 nmol) fGly-CRM197 recovered in 1.0 mL. 3) <strong>HIPS C–C ligation:</strong> add <strong>38.1 µL</strong> of 10 mM HIPS-oligosaccharide (or HIPS-PEG-azide linker; <strong>381.4 nmol = 5× molar eq.</strong>; final DMSO = 3.8% v/v). Check pH = 5.5–6.0 with strip; incubate at <strong>37 °C, 300 rpm for 16 h</strong>. 4) <strong>Polish:</strong> exchange into sterile PBS pH 7.2–7.4 and remove unreacted HIPS reagent via Amicon Ultra-4 (30 kDa MWCO, 6 × 3.5 mL washes, 4,000 × g, 4 °C) followed by Superdex 200 SEC polishing if needed. Filter (0.22 µm PVDF).",
+        "inputs": [
+          "5.0 mg CRM197-LCTPSR (59.0 kDa = 84.7 nmol) in 1.0 mL Tris/NaCl pH 9.0 + 1 mM DTT",
+          "190 µg Cu-reconstituted FGE (~33.6 kDa = 5.65 nmol; 1:15 molar eq.)",
+          "38.1 µL of 10 mM HIPS-oligosaccharide/linker (381.4 nmol; 5× molar eq.) in 1.0 mL sodium citrate pH 5.5"
+        ],
+        "expectedYield": "3.2–4.2 mg purified HIPS conjugate (64–84% overall recovery across two steps; ~80–90% site-specific labeling at the single LCTPSR fGly site)."
+      },
+      "whatSuccessLooksLike": [
+        "Intact LC-ESI-MS shows ≥85% diagnostic −18 Da shift (or diol hydrate) after Step 1, followed by clean collapse into the HIPS-conjugated mass peak after Step 3.",
+        "Tryptic LC-MS/MS locates modification exclusively at the engineered LCTPSR motif (zero native cysteine modification).",
+        "Hydrolytic stability challenge (37 °C, pH 5.0 and pH 7.4 for 7 days) confirms <5% payload shedding (far superior to reversible oxime/hydrazone links)."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Low Cys→fGly conversion (<50%) after in vitro FGE treatment",
+          "likelyCause": "Apo-FGE lacking essential Cu2+ cofactor, oxidized substrate cysteine, or pH <8.0.",
+          "fix": "Pre-load FGE with 1.0–1.5 molar eq. CuSO4 before reaction (desalt free Cu), keep 1 mM DTT fresh, and check buffer pH 9.0; alternatively co-express FGE cotranslationally inside cells."
+        },
+        {
+          "problem": "O-acetyl or sialic acid loss on the glycan after conjugation",
+          "likelyCause": "Glycan was accidentally exposed to the pH 9.0 FGE buffer or held too long at pH <5.0.",
+          "fix": "Run FGE strictly on the <strong>protein alone</strong> before adding the glycan; keep HIPS coupling at pH 5.5–6.0 (or 6.0–6.5 for very acid-sensitive sialosides) and neutralize promptly to PBS pH 7.2."
+        },
+        {
+          "problem": "Trace over-oxidized fGly carboxylic acid (+14 Da vs Cys) refuses to react",
+          "likelyCause": "Excessive Cu2+/O2 exposure during FGE step or prolonged warm storage of fGly-protein.",
+          "fix": "Avoid excess unbound CuSO4, proceed immediately to HIPS coupling after Zeba desalting, and confirm no-FGE negative control."
+        }
+      ],
+      "safetyNotes": [
+        "Copper sulfate (CuSO4) is toxic to aquatic life — dispose of Cu-containing desalting fractions in regulated chemical waste and ensure trace Cu is cleared before animal dosing.",
+        "HIPS indole-alkylhydrazine stocks in DMSO should be handled with nitrile gloves (DMSO enhances skin absorption); verify final sterility (0.22 µm) and endotoxin before mouse studies."
+      ]
+    }
   },
   {
     "id": "cell-free-glycoprotein-synthesis-ivax",
@@ -1194,7 +1533,73 @@
       "Still requires upstream fermentation of <em>Escherichia coli</em> to generate the PglB- and O-antigen-loaded extracts.",
       "Published iVAX platforms inherit PglB's C2-acetamido reducing-end constraint; robust cell-free adaptation of PglS for pneumococcal Glc-reducing-end CPS remains nascent."
     ],
-    "caveats": "CFGpS/iVAX is an exciting early proof-of-concept for decentralized biomanufacturing and rapid prototyping, not yet a replacement for multi-million-dose industrial fermentation or chemical conjugation. Regulatory pathways for point-of-care cell-free vaccine release (GMP sterility, potency, batch consistency) remain undefined."
+    "caveats": "CFGpS/iVAX is an exciting early proof-of-concept for decentralized biomanufacturing and rapid prototyping, not yet a replacement for multi-million-dose industrial fermentation or chemical conjugation. Regulatory pathways for point-of-care cell-free vaccine release (GMP sterility, potency, batch consistency) remain undefined.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Requires specialized preparation of PglB/LLO-enriched S30 extracts from detoxified <em>E. coli</em> (e.g., ClearColi), high-pressure homogenization to keep inverted membrane vesicles intact, and costly TX-TL energy mixes (NTPs, PEP/3-PGA).",
+      "prerequisiteSkills": [
+        "High-pressure homogenization / S30 extract preparation preserving active inverted membrane vesicles",
+        "Cell-free TX-TL reaction optimization (Mg2+ titration and thin-layer oxygenation)",
+        "Micro-scale Ni-NTA / Strep-Tactin capture and dual-channel Western blotting"
+      ],
+      "equipmentNeeded": [
+        "High-pressure homogenizer (e.g., EmulsiFlex-C3) and refrigerated high-speed centrifuge",
+        "Liquid N2 / −80 °C freezer (and lyophilizer if preparing ambient-stable freeze-dried iVAX pellets)",
+        "30 °C incubator with 24-well flat-bottom plates (thin-layer reaction geometry for O2 exchange)",
+        "Magnetic rack / Ni-NTA spin columns and Western blot apparatus"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Cell-Free Energy / TX-TL Master Mix (1.5× working stock, 1 mL)",
+          "recipe": "Prepare on ice in 50 mM HEPES-KOH pH 7.4: 1.5 mM ATP/GTP, 0.9 mM CTP/UTP (NTPs), 33 mM PEP (or 3-PGA), 1.5–2 mM each of 20 amino acids, 130 mM K-glutamate, 10 mM NH4-glutamate, 8–12 mM Mg-glutamate (titrate per extract lot!), 1.5 mM spermidine, 1 mM putrescine, 0.17 mg/mL <em>E. coli</em> tRNAs, and 0.27 mM CoA / 0.33 mM NAD. Flash-freeze single-use aliquots at −80 °C (6 months)."
+        },
+        {
+          "name": "S30 Buffer A (Extract Prep, 500 mL)",
+          "recipe": "10 mM Tris-acetate pH 8.2, 14 mM Mg-acetate, 60 mM K-acetate (add 1 mM DTT fresh). Chill strictly at 4 °C (buffer without DTT stable 1 month)."
+        },
+        {
+          "name": "Lyoprotectant Mix for Freeze-Dried iVAX Format",
+          "recipe": "Supplement assembled reaction mix (minus DNA) with 5% (w/v) trehalose + 2% (w/v) sucrose, flash-freeze in liquid N2, lyophilize 16–24 h, store desiccated under vacuum/N2 at RT–4 °C."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1.0 mL Open-Vessel iVAX Reaction (4 × 250 µL Thin-Layer Wells)",
+        "summary": "1) Thaw <strong>350 µL</strong> (35% v/v final) detoxified <em>E. coli</em> (ClearColi/CLM24 Δ<em>waaL</em>) S30 extract pre-enriched with inverted membrane vesicles carrying active <em>C. jejuni</em> PglB and target C2-acetamido Und-PP-O-antigen (e.g., <em>F. tularensis</em> O-antigen). <em>(Standard published iVAX inherits PglB's C2-acetamido requirement — not directly compatible with unmodified Glc-reducing-end pneumococcal CPS.)</em> 2) On ice, combine: <strong>350 µL</strong> S30 extract, <strong>500 µL</strong> energy/TX-TL master mix (note: verify final Mg-glutamate = 10 mM), <strong>20 µL</strong> T7 RNA polymerase (optimized ~0.05–0.1 mg/mL final), <strong>13.3 µg</strong> maxiprep plasmid DNA encoding <code>sfGFP-DQNAT4-His6</code> or <code>CRM197-DQNAT4-His6</code> (~13.3 ng/µL final; e.g., 26.6 µL of 500 ng/µL stock), and <strong>103.4 µL</strong> nuclease-free water (total = <strong>1,000 µL</strong>). Gently pipette-mix (do NOT vortex — preserves vesicles!). 3) Split as <strong>4 × 250 µL</strong> thin-layer pools across a 24-well plate (crucial for high surface-area-to-volume oxygenation!), seal loosely with gas-permeable membrane, and incubate at <strong>30 °C, 4 h</strong> (static or gentle 100 rpm orbital shake). 4) Pool wells (~1.0 mL), add 200 µL of 5× Ni-NTA binding buffer (250 mM Tris pH 7.4, 1.5 M NaCl, 100 mM imidazole), incubate with <strong>50 µL</strong> settled Ni-NTA magnetic beads (or spin column) at 4 °C for 30 min. Wash 3 × 500 µL Buffer A (50 mM Tris pH 7.4, 300 mM NaCl, 20 mM imidazole), elute in <strong>2 × 100 µL</strong> Buffer B (250 mM imidazole), and desalt into endotoxin-low PBS pH 7.4 via Zeba 0.5 mL spin column.",
+        "inputs": [
+          "350 µL detoxified <em>E. coli</em> S30 extract enriched with PglB + Und-PP-O-antigen vesicles (35% v/v)",
+          "500 µL cell-free energy/TX-TL master mix + 20 µL T7 RNA polymerase + 103.4 µL nuclease-free water",
+          "13.3 µg plasmid DNA (26.6 µL of 500 ng/µL) encoding sequon-tagged carrier (<code>DQNAT4-His6</code>), run in 4 × 250 µL thin-layer wells"
+        ],
+        "expectedYield": "10–40 µg purified bioconjugate per 1 mL crude reaction (~1–2 full mouse doses per mL; discovery/point-of-care prototyping scale, NOT bulk manufacturing)."
+      },
+      "whatSuccessLooksLike": [
+        "For <code>sfGFP-DQNAT4-His6</code> reporter template, visible bright green fluorescence emerges within 60–90 min at 30 °C.",
+        "Dual-channel Western blot (anti-His6 + anti-O-antigen) confirms ladder-like covalent conjugate absent in both no-DNA and Asn→Gln sequon-KO templates.",
+        "Detoxified ClearColi extract yields dramatically lowered baseline LAL/TLR4 endotoxicity compared with standard K-12 lysates."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Good carrier protein synthesis (strong band/GFP) but zero glycosylation",
+          "likelyCause": "Sheared inverted membrane vesicles (sonication instead of gentle homogenization) or PglB/LLO batch lost activity during freeze–thaw.",
+          "fix": "Prepare extract with controlled high-pressure homogenization (not harsh sonication), verify PglB and LLO separately by supplementing separate PglB-only and LLO-only extracts, and check target O-antigen carries a C2-acetamido reducing end."
+        },
+        {
+          "problem": "Very low protein translation (<5 µg/mL)",
+          "likelyCause": "Suboptimal Mg2+ concentration (narrow optimum!) or oxygen starvation in a deep microcentrifuge tube.",
+          "fix": "Run a 15 µL Mg-glutamate titration (6, 8, 10, 12, 14 mM) for every new extract batch, and spread larger volumes into thin films in multi-well plates."
+        },
+        {
+          "problem": "Activity collapses in lyophilized kits after ambient storage",
+          "likelyCause": "Moisture ingress or missing lyoprotectants.",
+          "fix": "Include 5% trehalose/2% sucrose, seal lyophilized vials with desiccant under dry N2, and keep rehydration water free of RNases."
+        }
+      ],
+      "safetyNotes": [
+        "Use non-pathogenic detoxified <em>E. coli</em> (e.g., ClearColi) under BSL-1; verify sterility (0.22 µm filtration) and residual pyrogenicity before injecting mice.",
+        "Although ClearColi produces tetra-acylated lipid IVa (greatly reduced human TLR4 activation), still measure LAL/MAT pyrogenicity because murine TLR4 can respond differently to lipid IVa."
+      ]
+    }
   },
   {
     "id": "peptide-asparaginyl-ligase-lpla",
@@ -1370,6 +1775,71 @@
       "Like sortase A, PALs primarily act on exposed termini (limiting achievable polysaccharide-to-protein valence for high-valency antibacterial vaccines) and exhibit competing reversible hydrolysis/cyclization.",
       "Still early-stage research tools: virtually no clinical glycoconjugate vaccine data, and high-MW bacterial CPS must first be pre-functionalized with a peptide/DBCO handle."
     ],
-    "caveats": "While butelase 1/OaAEP1 and LplA offer unmatched site-specificity and speed for defined glycopeptides, protein semisynthesis, and targeted imaging probes, they have not yet been translated into scalable antibacterial capsular polysaccharide conjugate vaccines. When running OaAEP1 near pH 5.0, monitor acid-labile sialic acids or phosphodiester linkages closely."
+    "caveats": "While butelase 1/OaAEP1 and LplA offer unmatched site-specificity and speed for defined glycopeptides, protein semisynthesis, and targeted imaging probes, they have not yet been translated into scalable antibacterial capsular polysaccharide conjugate vaccines. When running OaAEP1 near pH 5.0, monitor acid-labile sialic acids or phosphodiester linkages closely.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Requires specialized recombinant activated OaAEP1 (C247A) / plant-extracted butelase 1 or engineered LplA, peptide-linked glycan nucleophiles (or azido-octanoic acid + DBCO-CPS), and LC-MS/MS mapping.",
+      "prerequisiteSkills": [
+        "Zymogen activation / handling of fast, reversible peptide asparaginyl ligases (pH 5.5–6.5)",
+        "Careful reaction quenching to stop competing Asx-specific reverse hydrolysis",
+        "Intact ESI-MS and peptide-junction LC-MS/MS verification"
+      ],
+      "equipmentNeeded": [
+        "Thermomixer (20–37 °C) and microcentrifuge tubes (1.5 mL)",
+        "FPLC (Superdex 75/200 or affinity capture) and Amicon Ultra-0.5/4 (10 kDa MWCO)",
+        "High-resolution intact LC-ESI-MS (detecting exact HV/GL leaving-group loss or +167 Da azide addition)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "PAL Ligation Buffer (50 mL, pH 6.0 — OaAEP1 / Butelase 1)",
+          "recipe": "50 mM MES-NaOH (or Na2HPO4/NaH2PO4), pH 6.0, 1 mM EDTA. Filter (0.22 µm), store at 4 °C (1 month). Add 0.5 mM TCEP (or 1 mM DTT) fresh before ligation to keep the active-site Cys reduced."
+        },
+        {
+          "name": "LplA Prime-Labeling Buffer (50 mL, pH 7.4 — Option B)",
+          "recipe": "25 mM Na2HPO4 pH 7.4, 5 mM Mg(OAc)2. Filter (0.22 µm), store at 4 °C. Add ATP (2–5 mM final, from 100 mM pH 7.0 stock stored at −80 °C) and azido-octanoic acid (10–20 mM DMSO stock) fresh."
+        },
+        {
+          "name": "GV-Glycopeptide Nucleophile Stock (5 mM)",
+          "recipe": "For a 2.5 kDa N-terminal <code>GV-</code> glycopeptide: dissolve 2.5 mg in 200 µL ultrapure water (5 mM). Aliquot and store at −20 °C (6 months). Confirm pH ~6.0 before adding to PAL reaction."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 2.0 mg Carrier-NGL Ligation with Super-Active OaAEP1 (C247A) (1:500 eq.)",
+        "summary": "1) <strong>Option A — PAL (OaAEP1 C247A, 500 µL):</strong> Buffer-exchange 2.0 mg carrier protein bearing C-terminal <code>-GS-NGL</code> (MW = 30.0 kDa = <strong>66.7 nmol</strong>) into 50 mM MES pH 6.0, 1 mM EDTA, 0.5 mM TCEP (~133 µM final in 500 µL total). Add <strong>66.7 µL</strong> of 5 mM <code>GV-glycopeptide</code> nucleophile (2.5 kDa = <strong>333.3 nmol = 0.83 mg = 5× molar eq.</strong>). Check pH = 6.0 with a strip. Start ligation by adding <strong>4.3 µg</strong> mature auto-activated <strong>OaAEP1 (C247A)</strong> (MW ≈ 32 kDa = <strong>0.133 nmol = 1:500 molar eq.</strong>; e.g., 4.3 µL of 1.0 mg/mL stock). 2) Incubate at <strong>25 °C, 300 rpm for 30 min</strong> (pull 3 µL time points at 10, 20, and 30 min into 1% TFA or neutral quench buffer to monitor fast conversion before minor reverse hydrolysis!). 3) Immediately neutralize to <strong>pH 7.4</strong> with ~25 µL of 1 M Tris-HCl pH 8.0 and remove OaAEP1 + cleaved <code>GL</code> dipeptide + excess <code>GV-glycopeptide</code> via Superdex 75/200 SEC (PBS pH 7.4, 4 °C) or Amicon Ultra-4 (10 kDa MWCO, 5 washes). <em>(Option B — LplA prime-labeling on 2.0 mg LAP-tagged carrier [66.7 nmol] in 500 µL pH 7.4 buffer: add 5 mM Mg(OAc)2, 2 mM ATP, 10× eq. [667 nmol = 33.3 µL of 20 mM] azido-octanoic acid, and 0.05 eq. [~125 µg] LplA; incubate 30 °C, 2 h → Zeba desalt → SPAAC click with DBCO-CPS in PBS pH 7.2 overnight!)</em>",
+        "inputs": [
+          "2.0 mg carrier-GS-NGL (30.0 kDa = 66.7 nmol) in 500 µL MES pH 6.0, 1 mM EDTA, 0.5 mM TCEP",
+          "66.7 µL of 5 mM <code>GV-</code> glycopeptide nucleophile (2.5 kDa = 333.3 nmol = 0.83 mg; 5× molar eq.)",
+          "4.3 µg activated OaAEP1 (C247A) (32 kDa = 0.133 nmol; 1:500 molar eq.)"
+        ],
+        "expectedYield": "1.3–1.7 mg purified site-specific conjugate (65–85% recovery; >75–90% ligation conversion in 15–45 min leaving only a single Asn scar!)"
+      },
+      "whatSuccessLooksLike": [
+        "Intact ESI-MS shows crisp 1:1 mass shift corresponding to loss of <code>-GL</code> (−170 Da; or <code>-HV</code> −236 Da for butelase 1) plus exact gain of <code>GV-glycopeptide</code> (+2,500 Da), with no double-labeled species.",
+        "Tryptic LC-MS/MS verifies the exact ligated <code>-Asn-Gly-Val-</code> junction (PAL) or single Lys-modified 13-aa LAP tag (LplA).",
+        "Minimal (<5%) dead-end C-terminal hydrolyzed <code>-Asn-OH</code> peak in the timed 10–30 min LC-MS window."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Rapid cleavage to dead-end <code>-Asn-OH</code> instead of ligation",
+          "likelyCause": "pH drifted above 7.0 (favoring hydrolysis), enzyme loading too high, or reaction ran past kinetic peak.",
+          "fix": "Drop OaAEP1 loading to 1:1,000, hold strictly at pH 5.8–6.2, increase nucleophile to 10× eq., and arrest promptly at 15–30 min."
+        },
+        {
+          "problem": "OaAEP1 shows almost no activity",
+          "likelyCause": "Enzyme still in inactive pro-enzyme (zymogen) form or active-site Cys oxidized.",
+          "fix": "Acid-activate zymogen OaAEP1 (pH 4.0–4.5, 37 °C) per activation protocol prior to ligation, and include fresh 0.5 mM TCEP."
+        },
+        {
+          "problem": "Partial sialic acid loss on glycopeptide nucleophile",
+          "likelyCause": "Extended incubation near pH 5.0.",
+          "fix": "Run OaAEP1 at pH 6.0–6.5 for ≤30 min at 20–25 °C and neutralize immediately to pH 7.4 upon completion."
+        }
+      ],
+      "safetyNotes": [
+        "TCEP/DTT and DMSO (for azido-octanoic acid) require standard nitrile gloves and eye protection; quench TFA LC-MS aliquots safely inside a ventilated area.",
+        "Endotoxin-deplete recombinantly expressed carriers and ligases before any animal immunization study."
+      ]
+    }
   }
 ]

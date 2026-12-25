@@ -213,7 +213,80 @@
       "SPAAC kinetics (k2 ≈ 0.1-1 M^-1 s^-1) are slower than IEDDA, requiring moderately concentrated reagents.",
       "CuAAC (the faster, smaller-scar cousin) requires Cu(I)/THPTA ligand and rigorous residual copper clearance to avoid ROS-mediated protein cleavage."
     ],
-    "caveats": "While SPAAC itself is completely compatible with glucose reducing ends and O-acetylated <em>Streptococcus pneumoniae</em> CPS, note that the upstream linker installation on the CPS (e.g., CDAP-DBCO vs. periodate-DBCO vs. synthetic azido-oligosaccharide) dictates overall regioregularity and O-acetyl integrity. Also watch out for thiol-yne Michael addition if the carrier protein contains free surface cysteines — block free thiols before introducing DBCO."
+    "caveats": "While SPAAC itself is completely compatible with glucose reducing ends and O-acetylated <em>Streptococcus pneumoniae</em> CPS, note that the upstream linker installation on the CPS (e.g., CDAP-DBCO vs. periodate-DBCO vs. synthetic azido-oligosaccharide) dictates overall regioregularity and O-acetyl integrity. Also watch out for thiol-yne Michael addition if the carrier protein contains free surface cysteines — block free thiols before introducing DBCO.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "The click reaction itself is as simple as mixing two aqueous tubes, but obtaining site-specific azide-bearing carriers (eCRM197-pAMF via XpressCF or amber suppression) and characterizing stoichiometry by intact LC-MS require a protein-engineering or bioconjugation core.",
+      "prerequisiteSkills": [
+        "Basic buffer exchange (UF/DF), UV-Vis quantification (DBCO at 309 nm, ε ≈ 12,000 M⁻¹ cm⁻¹), and reducing-agent exclusion discipline",
+        "Intact LC-MS and SEC-MALS data interpretation (usually via mass-spec/biophysics core)",
+        "Careful management of hydrophobic linkers (avoiding precipitation with 5–10% sucrose)"
+      ],
+      "equipmentNeeded": [
+        "UV-Vis spectrophotometer/NanoDrop capable of reading A309 (DBCO) and A350 (turbidity/aggregation check)",
+        "Refrigerated centrifuge (4 °C) with Amicon Ultra-4 concentrators (30–100 kDa MWCO) and gentle rotator",
+        "Access to core intact LC-MS (to verify intact pAMF azides on eCRM197), peptide mapping LC-MS/MS, and SEC-MALS",
+        "FPLC / preparative SEC column (Superdex 200 or Sephacryl S-400 HR) and 0.22 µm PVDF filters"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "DBCO-PEG₄-Amine Stock (10 mM in anhydrous DMSO)",
+          "recipe": "Dissolve 5.24 mg DBCO-PEG₄-amine (MW 523.62) in 1.00 mL anhydrous DMSO. Aliquot (50 µL) into amber tubes and store desiccated at -20 °C for up to 6 months."
+        },
+        {
+          "name": "SPAAC Coupling Buffer (PBS + 5% sucrose, pH 7.2; reductant-free!)",
+          "recipe": "Dissolve 5.0 g sucrose in 90 mL sterile 1× PBS (pH 7.2), bring to 100 mL, and 0.22 µm filter. Strictly NO DTT, TCEP, or β-ME (they reduce aryl azides to inert amines!). Store at 4 °C."
+        },
+        {
+          "name": "DBCO Capping Stock (50 mM azido-PEG₃-OH in water)",
+          "recipe": "Dissolve 8.76 mg azido-PEG₃-OH (MW 175.19) in 1.00 mL ultrapure water. Aliquot and store at -20 °C."
+        },
+        {
+          "name": "Analytical Confirmation Blank (DMSO-free PBS, pH 7.2)",
+          "recipe": "Endotoxin-free 1× PBS, pH 7.2 for permeate A309 clearance checks and final SEC polishing."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 5 mg DBCO-CPS + 5 mg eCRM197-6×pAMF (Copper-Free SPAAC)",
+        "summary": "Assumes CPS RU MW ≈ 700 Da (5.0 mg = 7.14 µmol RU) and eCRM197 carrying 6 site-specific pAMF azides (MW ≈ 58.4 kDa → 5.0 mg = 85.6 nmol protein = 514 nmol azide sites). (1) <strong>CPS DBCO tagging:</strong> Install sparse DBCO-PEG₄-amine (target 8 mol% RU = 0.571 µmol → 57.1 µL of 10 mM stock, 0.30 mg; ~1.1 eq DBCO per eCRM197 azide!) onto CDAP-activated (or mildly periodate-oxidized) CPS at pH 7.5–8.0 (keep final DMSO < 6% v/v). Exhaustively wash in a 10 kDa Amicon Ultra-4 (8 × 3.5 mL PBS) until permeate A309 < 0.005! Confirm DBCO loading via A309 (ε = 12,000 M⁻¹ cm⁻¹) and CPS recovery (~4.2–4.5 mg) by anthrone assay. (2) <strong>Verify azide integrity:</strong> Buffer-exchange 5.0 mg eCRM197-6×pAMF into reductant-free PBS + 5% sucrose, pH 7.2 (10 mg/mL, 500 µL); confirm intact 6×pAMF mass by core LC-MS (zero -26 Da azide reduction!). (3) <strong>SPAAC click:</strong> Mix recovered DBCO-CPS (~4.2 mg in ~1.0 mL PBS + 5% sucrose) directly with 500 µL eCRM197-6×pAMF (total vol ≈ 1.50 mL; protein ≈ 3.3 mg/mL, metal-free). Rotate gently 16 h at RT (20–25 °C); monitor A309 decrease and SEC-HPLC peak shift. (4) <strong>Cap & polish:</strong> Add 35 µL of 50 mM azido-PEG₃-OH (1.75 µmol ≈ 3.6× over remaining max DBCO) for 90 min RT to cap hydrophobic free DBCO. Wash in a 50 kDa MWCO Amicon Ultra-4 (6 × 3.5 mL cold PBS), polish on Superdex 200 / Sephacryl S-400 HR, 0.22 µm PVDF sterile-filter, and store at 2–8 °C.",
+        "inputs": [
+          "5.0 mg CPS (7.14 µmol RU) tagged with 57.1 µL of 10 mM DBCO-PEG₄-amine (0.571 µmol = 8 mol% RU; ~1.1 eq/azide)",
+          "5.0 mg eCRM197-6×pAMF (85.6 nmol protein; 514 nmol azide sites) in 500 µL PBS + 5% sucrose, pH 7.2 (NO DTT/TCEP!)",
+          "~1.50 mL metal-free SPAAC reaction, 16 h at RT (k₂ ≈ 0.1–1.0 M⁻¹ s⁻¹)",
+          "35 µL of 50 mM azido-PEG₃-OH cap (1.75 µmol, 90 min RT) → 50 kDa UF/DF + SEC in PBS"
+        ],
+        "expectedYield": "Typically 3.0–4.0 mg site-specific conjugate protein (60–80% yield after SEC) with PS:protein ratio 0.6:1 to 1.2:1 and unmodified T-cell epitopes verified by LC-MS/MS."
+      },
+      "whatSuccessLooksLike": [
+        "Permeate A309 after Step 1 drops cleanly to <0.005 (free DBCO completely cleared so WT CRM197 control stays blank).",
+        "A350 turbidity remains low (<0.05) and solution stays clear with zero hydrophobic precipitation.",
+        "SDS-PAGE/SEC-HPLC: >80% of eCRM197-6×pAMF shifts to high-MW conjugate, whereas wild-type CRM197 (no pAMF) + DBCO-CPS negative control stays strictly at ~58 kDa monomer.",
+        "Core intact LC-MS (pre-click) confirms intact +pAMF azides; peptide mapping confirms T-cell epitopes are untouched."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Zero conjugation despite confirmed DBCO on CPS",
+          "likelyCause": "Hidden trace TCEP, DTT, or β-ME in protein prep silently reduced aryl azides (pAMF) to inert amines (-26 Da shift).",
+          "fix": "Verify intact LC-MS of eCRM197-pAMF before coupling; strictly ban reducing agents from all downstream purification buffers."
+        },
+        {
+          "problem": "Cloudy solution or heavy white precipitate after adding DBCO",
+          "likelyCause": "Over-loading hydrophobic DBCO (>10–12 mol% RU) onto CPS.",
+          "fix": "Drop DBCO loading to 2–6 mol% RU, substitute more hydrophilic BCN-amine or DBCO-PEG₄-amine, and keep 5–10% sucrose in coupling buffer."
+        },
+        {
+          "problem": "Weak background coupling seen in WT CRM197 negative control",
+          "likelyCause": "Free un-cleared DBCO reacting via thiol-yne addition with a free surface cysteine or nonspecific sticking.",
+          "fix": "Perform extra UF washes until permeate A309 < 0.005, and cap any free non-structural protein thiols prior to SPAAC."
+        }
+      ],
+      "safetyNotes": [
+        "Organic azides at high concentration/low carbon-to-nitrogen ratio are potentially explosive — handle small-molecule azides (azido-PEG₃-OH) carefully in dilute aqueous stocks and never concentrate neat azides or mix with strong acids/heavy metals.",
+        "If switching to CuAAC for analytical oligosaccharide work, wear gloves/eye protection when handling CuSO₄ and thoroughly clear residual copper (EDTA/desalting) before cell/mouse assays to prevent oxidative protein damage and cytotoxicity.",
+        "Always verify endotoxin (<0.5 EU/µg protein) via LAL assay on cell-free/recombinant eCRM197 lots prior to mouse studies."
+      ]
+    }
   },
   {
     "id": "oxime-hydrazone",
@@ -376,7 +449,80 @@
       "Aniline is toxic and requires thorough removal (or replacement with safer catalysts like p-anisidine/m-phenylenediamine or self-catalyzing ortho-amino groups).",
       "Direct coupling to unmodified reducing-end glucose yields slow kinetics and cyclic/acyclic isomer mixtures."
     ],
-    "caveats": "While <em>Streptococcus pneumoniae</em> CPS serotypes do not contain sialic acid (Neu5Ac), sialic acid is present in group B <em>Streptococcus</em> and <em>Neisseria meningitidis</em> MenB/C/W/Y (note MenB α(2,8)-polyNeu5Ac is a self-antigen with no licensed glycoconjugate vaccine; licensed MenB vaccines are protein-based), PAL provides exquisite regioselectivity. For neutral glucose-reducing-end oligosaccharides, avoid relying on unactivated hemiacetal oxime formation unless elevated temperature/acidic pH is tolerable; instead install a defined ketone/aldehyde aglycone or use squarate/SPAAC."
+    "caveats": "While <em>Streptococcus pneumoniae</em> CPS serotypes do not contain sialic acid (Neu5Ac), sialic acid is present in group B <em>Streptococcus</em> and <em>Neisseria meningitidis</em> MenB/C/W/Y (note MenB α(2,8)-polyNeu5Ac is a self-antigen with no licensed glycoconjugate vaccine; licensed MenB vaccines are protein-based), PAL provides exquisite regioselectivity. For neutral glucose-reducing-end oligosaccharides, avoid relying on unactivated hemiacetal oxime formation unless elevated temperature/acidic pH is tolerable; instead install a defined ketone/aldehyde aglycone or use squarate/SPAAC.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Aqueous mild chemistry, but requires generating or sourcing aminooxy-functionalized carriers/probes, strict fume-hood handling of toxic volatile aniline catalyst (or p-anisidine), and LC-MS/HPLC verification of oxime conversion and aniline clearance.",
+      "prerequisiteSkills": [
+        "Controlled mild NaIO₄ oxidation (1 mM on ice for PAL sialic acid labeling) and pH-tuned buffer prep (pH 4.5–6.7)",
+        "Fume-hood handling of toxic aromatic amine catalysts (aniline, p-anisidine, or m-phenylenediamine)",
+        "Core intact LC-MS/MALDI-TOF MS tracking and flow cytometry or fluorescence readout (for live-cell PAL)"
+      ],
+      "equipmentNeeded": [
+        "Certified fume hood (for aniline/p-anisidine stock handling and waste collection)",
+        "Refrigerated centrifuge (4 °C), Zeba desalting columns (7 kDa MWCO), and Amicon Ultra-4 concentrators (10–30 kDa)",
+        "Core LC-MS/MALDI-TOF MS and analytical HPLC (to verify residual aniline clearance for in vivo preps)",
+        "Flow cytometer or fluorescence microscope (if performing live-cell PAL sialic-acid labeling)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Ligation Buffer A (100 mM sodium acetate, pH 4.7; high-rate glycan/protein)",
+          "recipe": "Dissolve 0.820 g anhydrous sodium acetate in 80 mL ultrapure water, adjust pH to 4.7 with glacial acetic acid, bring to 100 mL, and 0.22 µm filter. Store at 4 °C."
+        },
+        {
+          "name": "Ligation Buffer B (PBS, pH 6.7; live-cell PAL / acid-sensitive CPS)",
+          "recipe": "Prepare 1× PBS adjusted cleanly to pH 6.7 with 1 M HCl; chill to 4 °C before live-cell work."
+        },
+        {
+          "name": "Aniline Catalyst Stock (100 mM in ligation buffer, fresh in fume hood)",
+          "recipe": "Inside a fume hood, add 9.1 µL freshly distilled/clear aniline (MW 93.13, d = 1.022 g/mL) to 991 µL ligation buffer (pH 4.7 or 6.7); vortex thoroughly until fully dissolved (verify pH!). Alternatively use 100 mM p-anisidine (12.3 mg/mL) for lower volatility/odor."
+        },
+        {
+          "name": "PAL Periodate Stock (10 mM NaIO₄ in PBS, fresh & dark)",
+          "recipe": "Dissolve 2.14 mg NaIO₄ in 1.00 mL PBS, pH 7.4 in an amber tube; dilute 1:10 into cold PBS immediately before use for 1 mM live-cell Neu5Ac oxidation."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 2 mg Aminooxy-CRM197 + Oxidized Sialyl-Oligosaccharide (MW ~1.2 kDa)",
+        "summary": "Assumes aminooxy-functionalized CRM197 (2.0 mg, 34.2 nmol; e.g., ~5–8 aminooxy handles/protein) and pre-oxidized Neu5Ac-C7-aldehyde oligosaccharide (MW 1,200 Da; generated with 1 mM NaIO₄ at 4 °C for 30 min, quenched with 1 mM glycerol, and desalted). (1) Prepare 1.0 mL of 100 mM sodium acetate, pH 4.7 containing 100 mM aniline (or 10–50 mM m-phenylenediamine for faster catalysis) inside a fume hood; verify pH = 4.7 (use PBS pH 6.7 + 10 mM aniline for acid-labile antigens or live cells). (2) Combine 2.0 mg aminooxy-CRM197 (34.2 nmol) with 0.82 mg aldehyde-oligosaccharide (0.685 µmol = 20 mol eq) in 500 µL total aniline ligation buffer (CRM197 ≈ 4.0 mg/mL, glycan ≈ 1.37 mM). (3) Incubate gently 4 h at 25 °C (or 16 h for bulky/hindered oligosaccharides; live-cell PAL uses 100 µM aminooxy-probe, 90 min, 4 °C). (4) Promptly transfer to a 10–30 kDa Amicon Ultra-4 and wash 6 × 3.5 mL with neutral PBS, pH 7.2 (4 °C) to remove toxic aniline catalyst and unreacted glycan (keep storage strictly at pH 7.2–7.4 to prevent oxime hydrolysis!). Verify mass shift by core LC-MS/MALDI-TOF MS and check residual aniline by HPLC before any in vivo study.",
+        "inputs": [
+          "2.0 mg aminooxy-CRM197 (34.2 nmol) in 100 mM sodium acetate, pH 4.7 (or PBS, pH 6.7 for acid-labile targets)",
+          "0.82 mg mildly NaIO₄-oxidized sialyl-oligosaccharide (assumed MW 1,200 Da → 0.685 µmol = 20 eq)",
+          "100 mM aniline (or 10–50 mM p-anisidine / m-phenylenediamine) catalyst → 500 µL total, 4 h at 25 °C",
+          "6 × 3.5 mL neutral PBS, pH 7.2 UF washes (10–30 kDa MWCO) for complete aniline clearance"
+        ],
+        "expectedYield": "Typically 1.4–1.8 mg monomeric oxime conjugate (70–90% protein yield) with stoichiometric addition at aminooxy sites; zero borohydride reduction artifacts."
+      },
+      "whatSuccessLooksLike": [
+        "Intact LC-MS/MALDI-TOF MS shows crisp +n × (MW_glycan - 18 Da H₂O) mass shifts matching oxime condensation, sharply outperforming the minus-aniline control.",
+        "Minus-periodate control (unoxidized glycan/cells) shows zero labeling, confirming strict carbonyl specificity.",
+        "Stability test in PBS pH 7.4 (37 °C, 48 h) shows stable oxime signal (much higher stability than hydrazone analogs).",
+        "HPLC/GC screen confirms residual aniline is below trace thresholds prior to mouse dosing."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Extremely slow conversion (takes >24–48 h)",
+          "likelyCause": "Attempting direct oxime formation on an unactivated reducing-end glucose hemiacetal, or pH set above 7.0.",
+          "fix": "Drop pH toward 4.5–5.5 (if acid-stable), raise catalyst to 50–100 mM m-phenylenediamine, or switch to a defined aldehyde/ketone aglycone (or squarate/SPAAC)."
+        },
+        {
+          "problem": "Gradual loss of conjugated glycan during storage or assay",
+          "likelyCause": "Stored in acidic buffer (pH < 4.5) or used hydrazone instead of oxime (hydrazones hydrolyze even at pH 5–6).",
+          "fix": "Switch hydrazide to true aminooxy (-ONH₂) for stable oxime bonds and store strictly in neutral PBS (pH 7.2–7.4) at 2–8 °C."
+        },
+        {
+          "problem": "Low cell viability in live-cell PAL labeling",
+          "likelyCause": "NaIO₄ concentration >1 mM, warming above 4 °C during oxidation, or high aniline (>10 mM) at acidic pH.",
+          "fix": "Hold strictly at 1 mM NaIO₄ for 30 min on ice in the dark, quench with 1 mM glycerol, and keep PAL ligation at PBS pH 6.7 with 10 mM aniline on ice for 90 min."
+        }
+      ],
+      "safetyNotes": [
+        "Aniline is acutely toxic, absorbed rapidly through skin, and a suspected carcinogen (causes methemoglobinemia) — handle exclusively in a certified fume hood with double nitrile/butyl gloves, and collect aniline waste separately.",
+        "Consider lower-toxicity solid catalysts (p-anisidine, 5-methoxyanthranilic acid) where compatible, and strictly verify aniline clearance before any cell or mouse injection.",
+        "Verify final sterile-filtered conjugate endotoxin by LAL assay prior to animal experiments."
+      ]
+    }
   },
   {
     "id": "ncl-epl",
@@ -561,7 +707,77 @@
       "Requires Cys at (or desulfurized to Ala/Val/etc. at) ligation junctions; MPAA completely inhibits radical desulfurization unless rigorously removed.",
       "TFA in RP-HPLC purification can partially cleave labile terminal sialic acids if not carefully managed."
     ],
-    "caveats": "NCL/EPL is a Tier 2 triumph for homogeneous defined glycoproteins (therapeutic proteins, glycopeptide vaccines, structural biology probes), not for classical high-MW bacterial capsular polysaccharide vaccines. Note that O-acetylated sialic acids or labile glycosidic esters require careful pH/thiol control during ligation and minimal TFA exposure during HPLC cleanup."
+    "caveats": "NCL/EPL is a Tier 2 triumph for homogeneous defined glycoproteins (therapeutic proteins, glycopeptide vaccines, structural biology probes), not for classical high-MW bacterial capsular polysaccharide vaccines. Note that O-acetylated sialic acids or labile glycosidic esters require careful pH/thiol control during ligation and minimal TFA exposure during HPLC cleanup.",
+    "benchGuide": {
+      "feasibility": "synthetic-chem-specialist",
+      "feasibilityLabel": "Synthetic Chemistry Specialist",
+      "feasibilityNote": "Gold standard for atomic-precision synthetic glycoproteins, but requires solid-phase glycopeptide synthesis (SPPS), recombinant intein thioester expression, anaerobic ligation, preparative RP-HPLC, and oxidative refolding — strictly a specialist peptide/glycoprotein chemistry lab workflow.",
+      "prerequisiteSkills": [
+        "Fmoc-SPPS of glycopeptides/α-thioesters or recombinant intein-MESNa thioester purification",
+        "Strict anaerobic manipulation (Ar/N₂ degassing) and in-process analytical RP-HPLC / ESI-MS monitoring",
+        "Preparative C4/C18 RP-HPLC, lyophilization, and oxidative protein refolding (GSH/GSSG)"
+      ],
+      "equipmentNeeded": [
+        "Analytical and preparative RP-HPLC systems (C4/C8/C18 columns) coupled to high-resolution ESI-MS",
+        "Lyophilizer, certified fume hood, and Ar/N₂ degassing manifold with sealed septum vials",
+        "Automated/manual SPPS synthesizer (for synthetic segments) and CD spectrometer (for refolding QC)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Degassed NCL Ligation Buffer (6 M Gdn·HCl, 0.2 M NaPi, pH 7.1)",
+          "recipe": "Dissolve 5.73 g guanidine·HCl (MW 95.53) and 0.276 g NaH₂PO₄·H₂O in ~6 mL ultrapure water (warm gently to dissolve), adjust pH to 7.1 with 5 M NaOH, bring to 10.0 mL, and 0.22 µm filter. Sparge vigorously with Ar/N₂ for 20 min before use."
+        },
+        {
+          "name": "Catalyst/Reductant Ligation Cocktail (50 mM MPAA + 25 mM TCEP)",
+          "recipe": "To 1.00 mL degassed NCL buffer add 8.41 mg MPAA (4-mercaptophenylacetic acid, MW 168.21) and 7.17 mg TCEP·HCl (MW 286.65). STRICTLY readjust pH back to 7.0–7.2 with 5 M NaOH (both reagents are strongly acidic!) and sparge again with Ar."
+        },
+        {
+          "name": "Thz Unmasking Reagent (0.2 M methoxylamine·HCl, pH 4.0; optional)",
+          "recipe": "Dissolve 16.7 mg methoxylamine·HCl in 1.00 mL ligation buffer (no MPAA), adjust pH to 4.0 with HCl/NaOH, and degas."
+        },
+        {
+          "name": "Radical Desulfurization Cocktail (MPAA-free!; optional)",
+          "recipe": "In 1.00 mL degassed 6 M Gdn·HCl / 0.2 M NaPi (pH 6.9), dissolve 57.3 mg TCEP·HCl (0.2 M), adjust pH to 6.9, then add 20 mM VA-044 (6.5 mg/mL) and 40 mM GSH (12.3 mg/mL) or 5–10% t-BuSH. Must be 100% MPAA-free!"
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1.0 µmol α-Thioester Fragment + 1.2 µmol N-Term Cys-Glycopeptide",
+        "summary": "(1) Dissolve 1.0 µmol C-terminal α-thioester peptide (or intein-released recombinant protein-MESNa thioester) and 1.2 µmol (1.2 eq) N-terminal Cys-glycopeptide together in 800 µL freshly degassed NCL cocktail (6 M Gdn·HCl, 0.2 M NaPi, 50 mM MPAA, 25 mM TCEP, pH 7.1; thioester = 1.25 mM) inside a septum-capped vial under Ar/N₂. (2) Flush headspace with Ar, seal with Parafilm, and incubate at 25–37 °C for 6–18 h (Gly/Ala/His junctions finish fast; Val/Ile/Pro may need 24–48 h). Pull 2 µL aliquots diluted into 0.1% TFA/H₂O to track clean product peak and absence of +18 Da thioester hydrolysis by analytical RP-HPLC/ESI-MS. (3) If converting ligation-site Cys → Ala, FIRST purify or dialyze completely free of MPAA (even trace MPAA quenches radicals!), then dissolve in 500 µL MPAA-free VA-044/TCEP/GSH cocktail at pH 6.9, 37 °C under Ar for 4–8 h until LC-MS shows quantitative -32 Da shift. (4) Quench/acidify gently, purify full-length denatured glycoprotein by preparative C4/C18 RP-HPLC (H₂O/MeCN/0.1% TFA — minimize acid dwell time if sialylated!), lyophilize promptly, and refold by slow dilution or dialysis into redox buffer (e.g., 1 mM GSH / 0.2 mM GSSG, pH 7.8, 4 °C). Verify single atomic mass by ESI-MS and native fold by CD.",
+        "inputs": [
+          "1.0 µmol C-terminal α-thioester fragment + 1.2 µmol (1.2 eq) N-terminal Cys-glycopeptide",
+          "800 µL degassed NCL buffer (6 M Gdn·HCl, 0.2 M NaPi, 50 mM MPAA, 25 mM TCEP, pH 7.1; 1.25 mM thioester)",
+          "6–18 h anaerobic ligation at 25–37 °C (tracked by RP-HPLC/ESI-MS); optional MPAA-free VA-044/TCEP desulfurization",
+          "Preparative C4/C18 RP-HPLC (minimal TFA exposure for sialic acids) → lyophilization → 4 °C redox refolding"
+        ],
+        "expectedYield": "Typically 40–70% isolated purified ligated product (lower, ~10–30%, after multi-segment assembly + refolding), with 100% single-isoform atomic homogeneity."
+      },
+      "whatSuccessLooksLike": [
+        "Analytical RP-HPLC shows clean disappearance of starting α-thioester peak and emergence of a single full-length ligated peak with minimal +18 Da hydrolyzed acid byproduct.",
+        "High-resolution ESI-MS matches the exact theoretical single-glycoform mass within <1 Da (and clean -32 Da shift after optional Cys→Ala desulfurization).",
+        "CD spectrum overlays with native reference protein and cell-based bioassay confirms full biological activity post-refolding."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Radical desulfurization stalls at 0% conversion",
+          "likelyCause": "Trace MPAA thiol catalyst carried over from NCL step (MPAA is a potent radical scavenger).",
+          "fix": "Purify the ligated intermediate thoroughly by RP-HPLC (or repeated ether/extraction washes) until UV/MS shows zero MPAA before adding VA-044."
+        },
+        {
+          "problem": "Dominant +18 Da hydrolyzed thioester byproduct",
+          "likelyCause": "pH drifted above 7.5, sluggish sterically hindered junction (Val/Ile/Pro), or insufficient MPAA/Cys-glycopeptide concentration.",
+          "fix": "Keep pH strictly at 7.0–7.2, increase peptide concentration (2–5 mM), or redesign the ligation junction to Gly/Ala/His/Met."
+        },
+        {
+          "problem": "Loss of terminal sialic acids after purification",
+          "likelyCause": "Prolonged exposure to warm 0.1% TFA during RP-HPLC or rotary evaporation.",
+          "fix": "Keep HPLC fractions chilled on ice, neutralize slightly or flash-freeze immediately, and lyophilize cold (or substitute formic acid / neutral-pH SEC if feasible)."
+        }
+      ],
+      "safetyNotes": [
+        "6 M Gdn·HCl is corrosive/irritating, MPAA and t-BuSH have potent malodorous sulfur toxicity, and TFA is severely corrosive — work exclusively in a certified fume hood with appropriate splash protection and sulfur-waste containment.",
+        "Endotoxin removal is mandatory if synthetic glycoproteins are used in cellular or mouse immunology experiments (use endotoxin-free HPLC solvents/tubes and LAL verification)."
+      ]
+    }
   },
   {
     "id": "cysteine-dha",
@@ -740,7 +956,78 @@
       "Requires high excess of synthetic glycosyl thiol; poor efficiency with bulky high-MW bacterial CPS.",
       "DBHDA elimination can produce minor off-target alkylation on accessible His/Lys residues if pushed too hard."
     ],
-    "caveats": "Dha 'tag-and-modify' chemistry is extraordinary for precision academic glycoproteins, histones, and small synthetic oligosaccharide probes (including β-D-glucose mimics). However, its Cα epimerization, high thiol-excess requirement, and poor coupling efficiency to megadalton CPS limit its near-term use in clinical bacterial conjugate vaccines."
+    "caveats": "Dha 'tag-and-modify' chemistry is extraordinary for precision academic glycoproteins, histones, and small synthetic oligosaccharide probes (including β-D-glucose mimics). However, its Cα epimerization, high thiol-excess requirement, and poor coupling efficiency to megadalton CPS limit its near-term use in clinical bacterial conjugate vaccines.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Runs in simple aqueous phosphate buffer without genetic-code expansion, but requires recombinant single-Cys mutant protein expression, synthetic glycosyl thiol precursors, and intact ESI-MS to track the -34 Da Cys→Dha intermediate cleanly.",
+      "prerequisiteSkills": [
+        "Site-directed mutagenesis and purification of a single accessible engineered-Cys protein",
+        "Degassing buffers and handling oxygen-sensitive thiols (glycosyl thiols + Ellman's assay)",
+        "Core intact ESI-MS/LC-MS tracking of -34 Da (Dha) and +MW (glycoconjugate) transitions"
+      ],
+      "equipmentNeeded": [
+        "Intact LC-MS / ESI-MS access (mandatory to confirm complete Cys→Dha conversion before adding thiol)",
+        "Zeba Spin Desalting Columns (7–10 kDa MWCO) or PD-10 columns",
+        "Thermomixer (37 °C), refrigerated centrifuge (4 °C), and Ar/N₂ sparging line",
+        "Fume hood (for DBHDA in DMF and odorous thiols) and CD/activity-assay instrumentation"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Degassed Reaction Buffer (50 mM sodium phosphate, pH 8.0)",
+          "recipe": "Dissolve 0.670 g Na₂HPO₄·7H₂O and 0.035 g NaH₂PO₄·H₂O in 50 mL ultrapure water, verify pH 8.0, filter, and sparge with Ar/N₂ for 15 min before use."
+        },
+        {
+          "name": "DBHDA Elimination Stock (50 mM in dry DMF, fresh)",
+          "recipe": "Dissolve 15.1 mg 2,5-dibromohexanediamide (DBHDA, MW 301.96) in 1.00 mL anhydrous DMF immediately before use (warm gently if needed; keep dry)."
+        },
+        {
+          "name": "Glycosyl Thiol Stock (100 mM sodium 1-thio-β-D-glucose in degassed pH 7.8 buffer)",
+          "recipe": "Dissolve 21.8 mg sodium 1-thio-β-D-glucose (MW 218.20) in 1.00 mL degassed 50 mM sodium phosphate, pH 7.8 under Ar/N₂. Keep strictly anaerobic (check free thiol by Ellman's assay if aged)."
+        },
+        {
+          "name": "Storage Buffer (PBS, pH 7.2)",
+          "recipe": "Standard sterile, endotoxin-free 1× PBS, pH 7.2."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 2.0 mg Single-Cys Protein (~27 kDa) + 1-Thio-β-D-Glucose",
+        "summary": "Assumes a purified model protein carrying ONE solvent-exposed engineered Cys (MW 27 kDa → 2.0 mg = 74.1 nmol Cys; e.g., SBL-S156C). (1) Ensure Cys is monomeric/reduced: optionally treat with 1.5 eq TCEP for 15 min, then desalt immediately via Zeba column into 1.00 mL degassed 50 mM sodium phosphate, pH 8.0 (2.0 mg/mL, 74.1 µM). Confirm reduced Cys mass (+0 Da) by core LC-MS and free thiol by Ellman's assay. (2) <strong>Cys → Dha elimination:</strong> Add 44.4 µL freshly prepared 50 mM DBHDA in DMF (2.22 µmol = 30 eq; final DMF = 4.3% v/v). Shake gently at 37 °C for 90 min. Verify clean -34 Da shift (loss of H₂S) by core intact LC-MS! (3) <strong>Desalt out excess DBHDA:</strong> Immediately pass through a chilled Zeba Spin column (7 kDa MWCO) equilibrated in degassed 50 mM sodium phosphate, pH 7.8 (critical — leftover DBHDA will destroy incoming glycosyl thiol!). (4) <strong>Thio-Michael glycosylation:</strong> Under Ar/N₂, add 148 µL freshly prepared 100 mM sodium 1-thio-β-D-glucose (3.23 mg, 14.8 µmol = 200 eq) to the ~1.0 mL Dha-protein. Incubate 2 h at 25–37 °C until core LC-MS shows quantitative +196 Da shift (S-linked Glc addition; produces Cα D/L epimeric mixture). Desalt into PBS, pH 7.2 (Zeba/SEC) and store at 2–8 °C.",
+        "inputs": [
+          "2.0 mg single-Cys engineered protein (assumed MW 27 kDa → 74.1 nmol) in 1.00 mL degassed 50 mM NaPi, pH 8.0",
+          "44.4 µL of 50 mM DBHDA in DMF (2.22 µmol = 30 eq) → 90 min at 37 °C (monitor -34 Da shift)",
+          "Immediate Zeba desalt into degassed 50 mM NaPi, pH 7.8 (removes all excess DBHDA)",
+          "148 µL of 100 mM sodium 1-thio-β-D-glucose (3.23 mg, 14.8 µmol = 200 eq) → 2 h at 25–37 °C → desalt into PBS"
+        ],
+        "expectedYield": "Typically 1.4–1.8 mg site-specific S-linked glycoprotein mimic (70–90% protein recovery) with exact 1:1 site occupancy (D/L epimer mixture at Cα)."
+      },
+      "whatSuccessLooksLike": [
+        "Intermediate intact LC-MS shows a single clean -34 Da peak (Cys → Dha) with zero residual starting Cys or +139 Da stalled mono-alkylated intermediate.",
+        "Final intact LC-MS shows complete disappearance of Dha and a crisp +MW_glycosyl-thiol peak (e.g., +196 Da for Glc-SH).",
+        "Wild-type (Cys-free) control treated identically shows zero modification, proving 100% site selectivity; tryptic LC-MS/MS pinpoints modification strictly to the engineered site."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "DBHDA stalls as mono-alkylated intermediate (+~140–220 Da) instead of -34 Da Dha",
+          "likelyCause": "Buried Cys sterically slows the second intramolecular elimination step, or pH < 7.8.",
+          "fix": "Verify pH is 8.0, extend incubation to 3 h at 37 °C (checking LC-MS hourly), or relocate Cys to a more solvent-exposed loop."
+        },
+        {
+          "problem": "Zero sugar addition despite clean -34 Da Dha peak",
+          "likelyCause": "Glycosyl thiol oxidized into inactive disulfide dimer, or leftover DBHDA scavenged the thiol.",
+          "fix": "Check glycosyl thiol by Ellman's assay/MS, keep stocks strictly under Ar/N₂, and verify complete DBHDA removal by desalting before Step 4."
+        },
+        {
+          "problem": "Off-target +MW peaks on Lys/His",
+          "likelyCause": "Excessive DBHDA equivalents (>100 eq) or pH > 8.5 during elimination.",
+          "fix": "Drop DBHDA to 20–30 eq, hold pH strictly at 8.0, and check a Cys-free WT control."
+        }
+      ],
+      "safetyNotes": [
+        "DBHDA is a bis-alkylating electrophile (mutagenic/irritant hazard) — weigh and prepare DMF stocks inside a certified fume hood wearing nitrile/butyl gloves, and quench residual DBHDA with dilute cysteine/DTT aqueous solution before disposal.",
+        "Handle DMF and volatile/odorous glycosyl thiols inside the fume hood; verify endotoxin clearance before any cellular or animal assay."
+      ]
+    }
   },
   {
     "id": "tyr-plp",
@@ -932,7 +1219,74 @@
       "Still yields multi-site mixtures across 2-4 accessible Tyr residues rather than true 1-site homogeneity.",
       "Has not yet advanced to late-stage clinical vaccine trials."
     ],
-    "caveats": "Always include Tris buffer during PTAD reactions — omitting it leads to rampant off-target lysine modification disguised as apparent 'tyrosine click' loading. In PLP transamination, verify the N-terminal sequence (Ala/Gly/Asp/Glu/Met preferred) and inspect intact MS carefully for stable +231/+247 Da PLP-derived covalent adducts."
+    "caveats": "Always include Tris buffer during PTAD reactions — omitting it leads to rampant off-target lysine modification disguised as apparent 'tyrosine click' loading. In PLP transamination, verify the N-terminal sequence (Ala/Gly/Asp/Glu/Met preferred) and inspect intact MS carefully for stable +231/+247 Da PLP-derived covalent adducts.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "Works directly on unmodified wild-type CRM197 (no genetic engineering!), but requires unstable PTAD-click reagent preparation, strict Tris-scavenger control, and core LC-MS/MS tryptic peptide mapping to prove Tyr selectivity over Lys isocyanate artifacts.",
+      "prerequisiteSkills": [
+        "Precision portion-wise reagent addition and buffer exchange into Tris (PTAD) or phosphate (PLP)",
+        "Handling moisture-sensitive, rapidly hydrolyzing electrophiles in anhydrous MeCN",
+        "Core intact LC-MS and tryptic LC-MS/MS peptide mapping (essential to verify Tyr vs. Lys labeling)"
+      ],
+      "equipmentNeeded": [
+        "Core intact ESI-MS/LC-MS and LC-MS/MS peptide mapping facility",
+        "Zeba Spin Desalting Columns (7 kDa MWCO) and Amicon Ultra-4 concentrators (30 kDa)",
+        "Vortex mixer, analytical balance, fume hood (for dry MeCN/PTAD), and 37 °C incubator (PLP route)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "CRITICAL Tris Scavenger Buffer (100 mM Tris·HCl, 150 mM NaCl, pH 7.4)",
+          "recipe": "Dissolve 1.21 g Tris base and 0.877 g NaCl in 80 mL ultrapure water, adjust pH to 7.4 with conc. HCl, bring to 100 mL, and 0.22 µm filter. MANDATORY for PTAD (scavenges Lys-reactive isocyanate byproducts!)."
+        },
+        {
+          "name": "PTAD-Azide Stock (20 mM in anhydrous MeCN, fresh immediately before use)",
+          "recipe": "Equilibrate desiccated PTAD-N₃ (-20 °C) to RT. Inside a dry fume hood, dissolve ~2.8 mg PTAD-azide (MW ~280 Da; check vendor exact MW!) in 500 µL anhydrous MeCN (20 mM). Bright pink/red color confirms intact active reagent (fades to pale/colorless if hydrolyzed!)."
+        },
+        {
+          "name": "Alternative PLP Transamination Buffer (10 mM PLP, 25 mM NaPi, pH 6.5)",
+          "recipe": "Dissolve 2.65 mg PLP·H₂O (MW 265.16) in 1.00 mL 25 mM sodium phosphate; strictly readjust pH to 6.5 with 1 M NaOH and protect from light."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 2.0 mg Wild-Type CRM197 + Portion-Wise PTAD-Azide Tagging",
+        "summary": "Keep Tris scavenger present — NEVER run PTAD in plain phosphate buffer! (1) Buffer-exchange 2.0 mg native wild-type CRM197 (34.2 nmol) into 1.00 mL of 100 mM Tris·HCl, 150 mM NaCl, pH 7.4 (34.2 µM protein). (2) Prepare fresh 20 mM PTAD-N₃ in anhydrous MeCN (bright red/pink). Add in FOUR separate portions spaced 5 min apart at RT with immediate gentle vortexing: add 4.3 µL (86 nmol = 2.5 eq) at t = 0, 5, 10, and 15 min (total 17.2 µL MeCN = 1.7% v/v, 344 nmol = 10 eq total!). Portion-wise dosing beats aqueous hydrolysis and maximizes clean Tyr tagging. (3) Immediately pass the reaction through a Zeba Spin column (7 kDa MWCO) equilibrated in reductant-free PBS, pH 7.2 to clear decomposed PTAD/Tris-urea adducts. Submit a small aliquot to core intact LC-MS (expect 2–4 Tyr-tagged sites on CRM197) and tryptic peptide mapping (verify modification on Tyr hotspots and negligible Lys-isocyanate). (4) Click the purified CRM197-Tyr-N₃ directly to DBCO-glycan via standard SPAAC (PBS pH 7.2, 16 h RT, metal-free) and polish by 30 kDa UF/DF + SEC. (Alternative PLP route: incubate 2.0 mg protein in 1.0 mL 10 mM PLP, pH 6.5, 37 °C, 18–24 h in dark, desalt, then oxime-ligate aminooxy-glycan with aniline.)",
+        "inputs": [
+          "2.0 mg native wild-type CRM197 (34.2 nmol) in 1.00 mL 100 mM Tris·HCl, 150 mM NaCl, pH 7.4 (CRITICAL scavenger)",
+          "4 × 4.3 µL portions of fresh 20 mM PTAD-N₃ in dry MeCN (total 17.2 µL = 344 nmol = 10 eq; spaced 5 min apart at RT)",
+          "Zeba desalt into reductant-free PBS, pH 7.2 → intact LC-MS & peptide mapping QC",
+          "Subsequent SPAAC click with DBCO-glycan (16 h, RT, PBS pH 7.2) → 30 kDa UF/DF + SEC"
+        ],
+        "expectedYield": "Typically 1.4–1.7 mg tagged CRM197 (70–85% recovery) bearing 2–4 predominantly Tyr-localized azide handles (verified by LC-MS/MS)."
+      },
+      "whatSuccessLooksLike": [
+        "Fresh PTAD-N₃ stock is vividly pink/red upon dissolving in dry MeCN and fades cleanly upon mixing into Tris buffer.",
+        "Core intact LC-MS shows discrete +1 to +4 PTAD-N₃ additions with zero heavy smearing or aggregation.",
+        "Tryptic LC-MS/MS peptide mapping localizes modifications cleanly to solvent-exposed Tyr residues (e.g., CRM197 Tyr27/46/358/380) with negligible Lys-isocyanate side adducts.",
+        "Pre-hydrolyzed PTAD negative control (incubated 15 min in water first) gives zero covalent modification."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Peptide mapping shows rampant lysine labeling instead of tyrosine",
+          "likelyCause": "Tris buffer was omitted or concentration was too low, allowing PTAD-derived phenylisocyanates to attack Lys ε-amines.",
+          "fix": "Always run PTAD in 50–100 mM Tris·HCl, pH 7.4 (never PBS alone!) and verify selectivity against a PBS-only comparison control."
+        },
+        {
+          "problem": "Very low tagging (<0.5 copies/protein)",
+          "likelyCause": "PTAD stock already hydrolyzed by moisture (pale/colorless) or added as a single bolus instead of portions.",
+          "fix": "Open a fresh desiccated PTAD vial, verify vivid red color in dry MeCN, and add in 4–5 small aliquots spaced 5 min apart."
+        },
+        {
+          "problem": "PLP transamination yields little ketone or heavy +231/+247 Da covalent adducts",
+          "likelyCause": "Incompatible N-terminal residue (Pro, Val, Ile, Ser, Thr, Cys, His, Trp perform poorly with PLP).",
+          "fix": "Confirm N-terminal sequence is Gly, Ala, Asp, Glu, or Met; consider shorter reaction time or lower PLP (1–5 mM) if adducts accumulate."
+        }
+      ],
+      "safetyNotes": [
+        "Prepare PTAD/MeCN stocks strictly in a certified fume hood (flammable acetonitrile; reactive moisture-sensitive electrophile; avoid inhaling dust or vapor).",
+        "Do not use reducing agents (DTT/TCEP) after installing PTAD-azide handles, and verify final conjugate endotoxin (<0.5 EU/µg protein) via LAL assay before mouse studies."
+      ]
+    }
   },
   {
     "id": "iedda",
@@ -1116,7 +1470,73 @@
       "Relatively bulky dihydropyridazine/pyridazine linker scar may elicit anti-linker antibodies in prophylactic vaccine settings.",
       "Expensive specialized reagents and ncAA/genetic-code-expansion upstream costs; no licensed glycoconjugate vaccines yet."
     ],
-    "caveats": "IEDDA's extraordinary kinetics make it potentially ideal for conjugating dilute, ultra-high-molecular-weight bacterial polysaccharides where SPAAC becomes sluggish. However, always choose methyl-tetrazine (MeTz) over unsubstituted H-tetrazine for aqueous stability during longer workflows, store TCO strictly shielded from thiols/light/copper, and evaluate anti-linker immunogenicity carefully in preclinical vaccine studies."
+    "caveats": "IEDDA's extraordinary kinetics make it potentially ideal for conjugating dilute, ultra-high-molecular-weight bacterial polysaccharides where SPAAC becomes sluggish. However, always choose methyl-tetrazine (MeTz) over unsubstituted H-tetrazine for aqueous stability during longer workflows, store TCO strictly shielded from thiols/light/copper, and evaluate anti-linker immunogenicity carefully in preclinical vaccine studies.",
+    "benchGuide": {
+      "feasibility": "biochem-core-needed",
+      "feasibilityLabel": "Biochem / Protein-Eng Core",
+      "feasibilityNote": "The actual Tz-TCO ligation is one of the easiest, fastest reactions ever run (mix and watch pink turn clear in minutes!), but acquiring site-specific TCO-bearing proteins and validating intact adducts/active-TCO titer require a protein-engineering core and LC-MS.",
+      "prerequisiteSkills": [
+        "Light-, thiol-, and copper-free handling of TCO-tagged stocks (strictly stored dark at -20/-80 °C)",
+        "UV-Vis bleaching check at ~515–530 nm (tetrazine consumption) and buffer exchange",
+        "Core intact LC-MS interpretation (accounting for -28 Da N₂ extrusion and gradual -2 Da pyridazine oxidation)"
+      ],
+      "equipmentNeeded": [
+        "Amber/foil-wrapped tubes, -80 °C freezer, and Zeba Spin Desalting Columns (7–10 kDa MWCO)",
+        "UV-Vis spectrophotometer/NanoDrop (to monitor ~520 nm magenta tetrazine peak)",
+        "Core intact ESI-MS/LC-MS and SEC-MALS (to detect hydrophobic TCO/Tz aggregation)"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "MeTz-Glycan Stock (2.0 mM in PBS, pH 7.2; prefer methyl-tetrazine!)",
+          "recipe": "Dissolve methyl-tetrazine (MeTz)-functionalized glycan (e.g., assumed MW 1,500 Da → 0.30 mg in 100 µL PBS, pH 7.2) to yield a vivid pink/magenta 2.0 mM solution. Store dark at -20 °C."
+        },
+        {
+          "name": "Catalyst- & Thiol-Free Ligation Buffer (PBS, pH 7.2)",
+          "recipe": "Endotoxin-free 1× PBS, pH 7.2 (strictly NO DTT, GSH, β-ME, or trace Cu²⁺ — they catalyze TCO <em>trans</em>-to-<em>cis</em> isomerization!)."
+        },
+        {
+          "name": "Active-TCO Titration Control (1 mM MeTz-fluorophore or MeTz-amine)",
+          "recipe": "Small analytical stock in DMSO/PBS to verify what fraction of TCO handles on the stored protein remain active (<em>trans</em>) before committing precious glycan."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 1.0 mg TCO-Protein (~58.4 kDa) + 2 eq MeTz-Glycan (MW 1.5 kDa)",
+        "summary": "Runs quantitatively even at low-micromolar dilution! (1) Thaw 1.0 mg TCO-bearing protein (17.1 nmol; assume 1 site-specific TCO) in 1.00 mL foil-wrapped thiol-free PBS, pH 7.2 (17.1 µM). Confirm active TCO fraction on a tiny aliquot by UV titration with MeTz control probe (~520 nm bleaching). (2) <strong>Rapid catalyst-free IEDDA:</strong> Add 17.1 µL of 2.0 mM MeTz-glycan (34.2 nmol, 0.051 mg = 2.0 eq; pink/magenta color visible!). Mix gently by pipetting at RT (20–25 °C) in dim light. Watch the magenta ~520 nm absorbance rapidly drop (~50% intensity consumed as 1 eq reacts!) within 5–30 min (allow 60 min for bulky oligosaccharides/polysaccharides). (3) <strong>Purify immediately:</strong> Pass through a Zeba Spin column (7 kDa MWCO) or 30 kDa Amicon Ultra-4 into cold PBS, pH 7.2 to remove the 1 eq excess MeTz-glycan. (4) Submit for core intact LC-MS (expect +MW_MeTz-glycan - 28 Da [N₂ loss], with optional gradual -2 Da aromatization to stable pyridazine over hours–days) and SEC-MALS to confirm monomeric purity.",
+        "inputs": [
+          "1.0 mg TCO-tagged protein (assumed MW 58.4 kDa → 17.1 nmol, 17.1 µM) in 1.00 mL dark, thiol-free PBS, pH 7.2",
+          "17.1 µL of 2.0 mM MeTz-glycan (assumed MW 1,500 Da → 34.2 nmol = 2.0 eq; vivid magenta)",
+          "5–60 min RT catalyst-free ligation (real-time ~520 nm bleaching)",
+          "Zeba / 30 kDa UF cleanup into PBS, pH 7.2 → intact LC-MS & SEC-MALS"
+        ],
+        "expectedYield": "Typically 0.80–0.95 mg near-quantitative site-specific conjugate (80–95% protein recovery) with exact stoichiometry matching active TCO count."
+      },
+      "whatSuccessLooksLike": [
+        "Rapid drop in the ~515–530 nm magenta tetrazine absorbance band within minutes (partial bleaching matched to stoichiometric consumption of TCO; complete bleaching if TCO is in excess).",
+        "Core intact LC-MS shows quantitative mass shift matching +(MeTz-glycan - 28 Da N₂), with an optional -2 Da window as dihydropyridazine oxidizes to aromatic pyridazine.",
+        "Non-TCO carrier + MeTz-glycan negative control shows zero reaction or sticking; SEC-MALS confirms monomeric conjugate."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Incomplete conversion even with excess MeTz-glycan",
+          "likelyCause": "TCO partially isomerized to unreactive <em>cis</em>-cyclooctene during storage due to light, thiols, or trace copper.",
+          "fix": "Test active-TCO titer on a fresh aliquot; store TCO proteins strictly dark at -80 °C in thiol- and metal-free buffer (add 0.1–1 mM EDTA if metals suspected)."
+        },
+        {
+          "problem": "Tetrazine reagent loses pink color before mixing with protein",
+          "likelyCause": "Unsubstituted H-tetrazine hydrolyzed in aqueous buffer (especially pH > 8).",
+          "fix": "Switch to methyl-tetrazine (MeTz), which is far more stable in aqueous buffers, and keep pH at 7.0–7.4."
+        },
+        {
+          "problem": "Aggregate/dimer peak appears on SEC-MALS",
+          "likelyCause": "Hydrophobic TCO/tetrazine/pyridazine linkers promoting self-association at high copy number.",
+          "fix": "Insert PEG₃–PEG₄ hydrophilic spacers between protein/glycan and TCO/MeTz, or lower copy number."
+        }
+      ],
+      "safetyNotes": [
+        "IEDDA itself requires zero toxic catalysts or harsh reagents and extrudes only benign N₂ gas — standard nitrile gloves and safety glasses suffice for aqueous dilutions.",
+        "Keep TCO reagents shielded from strong UV lamps (eye/light protection) and verify endotoxin clearance (LAL assay) before any mouse imaging or vaccine experiment."
+      ]
+    }
   },
   {
     "id": "thiol-ene-radical",
@@ -1278,6 +1698,73 @@
       "Very large reagent excesses required; fails or yields poorly with high-MW bacterial CPS.",
       "Zero GMP/regulatory precedent; metal photocatalysts (Ru/Ir) raise purification and toxicology barriers."
     ],
-    "caveats": "Classify strictly as Tier 4 (Emerging / Proof-of-Concept): while <strong>Benjamin G. Davis</strong> and <strong>Hee-Sung Park</strong>'s 2016 <em>Science</em> papers are landmark chemical-biology achievements (and later extensions explored photoredox catalysts to soften conditions), diastereomeric Cα scrambling, oxidative damage, high reagent excess, and strict anaerobic handling keep radical Dha C-glycosylation far from clinical vaccine manufacturing."
+    "caveats": "Classify strictly as Tier 4 (Emerging / Proof-of-Concept): while <strong>Benjamin G. Davis</strong> and <strong>Hee-Sung Park</strong>'s 2016 <em>Science</em> papers are landmark chemical-biology achievements (and later extensions explored photoredox catalysts to soften conditions), diastereomeric Cα scrambling, oxidative damage, high reagent excess, and strict anaerobic handling keep radical Dha C-glycosylation far from clinical vaccine manufacturing.",
+    "benchGuide": {
+      "feasibility": "synthetic-chem-specialist",
+      "feasibilityLabel": "Synthetic Chemistry Specialist",
+      "feasibilityNote": "Tier 4 exploratory proof-of-concept requiring strict Ar/glovebox oxygen exclusion, calibrated narrow-band 365 nm UV LEDs (TEC) or specialized Zn/Cu–alkyl iodide/NaBH₄ radical additions (Dha C–C), and rigorous LC-MS/MS auditing for oxidative protein damage and Cα epimers.",
+      "prerequisiteSkills": [
+        "Strict anaerobic/Schlenk-line or glovebox technique (O₂ completely kills radicals and creates ROS damage)",
+        "Synthesis/handling of alkene-glycosides (TEC) or alkyl/glycosyl halide radical precursors (Dha C–C)",
+        "Advanced high-res ESI-MS & LC-MS/MS peptide mapping to audit +16/+32 Da Met/Trp/Tyr oxidation and chiral epimer analysis"
+      ],
+      "equipmentNeeded": [
+        "Schlenk line with Ar/N₂ (or anaerobic glovebox) and septum-sealed glass reaction vials",
+        "Narrow-band 365 nm UV LED light source with intensity control (TEC only; 2016 Dha C–C routes are light-free!)",
+        "UV-protective safety goggles (365 nm blocking) and fume hood",
+        "High-resolution intact ESI-MS, tryptic LC-MS/MS peptide mapping, and preparative RP-HPLC/IEX"
+      ],
+      "reagentRecipes": [
+        {
+          "name": "Strictly Deoxygenated Buffer (50 mM NaPi, pH 7.2)",
+          "recipe": "Prepare 50 mM sodium phosphate, pH 7.2 and sparge vigorously with Ar (or freeze-pump-thaw 3×) for 30 min. Keep sealed under Ar on ice."
+        },
+        {
+          "name": "Water-Soluble Photoinitiator (LAP, 100 mM in degassed water; TEC only)",
+          "recipe": "Dissolve 2.94 mg lithium phenyl-2,4,6-trimethylbenzoylphosphinate (LAP, MW 294.21) in 100 µL degassed water; wrap in foil immediately and use fresh. (Note: DPAP requires DMF/MeOH cosolvent.)"
+        },
+        {
+          "name": "Allyl/Pentenyl-Glycoside Stock (100 mM in degassed water; TEC)",
+          "recipe": "Dissolve 100 µmol alkene-glycoside (e.g., 22.0 mg allyl β-D-glucopyranoside, MW 220.22) in 1.00 mL degassed water and sparge under Ar."
+        }
+      ],
+      "workedExample": {
+        "title": "Worked Bench Example: 0.5 mg Single-Cys Model Protein (~27 kDa) + Photoinduced TEC",
+        "summary": "Exploratory small scale on a robust model protein (NOT recommended for fragile CRM197 without extensive damage screening). (1) In a septum-sealed 1.5 mL glass vial inside a fume hood/glovebox, place 0.50 mg reduced single-Cys protein (18.5 nmol) in 475 µL strictly Ar-sparged 50 mM NaPi, pH 7.2 (37 µM protein). Sparge headspace gently with Ar for 5 min on ice. (2) Add 18.5 µL degassed 100 mM allyl β-D-glucopyranoside (1.85 µmol = 100 eq) and 5.0 µL freshly prepared 100 mM LAP photoinitiator (0.50 µmol; 1.0 mM final; total vol ≈ 500 µL). (3) Irradiate with a narrow-band 365 nm UV LED at RT for 20 min (stop early if heating occurs; run a dark/no-LAP control and a WT Cys-free UV control in parallel!). (4) Turn off LED and immediately desalt through a chilled Zeba Spin column (7 kDa MWCO) into PBS, pH 7.2 to halt radical propagation and remove excess sugar/LAP. (5) Submit straight to high-resolution intact LC-MS checking desired +220 Da adduct AND any +16/+32 Da Met/Trp/Tyr oxidation peaks. (For the alternative light-free Dha C–C route, incubate purified Dha-protein anaerobically with excess glycosyl/alkyl halide + freshly prepared NaBH₄ [or Zn/Cu with alkyl iodides] at 4–25 °C for 0.5–3 h, then desalt immediately.)",
+        "inputs": [
+          "0.50 mg reduced single-Cys robust model protein (27 kDa → 18.5 nmol) in 475 µL strictly Ar-sparged 50 mM NaPi, pH 7.2",
+          "18.5 µL of 100 mM allyl β-D-glucopyranoside (1.85 µmol = 100 eq) + 5.0 µL of 100 mM LAP (1.0 mM final)",
+          "365 nm narrow-band UV LED irradiation, 20 min RT, strictly anaerobic (run dark & WT UV controls!)",
+          "Immediate Zeba desalt into PBS, pH 7.2 → high-res LC-MS audit for +16/+32 Da oxidative damage"
+        ],
+        "expectedYield": "Variable (typically 30–70% conversion on small robust model proteins; drops steeply with bulky oligosaccharides/CPS and may require IEX/RP-HPLC to remove oxidized byproducts)."
+      },
+      "whatSuccessLooksLike": [
+        "High-resolution intact ESI-MS shows clear desired +MW adduct (+220 Da for allyl-Glc) with minimal +16/+32 Da oxidative peaks and minimal protein dimer.",
+        "Dark/no-initiator control shows 0% modification; WT (Cys-/Dha-free) UV control quantifies low background oxidation.",
+        "CD spectroscopy confirms survival of tertiary fold, and peptide mapping verifies intact native disulfide bridges."
+      ],
+      "troubleshooting": [
+        {
+          "problem": "Heavy +16 / +32 Da oxidized peaks and protein fragmentation",
+          "likelyCause": "Incomplete O₂ exclusion (dissolved oxygen creates reactive oxygen species/peroxides under UV/radical initiation) or over-irradiation.",
+          "fix": "Degas rigorously with Ar (or run in a glovebox), switch from high-energy UV to longer-wavelength narrow-band 365 nm LED, cut irradiation time to 5–15 min, and desalt immediately after turning off the light."
+        },
+        {
+          "problem": "Low conversion despite clean degassing",
+          "likelyCause": "Poor solubility of DPAP photoinitiator in water, or Cys partially oxidized to disulfide.",
+          "fix": "Switch DPAP to water-soluble LAP, or add 10–20% DMF/MeOH if protein tolerates it; confirm free Cys by Ellman's assay before starting."
+        },
+        {
+          "problem": "Two chromatographically distinct isomers in Dha C–C products",
+          "likelyCause": "Expected outcome — radical conjugate addition onto planar Dha generates D/L diastereomers at Cα.",
+          "fix": "Document the epimeric ratio by chiral LC/NMR on model peptides; accept mixture for exploratory probing or pursue enzymatic glycosylation if true stereochemical homogeneity is essential."
+        }
+      ],
+      "safetyNotes": [
+        "Wear certified 365 nm UV-blocking safety goggles and shield skin when operating UV LED sources (even brief scatter damages eyes/cornea).",
+        "Handle alkyl/glycosyl halides (potential alkylating mutagens), NaBH₄ (flammable H₂ evolution), and DMF cosolvents strictly inside a certified fume hood; quench excess radical precursors/metals appropriately before waste disposal."
+      ]
+    }
   }
 ]
