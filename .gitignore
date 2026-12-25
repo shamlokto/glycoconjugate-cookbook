@@ -5,3 +5,6 @@ tmp_frontier/
 __pycache__/
 *.pyc
 .env
+data/protocols.json
+data/sources.json
+data/slices/

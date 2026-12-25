@@ -23,6 +23,16 @@ A concepts-to-bench, evidence-ranked laboratory reference for microbiology and i
 
 Every recipe sheet includes a complete **`benchGuide`** section alongside its protocol: lab feasibility badge and note, **Fresh Stock Recipes**, **Equipment Needed**, **Bench Safety**, a warm-parchment **Worked Bench Example**, checkable **Reagents & Materials** and **Step-by-Step Procedure** checklists persisted in `localStorage`, **What Success Looks Like**, a **Troubleshooting** table (`Problem | Likely Cause | Fix`), inline SVG mechanistic diagrams (`diagrams.js`), Markdown export, and a print-ready `@media print` stylesheet.
 
+## Access & Encryption
+
+The hosted cookbook is password-gated using client-side **AES-256-CBC + HMAC-SHA256** (PBKDF2-SHA256, 150,000 iterations). Only encrypted data bundles (`data/protocols.enc.json` and `data/sources.enc.json`) are committed to this repository; plaintext source slices (`data/slices/`, `data/protocols.json`, `data/sources.json`) are kept local via `.gitignore`.
+
+To re-encrypt after updating local data:
+
+```bash
+COOKBOOK_PASSWORD="<password>" python3 scripts/encrypt_data.py
+```
+
 ## Local Preview
 
 ```bash

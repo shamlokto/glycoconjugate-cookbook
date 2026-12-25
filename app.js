@@ -2701,28 +2701,103 @@
     }
   }
 
-  function init() {
-    els.loading = $('loading-state');
-    els.error = $('load-error-banner');
-    els.toast = $('toast');
+  var AUTH_SESSION_KEY = 'glyco_cookbook_pw';
 
-    bindGlobalNav();
+  function b64ToBytes(b64) {
+    var bin = atob(b64);
+    var bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return bytes;
+  }
+
+  function decryptBlob(blob, password) {
+    var enc = new TextEncoder();
+    var salt = b64ToBytes(blob.salt);
+    var iv = b64ToBytes(blob.iv);
+    var mac = b64ToBytes(blob.mac);
+    var ct = b64ToBytes(blob.ct);
+
+    return crypto.subtle.importKey('raw', enc.encode(password), 'PBKDF2', false, ['deriveBits'])
+      .then(function (baseKey) {
+        return crypto.subtle.deriveBits(
+          { name: 'PBKDF2', salt: salt, iterations: blob.iter, hash: 'SHA-256' },
+          baseKey,
+          512
+        );
+      })
+      .then(function (bits) {
+        var raw = new Uint8Array(bits);
+        return Promise.all([
+          crypto.subtle.importKey('raw', raw.slice(0, 32), { name: 'AES-CBC' }, false, ['decrypt']),
+          crypto.subtle.importKey('raw', raw.slice(32, 64), { name: 'HMAC', hash: 'SHA-256' }, false, ['verify'])
+        ]);
+      })
+      .then(function (keys) {
+        var encKey = keys[0];
+        var macKey = keys[1];
+        var macInput = new Uint8Array(iv.length + ct.length);
+        macInput.set(iv, 0);
+        macInput.set(ct, iv.length);
+        return crypto.subtle.verify('HMAC', macKey, mac, macInput).then(function (ok) {
+          if (!ok) throw new Error('BAD_PASSWORD');
+          return crypto.subtle.decrypt({ name: 'AES-CBC', iv: iv }, encKey, ct);
+        });
+      })
+      .then(function (pt) {
+        return new TextDecoder().decode(pt);
+      });
+  }
+
+  function showAuthError(msg) {
+    var errEl = $('auth-error');
+    if (!errEl) return;
+    errEl.textContent = msg;
+    errEl.hidden = false;
+  }
+
+  function unlockAndLoad(password) {
+    var btn = $('unlock-btn');
+    var errEl = $('auth-error');
+    var gate = $('auth-gate');
+    var shell = $('cookbook-shell');
+    if (errEl) errEl.hidden = true;
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = 'Decrypting…';
+    }
+
+    if (!window.crypto || !window.crypto.subtle) {
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = 'Unlock Cookbook';
+      }
+      showAuthError('Web Crypto is unavailable. Open this site over https:// or http://localhost.');
+      return;
+    }
 
     Promise.all([
-      fetch('data/protocols.json').then(function (r) {
-        if (!r.ok) throw new Error('HTTP ' + r.status + ' loading data/protocols.json');
+      fetch('data/protocols.enc.json').then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status + ' loading data/protocols.enc.json');
         return r.json();
       }),
-      fetch('data/sources.json').then(function (r) {
-        if (!r.ok) return [];
+      fetch('data/sources.enc.json').then(function (r) {
+        if (!r.ok) return null;
         return r.json();
-      }).catch(function () { return []; })
-    ]).then(function (results) {
-      var pData = results[0];
-      var sData = results[1];
+      }).catch(function () { return null; })
+    ]).then(function (blobs) {
+      return Promise.all([
+        decryptBlob(blobs[0], password),
+        blobs[1] ? decryptBlob(blobs[1], password) : Promise.resolve('[]')
+      ]);
+    }).then(function (texts) {
+      var pData = JSON.parse(texts[0]);
+      var sData = JSON.parse(texts[1]);
       if (!pData || !Array.isArray(pData.protocols)) {
-        throw new Error('Malformed data/protocols.json structure');
+        throw new Error('Malformed protocols data structure');
       }
+
+      try { window.sessionStorage.setItem(AUTH_SESSION_KEY, password); } catch (e) {}
+
       state.meta = pData.meta || {};
       state.protocols = pData.protocols.slice().sort(function (a, b) {
         return a.robustnessRank - b.robustnessRank;
@@ -2735,6 +2810,9 @@
       state.compareSlots = ['reductive-amination', 'pgls-o-linked-ost', 'ribosomal-incorporation-gce-fit']
         .filter(function (id) { return !!state.byId[id]; });
 
+      if (gate) gate.hidden = true;
+      if (shell) shell.hidden = false;
+
       populateHeaderMeta();
       if (els.loading) els.loading.hidden = true;
 
@@ -2743,8 +2821,53 @@
       if (parsed.scrollTo === 'inventors') state.pendingScrollToInventors = true;
       activateTab(parsed.tab, { recipeId: parsed.recipeId, scrollTop: false, skipHash: true });
     }).catch(function (err) {
-      showLoadError(err && err.message ? err.message : 'Unexpected loading error.');
+      try { window.sessionStorage.removeItem(AUTH_SESSION_KEY); } catch (e) {}
+      if (gate) gate.hidden = false;
+      if (shell) shell.hidden = true;
+      var msg = err && err.message === 'BAD_PASSWORD'
+        ? 'Incorrect password. Please try again.'
+        : 'Could not unlock encrypted cookbook data (' + (err && err.message ? err.message : 'Unexpected error') + ').';
+      showAuthError(msg);
+    }).then(function () {
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = 'Unlock Cookbook';
+      }
     });
+  }
+
+  function init() {
+    els.loading = $('loading-state');
+    els.error = $('load-error-banner');
+    els.toast = $('toast');
+
+    bindGlobalNav();
+
+    var form = $('unlock-form');
+    var pwInput = $('auth-password');
+    if (form && pwInput) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var pw = pwInput.value.trim();
+        if (!pw) return;
+        unlockAndLoad(pw);
+      });
+    }
+
+    var lockBtn = $('lock-btn');
+    if (lockBtn) {
+      lockBtn.addEventListener('click', function () {
+        try { window.sessionStorage.removeItem(AUTH_SESSION_KEY); } catch (e) {}
+        window.location.reload();
+      });
+    }
+
+    // Auto-unlock within same browser tab session
+    var saved = null;
+    try { saved = window.sessionStorage.getItem(AUTH_SESSION_KEY); } catch (e) {}
+    if (saved) {
+      unlockAndLoad(saved);
+    }
   }
 
   if (document.readyState === 'loading') {
