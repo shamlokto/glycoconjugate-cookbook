@@ -7,7 +7,7 @@
     "categoryLabel": "Classical Chemical Conjugation",
     "tier": 1,
     "tierLabel": "Tier 1: Clinically Validated Gold Standard",
-    "clinicalStatus": "Licensed globally across major conjugate vaccines (e.g., Prevnar 7/13/20, Vaxneuvance, HibTITER, Menjugate-class analogs).",
+    "clinicalStatus": "Licensed globally across major conjugate vaccines (e.g., Prevnar 7/13/20, Vaxneuvance PCV15, Meningitec, NeisVac-C, MenAfriVac; HibTITER discontinued in the US in 2007; note Menjugate uses SIDEA, not direct reductive amination).",
     "yearInvented": 1974,
     "glycoconjugateYear": 1981,
     "inventors": [
@@ -195,7 +195,7 @@
     "categoryLabel": "Classical Chemical Conjugation",
     "tier": 1,
     "tierLabel": "Tier 1: Clinically Validated Gold Standard",
-    "clinicalStatus": "Licensed globally (e.g., Synflorix PCV10, Pneumosil PCV10, MenHibrix, and multiple Hib/meningococcal conjugates).",
+    "clinicalStatus": "Licensed globally (e.g., Synflorix PCV10, Pneumosil PCV10, Nimenrix MenACWY-TT, and multiple Hib/meningococcal conjugates; MenHibrix discontinued in 2017 for commercial reasons).",
     "yearInvented": 1982,
     "glycoconjugateYear": 1996,
     "inventors": [
@@ -213,7 +213,7 @@
       },
       {
         "name": "Andrew Lees",
-        "affiliation": "Uniformed Services University / Fina Biosolutions, USA",
+        "affiliation": "Uniformed Services University, USA (later founded Fina Biosolutions, 2006)",
         "year": 1996,
         "contribution": "With <strong>Brett L. Nelson</strong> and <strong>James J. Mond</strong>, adapted CDAP activation to soluble capsular polysaccharides for rapid, gentle protein-polysaccharide conjugate vaccine synthesis."
       }
@@ -597,7 +597,7 @@
     "categoryLabel": "Classical Chemical Conjugation",
     "tier": 1,
     "tierLabel": "Tier 1: Clinically Validated Gold Standard",
-    "clinicalStatus": "Clinically validated in licensed vaccines (e.g., Hib-TT second step, MenACWY-D/Menactra-class, Vi-rEPA typhoid candidates, and widespread bioconjugate reagents).",
+    "clinicalStatus": "Clinically validated in licensed vaccines (e.g., Typbar-TCV Vi-TT [WHO-prequalified], Hib-TT second step, and widespread bioconjugate reagents; Menactra [DT carrier] discontinued in 2022, replaced by MenQuadfi; Vi-rEPA was the NIH precursor).",
     "yearInvented": 1955,
     "glycoconjugateYear": 1983,
     "inventors": [
@@ -639,8 +639,8 @@
     "citationMetrics": {
       "seminalCitations": 1732,
       "glycoconjugateLandmarkCitations": 208,
-      "glycoconjugateCorpusCount": 3417,
-      "corpusQuery": "(EDC OR EDAC OR carbodiimide) AND (glycoconjugate OR \"conjugate vaccine\" OR \"polysaccharide-protein\" OR neoglycoprotein)",
+      "glycoconjugateCorpusCount": 108,
+      "corpusQuery": "title_and_abstract.search:(EDC OR EDAC OR carbodiimide) AND (glycoconjugate OR \"conjugate vaccine\" OR \"polysaccharide-protein\" OR neoglycoprotein)",
       "retrievedDate": "2026-12-25",
       "source": "OpenAlex"
     },
@@ -773,7 +773,7 @@
       "O-acylisourea intermediates hydrolyze rapidly in water or rearrange irreversibly to stable N-acylureas (neutralized with Sulfo-NHS).",
       "Polyanionic CPS can strongly complex basic proteins electrostatically, complicating purification and free-PS assays."
     ],
-    "caveats": "When working with uronic-acid-containing <em>Streptococcus pneumoniae</em> CPS (e.g., serotypes 1, 3, 4, 5, 8, 9V, 12F, 22F) or <em>Salmonella</em> Typhi Vi, EDC/Sulfo-NHS works well without disturbing glucose reducing ends. Always use a two-step activation/desalt sequence when coupling directly to protein lysines to prevent carrier self-polymerization, and avoid hydroxylamine quenching on O-acetylated serotypes (use glycine or ethanolamine instead)."
+    "caveats": "When working with carboxyl-containing <em>Streptococcus pneumoniae</em> CPS (uronic acids in serotypes 1, 3, 5, 8, 9V, 12F, 22F; acid-labile pyruvate ketal in serotype 4) or <em>Salmonella</em> Typhi Vi, EDC/Sulfo-NHS works well without disturbing glucose reducing ends. Always use a two-step activation/desalt sequence when coupling directly to protein lysines to prevent carrier self-polymerization, and avoid hydroxylamine quenching on O-acetylated serotypes (use glycine or ethanolamine instead)."
   },
   {
     "id": "thioether-sidea",
@@ -820,7 +820,7 @@
     },
     "papers": [
       {
-        "role": "glycoconjugate_landmark",
+        "role": "seminal",
         "title": "Bimolecular chemistry of macromolecules: synthesis of bacterial polysaccharide conjugates with Neisseria meningitidis membrane protein",
         "authors": "Stephen Marburg, D. Jorn, Richard L. Tolman, Byron Arison, John P. McCauley, Peter J. Kniskern, et al.",
         "journal": "Journal of the American Chemical Society",
@@ -1365,7 +1365,7 @@
       },
       {
         "role": "protocol",
-        "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: IV. THE SYNTHESIS OF THEp-AMINOBENZYL ETHER OF THE SOLUBLE SPECIFIC SUBSTANCE OF TYPE III PNEUMOCOCCUS AND ITS COUPLING WITH PROTEIN",
+        "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: IV. THE SYNTHESIS OF THE p-AMINOBENZYL ETHER OF THE SOLUBLE SPECIFIC SUBSTANCE OF TYPE III PNEUMOCOCCUS AND ITS COUPLING WITH PROTEIN",
         "authors": "Walther F. Goebel, Oswald T. Avery",
         "journal": "The Journal of Experimental Medicine",
         "year": 1931,
@@ -1380,7 +1380,7 @@
       },
       {
         "role": "glycoconjugate_landmark",
-        "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: V. THE IMMUNOLOGICAL SPECIFITY OF AN ANTIGEN PREPARED BY COMBINING THE CAPSULAR POLYSACCHARIDE OF TYPE III PNEUMOCOCCUS WITH FOREIGN PROTEIN",
+        "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: V. THE IMMUNOLOGICAL SPECIFICITY OF AN ANTIGEN PREPARED BY COMBINING THE CAPSULAR POLYSACCHARIDE OF TYPE III PNEUMOCOCCUS WITH FOREIGN PROTEIN",
         "authors": "Oswald T. Avery, Walther F. Goebel",
         "journal": "The Journal of Experimental Medicine",
         "year": 1931,

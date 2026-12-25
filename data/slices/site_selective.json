@@ -7,7 +7,7 @@
     "categoryLabel": "Site-Selective & Bioorthogonal Conjugation",
     "tier": 2,
     "tierLabel": "Tier 2: Broadly Validated & Clinical-Stage",
-    "clinicalStatus": "Clinical-stage lead platform for site-specific conjugate vaccines (e.g., VAX-24 24-valent pneumococcal vaccine Phase 1/2 published in <em>The Lancet Infectious Diseases</em>, advancing toward Phase 3).",
+    "clinicalStatus": "Clinical-stage lead platform for site-specific conjugate vaccines (VAX-24 completed infant Phase 2 in Mar 2025; VAX-31 met all primary co-endpoints in adult Phase 3 OPUS-1 in Oct 2026 [non-inferior across 28 shared serotypes vs. Prevnar 20/Capvaxive; BLA targeted H1 2028] and reported positive infant Phase 2 PD3 results in Dec 2026).",
     "yearInvented": 2002,
     "glycoconjugateYear": 2021,
     "inventors": [
@@ -33,7 +33,7 @@
         "name": "Jeff Fairman",
         "affiliation": "Vaxcyte, Inc., San Carlos, USA",
         "year": 2021,
-        "contribution": "With <strong>Paresh Agarwal</strong> and collaborators, pioneered cell-free protein synthesis (XpressCF) to produce eCRM197 bearing defined <em>p</em>-azidomethyl-L-phenylalanine (pAMF) residues for SPAAC conjugation to DBCO-functionalized <em>Streptococcus pneumoniae</em> CPS (VAX-24)."
+        "contribution": "With <strong>Paresh Agarwal</strong> and collaborators, pioneered cell-free protein synthesis (XpressCF) to produce eCRM197 bearing defined (e.g., 5–6) <em>p</em>-azidomethyl-L-phenylalanine (pAMF, azide) residues for SPAAC conjugation to DBCO-functionalized <em>Streptococcus pneumoniae</em> CPS (VAX-24/VAX-31)."
       }
     ],
     "summary": "Azide-alkyne click chemistry transformed glycoconjugation from random crosslinking into precision bioconjugate engineering. Independently discovered in 2002 as Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC) by <strong>Vsevolod V. Rostovtsev</strong>, <strong>K. Barry Sharpless</strong>, and colleagues and by <strong>Christian Wenzel Tornøe</strong>, <strong>Morten Meldal</strong>, and colleagues, and liberated from toxic copper in 2004 by <strong>Nicholas J. Agard</strong>, <strong>Jennifer A. Prescher</strong>, and <strong>Carolyn R. Bertozzi</strong> via strain-promoted azide-alkyne cycloaddition (SPAAC), the reaction fuses an azide and a terminal or strained alkyne (e.g., DBCO, BCN) into a remarkably stable 1,2,3-triazole. Its flagship clinical realization is Vaxcyte's VAX-24 pneumococcal vaccine (<strong>Jeff Fairman</strong> et al., 2021; <strong>James Wassil</strong> et al., 2023/2024): cell-free synthesis (XpressCF) incorporates six site-specific non-canonical amino acids (pAMF) outside CRM197's critical T-cell epitopes, allowing mild, copper-free SPAAC attachment of DBCO-derivatized <em>Streptococcus pneumoniae</em> CPS with dramatically reduced carrier suppression.",
@@ -49,8 +49,8 @@
     "citationMetrics": {
       "seminalCitations": 14020,
       "glycoconjugateLandmarkCitations": 60,
-      "glycoconjugateCorpusCount": 8984,
-      "corpusQuery": "(CuAAC OR SPAAC OR \"azide-alkyne\" OR DBCO OR XpressCF) AND (glycoconjugate OR \"conjugate vaccine\" OR glycoprotein OR polysaccharide)",
+      "glycoconjugateCorpusCount": 350,
+      "corpusQuery": "title_and_abstract.search:(CuAAC OR SPAAC OR \"azide-alkyne\" OR DBCO OR XpressCF) AND (glycoconjugate OR \"conjugate vaccine\" OR glycoprotein OR polysaccharide)",
       "retrievedDate": "2026-12-25",
       "source": "OpenAlex"
     },
@@ -68,7 +68,7 @@
         "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/12203546/",
         "citedByCount": 14020,
         "isRetracted": false,
-        "note": "Canonical 2002 Sharpless/Fokin discovery of Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC)."
+        "note": "Canonical 2002 <strong>Sharpless</strong>/<strong>Fokin</strong> discovery of Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC)."
       },
       {
         "role": "seminal",
@@ -83,7 +83,7 @@
         "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/11975567/",
         "citedByCount": 10163,
         "isRetracted": false,
-        "note": "Independent 2002 Meldal discovery of Cu(I)-catalyzed 1,2,3-triazole click ligation on solid-phase peptides."
+        "note": "Independent 2002 <strong>Meldal</strong> discovery of Cu(I)-catalyzed 1,2,3-triazole click ligation on solid-phase peptides."
       },
       {
         "role": "seminal",
@@ -98,7 +98,7 @@
         "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/15547999/",
         "citedByCount": 3812,
         "isRetracted": false,
-        "note": "Foundational 2004 Bertozzi paper inventing copper-free strain-promoted azide-alkyne cycloaddition (SPAAC)."
+        "note": "Foundational 2004 <strong>Bertozzi</strong> paper inventing copper-free strain-promoted azide-alkyne cycloaddition (SPAAC)."
       },
       {
         "role": "glycoconjugate_landmark",
@@ -151,7 +151,7 @@
       "scale": "5-50 mg DBCO-functionalized CPS; 5-25 mg eCRM197-pAMF",
       "duration": "1-2 days (DBCO-CPS installation 2-6 h + desalting; SPAAC click 4-16 h; polishing)",
       "materials": [
-        "Engineered carrier protein bearing site-specific azide ncAAs (e.g., eCRM197 with 6 pAMF residues via XpressCF or amber suppression)",
+        "Engineered carrier protein bearing site-specific azide ncAAs (e.g., eCRM197 with defined pAMF residues, e.g., 5–6 sites, via XpressCF or amber suppression)",
         "Purified CPS functionalized with DBCO or BCN linker (e.g., DBCO-PEG4-amine installed onto CDAP- or periodate-activated CPS)",
         "Coupling buffer: 50 mM potassium phosphate or PBS, pH 7.0-7.4, 5-10% sucrose (stabilizer)",
         "Optional CuAAC alternative reagents (for non-clinical/analytical oligo work): CuSO4, THPTA or BTTAA ligand, sodium ascorbate, aminoguanidine",
@@ -237,7 +237,7 @@
         "name": "Philip E. Dawson",
         "affiliation": "The Scripps Research Institute, La Jolla, USA",
         "year": 2006,
-        "contribution": "With <strong>Anouk Dirksen</strong> and <strong>Tilman Mathias Hackeng</strong>, discovered nucleophilic catalysis by aniline, accelerating oxime and hydrazone ligation by orders of magnitude at mildly acidic to neutral pH."
+        "contribution": "With <strong>Anouk Dirksen</strong> and <strong>Tilman Mathias Hackeng</strong> (Maastricht University), discovered nucleophilic catalysis by aniline, accelerating oxime and hydrazone ligation by orders of magnitude at mildly acidic to neutral pH."
       },
       {
         "name": "James C. Paulson",
@@ -376,7 +376,7 @@
       "Aniline is toxic and requires thorough removal (or replacement with safer catalysts like p-anisidine/m-phenylenediamine or self-catalyzing ortho-amino groups).",
       "Direct coupling to unmodified reducing-end glucose yields slow kinetics and cyclic/acyclic isomer mixtures."
     ],
-    "caveats": "For <em>Streptococcus pneumoniae</em> CPS containing sialic acid (none in most classic serotypes, though present in group B <em>Streptococcus</em> and <em>Neisseria meningitidis</em> MenB/C/W/Y!), PAL provides exquisite regioselectivity. For neutral glucose-reducing-end oligosaccharides, avoid relying on unactivated hemiacetal oxime formation unless elevated temperature/acidic pH is tolerable; instead install a defined ketone/aldehyde aglycone or use squarate/SPAAC."
+    "caveats": "While <em>Streptococcus pneumoniae</em> CPS serotypes do not contain sialic acid (Neu5Ac), sialic acid is present in group B <em>Streptococcus</em> and <em>Neisseria meningitidis</em> MenB/C/W/Y (note MenB α(2,8)-polyNeu5Ac is a self-antigen with no licensed glycoconjugate vaccine; licensed MenB vaccines are protein-based), PAL provides exquisite regioselectivity. For neutral glucose-reducing-end oligosaccharides, avoid relying on unactivated hemiacetal oxime formation unless elevated temperature/acidic pH is tolerable; instead install a defined ketone/aldehyde aglycone or use squarate/SPAAC."
   },
   {
     "id": "ncl-epl",
@@ -427,7 +427,7 @@
     },
     "citationMetrics": {
       "seminalCitations": 4810,
-      "glycoconjugateLandmarkCitations": 287,
+      "glycoconjugateLandmarkCitations": 419,
       "glycoconjugateCorpusCount": 1473,
       "corpusQuery": "(\"native chemical ligation\" OR \"expressed protein ligation\") AND (glycoprotein OR glycopeptide OR glycoconjugate)",
       "retrievedDate": "2026-12-25",
@@ -589,7 +589,7 @@
       },
       {
         "name": "Justin M. Chalker",
-        "affiliation": "University of Oxford / Flinders University, Australia",
+        "affiliation": "University of Oxford, UK (later Flinders University, Australia)",
         "year": 2011,
         "contribution": "With <strong>Smita B. Gunnoo</strong>, <strong>Omar Boutureira</strong>, and <strong>Benjamin G. Davis</strong>, introduced 2,5-dibromohexanediamide (DBHDA) as the gold-standard selective bis-alkylation-elimination reagent converting Cys cleanly to Dha."
       }
@@ -786,8 +786,8 @@
     "citationMetrics": {
       "seminalCitations": 528,
       "glycoconjugateLandmarkCitations": 141,
-      "glycoconjugateCorpusCount": 13170,
-      "corpusQuery": "(pyridoxal OR PLP OR PTAD OR \"tyrosine-selective\") AND (glycoconjugate OR glycoprotein OR CRM197 OR \"conjugate vaccine\")",
+      "glycoconjugateCorpusCount": 24,
+      "corpusQuery": "title_and_abstract.search:(PTAD OR \"4-phenyl-3H-1,2,4-triazole-3,5(4H)-dione\" OR \"tyrosine-selective\" OR \"N-terminal transamination\") AND (glycoconjugate OR \"conjugate vaccine\" OR bioconjugation OR CRM197 OR glycoprotein)",
       "retrievedDate": "2026-12-25",
       "source": "OpenAlex"
     },
@@ -1140,13 +1140,13 @@
         "name": "Benjamin G. Davis",
         "affiliation": "University of Oxford, UK",
         "year": 2016,
-        "contribution": "With <strong>Tom H. Wright</strong>, <strong>Ben J. Bower</strong>, <strong>Justin M. Chalker</strong>, and colleagues, achieved 'posttranslational mutagenesis' — visible-light-free/aqueous radical C-C bond formation on dehydroalanine (Dha) using alkyl halides and NaBH4 (and related photoredox variants) to forge authentic C-linked protein modifications including glycans."
+        "contribution": "With <strong>Tom H. Wright</strong>, <strong>Ben J. Bower</strong>, <strong>Justin M. Chalker</strong>, and colleagues, achieved 'posttranslational mutagenesis' — light-free aqueous radical C–C bond formation on dehydroalanine (Dha) using alkyl/glycosyl halides and NaBH<sub>4</sub> (not Ru/Ir photoredox) to forge authentic C-linked protein modifications including glycans."
       },
       {
         "name": "Hee-Sung Park",
         "affiliation": "KAIST, Daejeon, Republic of Korea",
         "year": 2016,
-        "contribution": "With <strong>Aerin Yang</strong>, <strong>Sura Ha</strong>, <strong>Jihye Ahn</strong>, and colleagues, published a companion <em>Science</em> strategy generating site-specific authentic protein modifications via visible-light/Zn-mediated radical C-C conjugate addition onto dehydroalanine."
+        "contribution": "With <strong>Aerin Yang</strong>, <strong>Sura Ha</strong>, <strong>Jihye Ahn</strong>, and colleagues, published a companion <em>Science</em> strategy generating site-specific authentic protein modifications by genetically encoding <em>O</em>-phosphoserine (Sep), converting to dehydroalanine (Dha), and performing Zn/Cu-mediated radical C–C conjugate addition of alkyl iodides (not visible-light photoredox)."
       }
     ],
     "summary": "Radical glycosylation strategies push past ionic heterolinkages to build ultra-stable thioether (C-S) or non-hydrolyzable C-linked (C-C) protein glycoconjugates. First, <strong>Alessandro Dondoni</strong>, <strong>Alessandro Massi</strong>, <strong>Paolo Nanni</strong>, and <strong>Aldo Roda</strong> (2009) introduced UV-photoinduced thiol-ene coupling (TEC), adding alkene-tethered glycosides to protein cysteines under mild aqueous illumination. Subsequently, in twin landmark 2016 <em>Science</em> papers, <strong>Tom H. Wright</strong>, <strong>Benjamin G. Davis</strong>, and colleagues — alongside <strong>Aerin Yang</strong>, <strong>Hee-Sung Park</strong>, and colleagues — unveiled 'posttranslational mutagenesis' via radical C-C bond formation onto dehydroalanine (Dha), installing authentic, hydrolytically indestructible carbon-linked side chains and PTM/sugar mimics directly on folded proteins in water. Despite breathtaking chemical ingenuity, this entry sits firmly in Tier 4 because free-radical conditions risk oxidative Trp/Tyr/Met damage and disulfide scrambling, Cα addition produces diastereomeric D/L epimeric mixtures, yields drop sharply with bulky polysaccharides, and there is zero clinical manufacturing precedent.",
@@ -1162,8 +1162,8 @@
     "citationMetrics": {
       "seminalCitations": 166,
       "glycoconjugateLandmarkCitations": 339,
-      "glycoconjugateCorpusCount": 3250,
-      "corpusQuery": "(\"thiol-ene\" OR photoredox) AND (dehydroalanine OR glycosylation OR glycoconjugation OR glycoprotein)",
+      "glycoconjugateCorpusCount": 81,
+      "corpusQuery": "title_and_abstract.search:(\"thiol-ene\" OR \"thiol-ene coupling\" OR \"radical C-C\" OR \"posttranslational mutagenesis\") AND (dehydroalanine OR glycoconjugation OR glycoconjugate OR glycopeptide OR glycoprotein)",
       "retrievedDate": "2026-12-25",
       "source": "OpenAlex"
     },
@@ -1219,11 +1219,11 @@
       "scale": "0.1-2 mg robust Cys- or Dha-engineered model protein; large molar excess radical precursor/alkene",
       "duration": "1-6 h (strictly degassed setup; short irradiation/radical step; immediate quenching and desalting)",
       "materials": [
-        "Engineered single-Cys protein (TEC) or purified Dha-protein prepared via DBHDA (radical C-C route)",
-        "TEC: allyl/pentenyl glycoside (50-200 eq) + water-soluble photoinitiator (LAP or DPAP, 0.5-5 mM)",
-        "Radical Dha: alkyl/glycosyl iodide or bromide radical precursor (100-500 eq) + NaBH4 (or Zn/NH4Cl, or visible-light photocatalyst such as Ru(bpy)3Cl2)",
-        "Degassed aqueous buffer (50 mM sodium phosphate, pH 7.0-7.4; oxygen strictly excluded!)",
-        "365 nm UV LED (TEC) or blue visible-light LED (photoredox); Schlenk/Ar glovebox setup"
+        "Engineered single-Cys protein (TEC) or purified Dha-protein prepared via DBHDA or Sep conversion (radical C–C route)",
+        "TEC (<strong>Dondoni</strong> 2009): alkene/allyl/pentenyl glycoside (50–200 eq) + water-soluble photoinitiator (LAP, 0.5–2 mM; note DPAP is poorly water-soluble and requires DMF/MeOH cosolvent)",
+        "Radical Dha: alkyl/glycosyl halide radical precursor (100–500 eq) + NaBH<sub>4</sub> (<strong>Wright</strong> &amp; <strong>Davis</strong> 2016) or Zn/Cu with alkyl iodides (<strong>Yang</strong> &amp; <strong>Park</strong> 2016)",
+        "Degassed aqueous buffer (50 mM sodium phosphate, pH 7.0–7.4; oxygen strictly excluded!)",
+        "365 nm UV LED (TEC only; 2016 Dha C–C routes are light-free); Schlenk/Ar glovebox setup"
       ],
       "steps": [
         {
@@ -1235,8 +1235,8 @@
         {
           "step": 2,
           "title": "Radical initiation (TEC or Dha C-C route)",
-          "details": "For thiol-ene (TEC): add alkene-glycoside (50-200 eq) and water-soluble photoinitiator (e.g., LAP, 1-2 mM) to reduced Cys-protein and irradiate with narrow-band 365 nm LED for 15-60 min at RT. For radical Dha C-C addition (Davis 2016): add alkyl/glycosyl halide precursor (excess) and freshly prepared NaBH4 (or Zn/visible-light photocatalyst) to Dha-protein in degassed pH 7.0-7.4 buffer at 4-25 °C for 30-180 min.",
-          "conditions": "TEC: 365 nm, 15-60 min; Dha: 4-25 °C, 0.5-3 h (Ar)"
+          "details": "For thiol-ene (TEC, <strong>Dondoni</strong> 2009): add alkene-glycoside (50–200 eq) and water-soluble photoinitiator (e.g., LAP, 1–2 mM; add DMF/MeOH cosolvent if using DPAP) to reduced Cys-protein and irradiate with narrow-band 365 nm LED for 15–60 min at RT. For radical Dha C–C addition: add alkyl/glycosyl halide precursor (excess) and freshly prepared NaBH<sub>4</sub> (<strong>Wright</strong> &amp; <strong>Davis</strong> 2016) or Zn/Cu with alkyl iodides (<strong>Yang</strong> &amp; <strong>Park</strong> 2016) to Dha-protein in degassed pH 7.0–7.4 buffer at 4–25 °C for 30–180 min (no light required).",
+          "conditions": "TEC: 365 nm, 15–60 min; Dha: light-free, 4–25 °C, 0.5–3 h (Ar)"
         },
         {
           "step": 3,

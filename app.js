@@ -74,8 +74,11 @@
     'squarate': true,
     'diazonium': true,
     'acyl-azide-ime': true,
+    'thioether-sidea': true,
+    'click-cuaac-spaac': true,
     'maps-affinity-coupling': true,
-    'synthetic-oligosaccharide-aga': true
+    'synthetic-oligosaccharide-aga': true,
+    'self-adjuvanting-glycolipid': true
   };
 
   var STORAGE_PREFIX = 'glyco_cookbook_v1:';
@@ -102,7 +105,8 @@
     bibSearch: '',
     bibSort: 'citedByCount',
     bibRetractedOnly: false,
-    pendingScrollToCompare: false
+    pendingScrollToCompare: false,
+    pendingScrollToInventors: false
   };
 
   var els = {};
@@ -358,7 +362,12 @@
     lines.push('## Verified References');
     (p.papers || []).forEach(function (r) {
       var flag = r.isRetracted ? ' [RETRACTED]' : '';
-      lines.push('- **' + r.title + '**' + flag + ' — ' + r.authors + ' (*' + r.journal + '*, ' + r.year + '). DOI: ' + r.doi + ' | Citations: ' + r.citedByCount);
+      var linkParts = [];
+      if (r.doi) linkParts.push('[DOI: ' + r.doi + '](https://doi.org/' + r.doi + ')');
+      if (r.pubmedUrl && r.pmid) linkParts.push('[PubMed (' + r.pmid + ')](' + r.pubmedUrl + ')');
+      if (r.openalexUrl) linkParts.push('[OpenAlex](' + r.openalexUrl + ')');
+      linkParts.push('Citations: ' + r.citedByCount);
+      lines.push('- **' + r.title + '**' + flag + ' — ' + r.authors + ' (*' + r.journal + '*, ' + r.year + '). ' + linkParts.join(' | '));
     });
     return lines.join('\n');
   }
@@ -380,8 +389,10 @@
       if (CHAPTER_BY_ID[cid]) return { tab: cid, recipeId: null };
     }
     if (CHAPTER_BY_ID[h]) return { tab: h, recipeId: null };
-    if (h === 'ranking' || h === 'compare') return { tab: 'ranking', recipeId: null };
-    if (h === 'bibliography' || h === 'inventors') return { tab: 'bibliography', recipeId: null };
+    if (h === 'ranking') return { tab: 'ranking', recipeId: null, scrollTo: null };
+    if (h === 'compare') return { tab: 'ranking', recipeId: null, scrollTo: 'compare' };
+    if (h === 'bibliography') return { tab: 'bibliography', recipeId: null, scrollTo: null };
+    if (h === 'inventors') return { tab: 'bibliography', recipeId: null, scrollTo: 'inventors' };
     return { tab: 'toc', recipeId: null };
   }
 
@@ -463,6 +474,13 @@
       if (!opts.skipHash && window.location.hash !== '#bibliography') {
         try { history.replaceState(null, '', '#bibliography'); } catch (e) {}
       }
+      if (state.pendingScrollToInventors) {
+        state.pendingScrollToInventors = false;
+        setTimeout(function () {
+          var inv = $('inventors-section');
+          if (inv) inv.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 40);
+      }
     }
 
     if (opts.scrollTop && window.scrollY > 36) {
@@ -506,7 +524,7 @@
       { id: 'glc', label: 'Glc Reducing-End OK (' + glcCount + ')' },
       { id: 'site-selective', label: 'Site-Selective' },
       { id: 'in-vivo', label: 'In Vivo Single-Step' },
-      { id: 'mild-ph', label: 'Mild pH / O-Acetyl Friendly' }
+      { id: 'mild-ph', label: 'Mild pH / O-Acetyl Friendly', title: 'Excludes workflows with harsh pH, prolonged alkaline amination, or strong base/acid during activation or deprotection' }
     ];
 
     var html = '';
@@ -540,7 +558,8 @@
     html += '  </div>';
     html += '  <div class="goal-pills" role="group" aria-label="Quick goal filters">';
     goalButtons.forEach(function (g) {
-      html += '<button type="button" class="goal-pill' + (state.tocGoal === g.id ? ' active' : '') + '" data-goal="' + g.id + '">' + escapeHtml(g.label) + '</button>';
+      var titleAttr = g.title ? ' title="' + escapeHtml(g.title) + '"' : '';
+      html += '<button type="button" class="goal-pill' + (state.tocGoal === g.id ? ' active' : '') + '" data-goal="' + g.id + '"' + titleAttr + '>' + escapeHtml(g.label) + '</button>';
     });
     html += '    <span class="finder-count" id="toc-match-count"></span>';
     html += '  </div>';
@@ -620,7 +639,7 @@
         html += '        <span class="toc-num">#' + pad2(p.robustnessRank) + '</span>';
         html += '        <div class="toc-recipe-main">';
         html += '          <div class="toc-recipe-name">' + escapeHtml(p.name) + '</div>';
-        html += '          <div class="toc-recipe-sub">' + escapeHtml(firstInv) + ' (' + p.yearInvented + ') · ' + sanitizeHtml(stripTags(p.clinicalStatus)) + '</div>';
+        html += '          <div class="toc-recipe-sub">' + escapeHtml(firstInv) + ' (' + p.yearInvented + ') · ' + sanitizeHtml(p.clinicalStatus) + '</div>';
         html += '        </div>';
         html += '        <span class="toc-recipe-time" title="' + escapeHtml(stripTags(p.protocol.duration)) + '">' + escapeHtml(shortDuration(p.protocol.duration)) + '</span>';
         html += '        <span class="toc-recipe-cites">' + fmtNum(p.citationMetrics.glycoconjugateLandmarkCitations) + '<span>landmark cites</span></span>';
@@ -1390,7 +1409,7 @@
     html += '</section>';
 
     // Inventors Directory
-    html += '<section class="section-card">';
+    html += '<section class="section-card" id="inventors-section">';
     html += '  <div class="section-head-row">';
     html += '    <div><h2 class="section-title">Inventors Directory (' + allInventors.length + ' Investigators)</h2><p class="section-sub">Search by investigator name, institution, or recipe.</p></div>';
     html += '    <input type="search" id="inventor-search-input" class="search-input" style="max-width:300px;padding-left:0.85rem;" placeholder="Filter inventors or institutions…" value="' + escapeHtml(state.inventorSearch) + '" aria-label="Search inventors">';
@@ -1408,7 +1427,7 @@
       html += '<div class="tier-rubric-card"><strong>' + escapeHtml(tm.short) + '</strong>' + escapeHtml(tm.desc) + '</div>';
     });
     html += '  </div>';
-    html += '  <p style="font-size:0.82rem;color:var(--ink-secondary);margin:0;">Citation metadata and abstracts were retrieved from <a href="https://help.openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex</a> and cross-checked against <a href="https://pubmed.ncbi.nlm.nih.gov/disclaimer/" target="_blank" rel="noopener noreferrer">PubMed</a> / <a href="https://www.ncbi.nlm.nih.gov/home/about/policies/" target="_blank" rel="noopener noreferrer">NCBI Policies</a> (' + escapeHtml(state.meta ? state.meta.generatedAt : '2026-12-25') + '). Always verify individual article licenses before redistribution.</p>';
+    html += '  <p style="font-size:0.82rem;color:var(--ink-secondary);margin:0;">Citation metadata and abstracts were retrieved from <a href="https://help.openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex</a> and cross-checked against <a href="https://pubmed.ncbi.nlm.nih.gov/disclaimer/" target="_blank" rel="noopener noreferrer">PubMed</a> / <a href="https://www.ncbi.nlm.nih.gov/home/about/policies/" target="_blank" rel="noopener noreferrer">NCBI Policies</a> (' + escapeHtml(state.meta ? state.meta.generatedAt : '2026-12-25') + '). Note: corpus counts reflect each recipe\u2019s OpenAlex query scope (<code>title_and_abstract.search:</code> for Ch. 5, PglS, and tightened high-noise Ch. 1\u20134 queries; broader full-text queries elsewhere). Always verify individual article licenses before redistribution.</p>';
     html += '</section>';
 
     // Searchable Verified Bibliography
@@ -1630,7 +1649,9 @@
 
     window.addEventListener('hashchange', function () {
       var parsed = parseHash();
-      activateTab(parsed.tab, { recipeId: parsed.recipeId, scrollTop: true, skipHash: true });
+      if (parsed.scrollTo === 'compare') state.pendingScrollToCompare = true;
+      if (parsed.scrollTo === 'inventors') state.pendingScrollToInventors = true;
+      activateTab(parsed.tab, { recipeId: parsed.recipeId, scrollTop: !parsed.scrollTo, skipHash: true });
     });
   }
 
@@ -1695,6 +1716,8 @@
       if (els.loading) els.loading.hidden = true;
 
       var parsed = parseHash();
+      if (parsed.scrollTo === 'compare') state.pendingScrollToCompare = true;
+      if (parsed.scrollTo === 'inventors') state.pendingScrollToInventors = true;
       activateTab(parsed.tab, { recipeId: parsed.recipeId, scrollTop: false, skipHash: true });
     }).catch(function (err) {
       showLoadError(err && err.message ? err.message : 'Unexpected loading error.');

@@ -18,7 +18,7 @@
       "click-cuaac-spaac"
     ],
     "notes": [
-      "Canonical 2002 Sharpless/Fokin discovery of Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC)."
+      "Canonical 2002 <strong>Sharpless</strong>/<strong>Fokin</strong> discovery of Cu(I)-catalyzed azide-alkyne cycloaddition (CuAAC)."
     ]
   },
   {
@@ -40,7 +40,7 @@
       "click-cuaac-spaac"
     ],
     "notes": [
-      "Independent 2002 Meldal discovery of Cu(I)-catalyzed 1,2,3-triazole click ligation on solid-phase peptides."
+      "Independent 2002 <strong>Meldal</strong> discovery of Cu(I)-catalyzed 1,2,3-triazole click ligation on solid-phase peptides."
     ]
   },
   {
@@ -84,7 +84,7 @@
       "click-cuaac-spaac"
     ],
     "notes": [
-      "Foundational 2004 Bertozzi paper inventing copper-free strain-promoted azide-alkyne cycloaddition (SPAAC)."
+      "Foundational 2004 <strong>Bertozzi</strong> paper inventing copper-free strain-promoted azide-alkyne cycloaddition (SPAAC)."
     ]
   },
   {
@@ -436,7 +436,7 @@
       "synthetic-oligosaccharide-aga"
     ],
     "notes": [
-      "Landmark Quimi-Hib vaccine — first licensed synthetic carbohydrate conjugate vaccine in humans (Haemophilus influenzae type b)."
+      "Landmark Quimi-Hib vaccine — first licensed synthetic carbohydrate conjugate vaccine in humans (<em>Haemophilus influenzae</em> type b)."
     ]
   },
   {
@@ -964,7 +964,7 @@
       "geomv-gmma"
     ],
     "notes": [
-      "Seminal engineered Escherichia coli OMV vaccine platform delivering foreign antigens without exogenous adjuvant."
+      "Seminal engineered <em>Escherichia coli</em> OMV vaccine platform delivering foreign antigens without exogenous adjuvant."
     ]
   },
   {
@@ -1188,7 +1188,7 @@
     ]
   },
   {
-    "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: V. THE IMMUNOLOGICAL SPECIFITY OF AN ANTIGEN PREPARED BY COMBINING THE CAPSULAR POLYSACCHARIDE OF TYPE III PNEUMOCOCCUS WITH FOREIGN PROTEIN",
+    "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: V. THE IMMUNOLOGICAL SPECIFICITY OF AN ANTIGEN PREPARED BY COMBINING THE CAPSULAR POLYSACCHARIDE OF TYPE III PNEUMOCOCCUS WITH FOREIGN PROTEIN",
     "authors": "Oswald T. Avery, Walther F. Goebel",
     "journal": "The Journal of Experimental Medicine",
     "year": 1931,
@@ -1228,7 +1228,7 @@
       "fge-aldehyde-tag-hips"
     ],
     "notes": [
-      "Development of the Pictet-Spengler / HIPS ligation forging hydrolytically stable C-C bonds with aldehyde-tagged proteins."
+      "Original oxyamine-indole Pictet-Spengler ligation forging hydrolytically stable C–C bonds with aldehyde-tagged proteins (preceded the 2013 HIPS variant)."
     ]
   },
   {
@@ -1499,6 +1499,28 @@
     ]
   },
   {
+    "title": "Hydrazino-Pictet-Spengler Ligation as a Biocompatible Method for the Generation of Stable Protein Conjugates",
+    "authors": "Paresh Agarwal, Romas A. Kudirka, Aaron E. Albers, Robyn M. Barfield, Gregory W. de Hart, Penelope M. Drake, Lesley Jones, David Rabuka",
+    "journal": "Bioconjugate Chemistry",
+    "year": 2013,
+    "doi": "10.1021/bc400042a",
+    "pmid": "23731037",
+    "openalexId": "W2327630133",
+    "openalexUrl": "https://openalex.org/W2327630133",
+    "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/23731037/",
+    "citedByCount": 182,
+    "isRetracted": false,
+    "roles": [
+      "protocol"
+    ],
+    "usedInProtocols": [
+      "fge-aldehyde-tag-hips"
+    ],
+    "notes": [
+      "Introduced the hydrazino-Pictet-Spengler (HIPS) ligation for fast, biocompatible, hydrolytically stable C–C protein conjugation at near-neutral pH."
+    ]
+  },
+  {
     "title": "One-pot three-enzyme chemoenzymatic approach to the synthesis of sialosides containing natural and non-natural functionalities",
     "authors": "Hai Yu, Harshal A. Chokhawala, Shengshu Huang, Xi Chen",
     "journal": "Nature Protocols",
@@ -1561,7 +1583,7 @@
       "geomv-gmma"
     ],
     "notes": [
-      "High-yield GMMA manufacturing process in hypervesiculating Shigella strains (ΔtolR) with lipid A detoxification."
+      "High-yield GMMA manufacturing process in hypervesiculating <em>Shigella</em> strains (Δ<em>tolR</em>) with lipid A detoxification."
     ]
   },
   {
@@ -1583,7 +1605,7 @@
       "ribosomal-incorporation-gce-fit"
     ],
     "notes": [
-      "RETRACTED (Nov 2009) — Historical claim of in vivo amber-suppression incorporation of β-GlcNAc-Ser in E. coli; verified isRetracted=true in OpenAlex and PubMed."
+      "RETRACTED (Nov 2009) — Historical claim of in vivo amber-suppression incorporation of β-GlcNAc-Ser in <em>E. coli</em>; verified isRetracted=true in OpenAlex and PubMed."
     ]
   },
   {
@@ -1715,7 +1737,7 @@
       "geomv-gmma"
     ],
     "notes": [
-      "Glycoengineered Escherichia coli OMVs displaying Streptococcus pneumoniae serotype 14 CPS eliciting protective opsonophagocytic immunity."
+      "Glycoengineered <em>Escherichia coli</em> OMVs displaying <em>Streptococcus pneumoniae</em> serotype 14 CPS eliciting protective opsonophagocytic immunity."
     ]
   },
   {
@@ -1961,7 +1983,7 @@
       "eukaryotic-host-glycoengineering"
     ],
     "notes": [
-      "Comprehensive strategy for eliminating plant-specific &beta;1,2-xylose and core &alpha;1,3-fucose and engineering human-like N-glycans in <em>Nicotiana benthamiana</em>."
+      "Comprehensive strategy for eliminating plant-specific β1,2-xylose and core α1,3-fucose and engineering human-like N-glycans in <em>Nicotiana benthamiana</em>."
     ]
   },
   {
@@ -1977,7 +1999,7 @@
     "citedByCount": 120,
     "isRetracted": false,
     "roles": [
-      "glycoconjugate_landmark"
+      "seminal"
     ],
     "usedInProtocols": [
       "thioether-sidea"
@@ -2049,7 +2071,7 @@
       "synthetic-oligosaccharide-aga"
     ],
     "notes": [
-      "Protective semisynthetic Streptococcus pneumoniae serotype 8 tetrasaccharide conjugate vaccine candidate."
+      "Protective semisynthetic <em>Streptococcus pneumoniae</em> serotype 8 tetrasaccharide conjugate vaccine candidate."
     ]
   },
   {
@@ -2075,7 +2097,7 @@
     ]
   },
   {
-    "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: IV. THE SYNTHESIS OF THEp-AMINOBENZYL ETHER OF THE SOLUBLE SPECIFIC SUBSTANCE OF TYPE III PNEUMOCOCCUS AND ITS COUPLING WITH PROTEIN",
+    "title": "CHEMO-IMMUNOLOGICAL STUDIES ON CONJUGATED CARBOHYDRATE-PROTEINS: IV. THE SYNTHESIS OF THE p-AMINOBENZYL ETHER OF THE SOLUBLE SPECIFIC SUBSTANCE OF TYPE III PNEUMOCOCCUS AND ITS COUPLING WITH PROTEIN",
     "authors": "Walther F. Goebel, Oswald T. Avery",
     "journal": "The Journal of Experimental Medicine",
     "year": 1931,
@@ -2313,7 +2335,7 @@
       "geomv-gmma"
     ],
     "notes": [
-      "Phase 2b randomized, placebo-controlled human challenge study (CHIM) of Shigella sonnei 1790GAHB GMMA vaccine."
+      "Phase 2b randomized, placebo-controlled human challenge study (CHIM) of <em>Shigella sonnei</em> 1790GAHB GMMA vaccine."
     ]
   },
   {
@@ -2379,7 +2401,7 @@
       "geomv-gmma"
     ],
     "notes": [
-      "Phase 1 booster trial of GVGH Shigella sonnei 1790GAHB GMMA vaccine in healthy European adults."
+      "Phase 1 booster trial of GVGH <em>Shigella sonnei</em> 1790GAHB GMMA vaccine in healthy European adults."
     ]
   },
   {
@@ -2423,7 +2445,7 @@
       "synthetic-oligosaccharide-aga"
     ],
     "notes": [
-      "AGA-based semisynthetic tetrasaccharide conjugate protecting against Streptococcus pneumoniae serotype 3."
+      "AGA-based semisynthetic tetrasaccharide conjugate protecting against <em>Streptococcus pneumoniae</em> serotype 3."
     ]
   },
   {
@@ -2489,7 +2511,7 @@
       "synthetic-oligosaccharide-aga"
     ],
     "notes": [
-      "Semisynthetic Streptococcus pneumoniae serotype 5 conjugate overcoming Pneumosugar (PneV) keto-sugar degradation."
+      "Semisynthetic <em>Streptococcus pneumoniae</em> serotype 5 conjugate overcoming labile keto-sugar (Sug / Sug<sub>p</sub>; adjacent to L-PneNAc) degradation."
     ]
   },
   {
@@ -3127,7 +3149,7 @@
       "ribosomal-incorporation-gce-fit"
     ],
     "notes": [
-      "Official Science retraction notice (Vol. 326, p. 1187, Nov 27, 2009) retracting Zhang et al. (2004, doi:10.1126/science.1089509) due to inability to reproduce results."
+      "Official <em>Science</em> retraction notice (Vol. 326, p. 1187, Nov 27, 2009) retracting <strong>Zhang</strong> et al. (2004, doi:10.1126/science.1089509) due to inability to reproduce results; the authors' internal investigation noted missing notebooks and misunderstood enzyme function."
     ]
   },
   {
@@ -3215,7 +3237,7 @@
       "leps-liposomal"
     ],
     "notes": [
-      "Preclinical aged-host efficacy showing LEPS protection against Streptococcus pneumoniae challenge in older mice."
+      "Preclinical aged-host efficacy showing LEPS protection against <em>Streptococcus pneumoniae</em> challenge in older mice."
     ]
   },
   {

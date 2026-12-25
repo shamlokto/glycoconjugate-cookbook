@@ -126,7 +126,7 @@
       arrow(422, 110, 514, a2.top, a2.bot, bd) +
       hex(542, 110, 17, bg, bd, 'PS') +
       '<line x1="559" y1="110" x2="622" y2="110" stroke="' + fg + '" stroke-width="2.4"/>' +
-      pill(590, 93, s3.bond, bg, bd, fg) +
+      pill(590, 72, s3.bond, bg, bd, fg) +
       proteinBlob(622, 85, 112, 50, C.t2Bg, C.t2, s3.carrier || 'Carrier', s3.site || 'Protein') +
       boxNote(20, 174, 720, footer, C.slate, C.card, C.line)
     );
@@ -140,9 +140,9 @@
         { left: 'CPS vic-diol', group: '-OH' },
         { top: 'NaIO4', bot: 'pH 4.5-6.0' },
         { title: 'Aldehyde-CPS', sub: 'R-CH=O' },
-        { top: 'Lys-NH2 + NaBH3CN', bot: 'pH 7-9, 24-72 h' },
+        { top: 'Lys-NH2 + NaBH3CN', bot: 'pH 6.0-8.0, 48-72 h' },
         { bond: '-CH2-NH-', carrier: 'CRM197 / TT', site: 'Lys epsilon-NH2' },
-        'Random multi-point attachment forms crosslinked lattice or neo-epitope conjugates. Gold standard for Prevnar (PCV13/15/20).',
+        'Random multi-point attachment forms crosslinked lattice or neo-epitope conjugates. Gold standard for Prevnar (PCV7/13/20), Vaxneuvance (PCV15), NeisVac-C.',
         C.t1Bg, C.t1, C.t1
       );
     },
@@ -164,10 +164,10 @@
         'Cyanogen Bromide (CNBr) Activation + ADH Spacer',
         'Classic high-pH hydroxyl activation paired with adipic acid dihydrazide (ADH) spacer to reduce steric hindrance',
         { left: 'CPS -OH', group: 'OH' },
-        { top: 'CNBr', bot: 'pH 10.5, 4-10 C' },
-        { title: 'Imidocarbonate', sub: 'R-O-C(=NH)NH-ADH' },
+        { top: 'CNBr', bot: 'pH 10.5-11, 4-10 C' },
+        { title: 'Imidocarbonate', sub: '1) +ADH (pH 8.5)' },
         { top: 'EDC + Carrier', bot: 'pH 5.6-6.0' },
-        { bond: 'ADH amide', carrier: 'TT / DT', site: 'Asp/Glu-COOH' },
+        { bond: 'ADH amide', carrier: 'TT', site: 'ActHIB / Hiberix' },
         'High-pH step risks partial O-acetyl loss and requires strict containment of volatile CNBr. Historical foundation of Hib vaccines.',
         C.t1Bg, C.t1, C.t1
       );
@@ -189,11 +189,11 @@
       return threeStep(
         'Bromoacetyl-Thiol Thioether & SIDEA Active Ester Coupling',
         'Controlled two-step spacer chemistry yielding orthogonal thioether (PedvaxHIB) or adipic ester amide bonds (Menveo)',
-        { left: 'Activated CPS', group: 'BrAc / ONp' },
-        { top: 'Spacer Install', bot: 'Controlled load' },
-        { title: 'Thiolated / SIDEA', sub: '-SH or NHS-ester' },
-        { top: 'Carrier-BrAc / NH2', bot: 'pH 7.0-8.0' },
-        { bond: '-S-CH2-CO-', carrier: 'OMPC / CRM197', site: 'Bigeneric link' },
+        { left: 'CPS-NH2 / OH', group: 'amine / OH' },
+        { top: 'BrAc / SIDEA', bot: 'bis-NHS (not ONp)' },
+        { title: 'BrAc-CPS | NHS-CPS', sub: 'PedvaxHIB | Menveo' },
+        { top: 'Carrier-SH / NH2', bot: 'pH 7.0-8.5' },
+        { bond: '-S-CH2-CO-', carrier: 'OMPC / CRM197', site: 'SCMHC | amide' },
         'Enables exact conjugate ratio monitoring via unique spacer amino acid hydrolysis markers (e.g., S-carboxymethylhomocysteine).',
         C.t1Bg, C.t1, C.t1
       );
@@ -207,7 +207,7 @@
         { title: 'Mono-Squaramide', sub: 'Purifiable stable' },
         { top: 'Carrier Lys-NH2', bot: 'pH 9.0, Step 2' },
         { bond: 'squaramide', carrier: 'BSA / TT / CRM', site: 'Single-point' },
-        'Clean UV handle at ~254 nm enables real-time HPLC/LC-MS tracking of glycan-to-protein loading ratios.',
+        'UV handle (~254 nm cyclobutenedione; ~270-290 nm squaramide) enables HPLC/LC-MS tracking of glycan-to-protein loading ratios.',
         C.t2Bg, C.t2, C.t2
       );
     },
@@ -215,11 +215,11 @@
       return threeStep(
         'Acyl Azide & IME Amidination Linkages',
         'Legacy Lemieux acyl azide and Lee imidate (IME) linkers covalently attach synthetic oligosaccharides to carrier amines',
-        { left: 'Glycan-OMe', group: '-COOMe' },
-        { top: 'N2H4 then HNO2', bot: '0-4 C activation' },
-        { title: 'Acyl Azide / IME', sub: '-CO-N3 or -C(=NH)OMe' },
+        { left: 'OMe / CH2CN', group: '-COOMe/-CN' },
+        { top: 'N2H4,HNO2 (azide)', bot: 'or NaOMe (IME)' },
+        { title: 'Acyl Azide | IME', sub: '-CON3 | -C(=NH)OMe' },
         { top: 'Carrier Lys-NH2', bot: 'pH 8.5-9.0' },
-        { bond: 'amide/amid.', carrier: 'BSA / KLH', site: 'Preserves charge' },
+        { bond: 'amide/amid.', carrier: 'BSA / KLH', site: 'IME keeps +chg' },
         'IME amidines preserve positive charge of lysine side chains; largely replaced by squarate and click chemistries in modern synthesis.',
         C.t2Bg, C.t2, C.t2
       );
@@ -239,21 +239,21 @@
     },
     'click-spaac': function () {
       return svgWrap(
-        'CuAAC & SPAAC Click Conjugation (incl. Cell-Free eCRM197-DBCO)',
+        'CuAAC & SPAAC Click Conjugation (incl. Cell-Free eCRM197-pAMF)',
         'Bioorthogonal azide-alkyne cycloaddition installs site-defined glycans with zero off-target lysine crosslinking',
-        glycanChain(48, 110, C.t2Bg, C.t2, 'Azide-CPS') +
-        pill(134, 110, '-N3', C.t2Bg, C.t2Bd, C.t2) +
-        arrow(176, 110, 270, 'Cu(I) (CuAAC)', 'or DBCO (SPAAC)', C.t2) +
+        glycanChain(48, 110, C.t2Bg, C.t2, 'DBCO-CPS') +
+        pill(134, 110, '-DBCO', C.t2Bg, C.t2Bd, C.t2) +
+        arrow(176, 110, 270, 'Cu-free SPAAC', 'or Cu(I) (CuAAC)', C.t2) +
         '<rect x="280" y="80" width="150" height="60" rx="10" fill="' + C.card + '" stroke="' + C.t2 + '" stroke-width="1.6"/>' +
         '<text x="355" y="103" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="' + C.ink + '">1,2,3-Triazole Ring</text>' +
-        '<text x="355" y="119" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="' + C.t2 + '">Cu-free in XpressCF</text>' +
-        '<text x="355" y="132" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.muted + '">eCRM197 + pAMF-DBCO</text>' +
+        '<text x="355" y="119" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="' + C.t2 + '">XpressCF: eCRM197</text>' +
+        '<text x="355" y="132" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.muted + '">pAMF (-N3) on protein</text>' +
         arrow(438, 110, 520, 'Site-defined', 'k ~ 0.1-1 M-1s-1', C.t2) +
         hex(546, 110, 16, C.t2Bg, C.t2, 'PS') +
         '<line x1="562" y1="110" x2="618" y2="110" stroke="' + C.t2 + '" stroke-width="2.4"/>' +
-        pill(590, 92, 'triazole', C.t2Bg, C.t2Bd, C.t2) +
-        proteinBlob(618, 84, 116, 52, C.t1Bg, C.t1, 'eCRM197', 'pAMF sites intact') +
-        boxNote(20, 174, 720, 'Preserves T-cell epitopes on carrier (VAX-24/VAX-31 clinical programs). SPAAC avoids Cu(I) oxidative protein damage.', C.slate, C.card, C.line)
+        pill(590, 72, 'triazole', C.t2Bg, C.t2Bd, C.t2) +
+        proteinBlob(618, 84, 116, 52, C.t1Bg, C.t1, 'eCRM197', 'pAMF (-N3) sites') +
+        boxNote(20, 174, 720, 'Preserves carrier T-cell epitopes (VAX-24 Ph2; VAX-31 Ph3 OPUS-1 met Oct 2026). SPAAC avoids Cu(I) oxidative protein damage.', C.slate, C.card, C.line)
       );
     },
     'oxime': function () {
@@ -287,11 +287,11 @@
         'Cysteine-Engineered & Dehydroalanine (Dha) Tag-and-Modify',
         'Converts engineered single Cys into electrophilic Dha for Michael addition of thiol-sugars (thioether mimics)',
         { left: 'Protein-Cys', group: '-SH' },
-        { top: 'DBHDA / O-MSH', bot: 'pH 8.0, 20-37 C' },
+        { top: 'DBHDA / MSH', bot: 'pH 8.0, 20-37 C' },
         { title: 'Dehydroalanine', sub: 'C=CH2 (sp2)' },
         { top: 'Glycan-SH', bot: 'Conjugate addition' },
-        { bond: 'S-glycoside', carrier: 'Protein', site: 'D/L epimers' },
-        'Versatile site-selective handle; note Dha Michael addition yields racemic D/L stereocenters at C-alpha unless directed.',
+        { bond: 'S-glycoside', carrier: 'Protein', site: 'C-alpha epimers' },
+        'Versatile site-selective handle; note Dha Michael addition yields C-alpha diastereomers (epimers) unless directed.',
         C.t3Bg, C.t3, C.t3
       );
     },
@@ -323,14 +323,14 @@
     },
     'thiol-ene-radical': function () {
       return threeStep(
-        'Photoinduced Thiol-Ene & Photoredox Radical C-Glycosylation',
-        'Visible-light or UV-initiated radical addition onto alkenes or Dha forms hydrolytically robust C-C or C-S links',
-        { left: 'Glycosyl Halide', group: 'C1-Br / SH' },
-        { top: 'hv + Ru/Ir / DPAP', bot: 'Radical step' },
-        { title: 'C1 / Thiyl Radical', sub: 'Open-shell' },
-        { top: 'Protein-Dha / = ', bot: '20-25 C, aqueous' },
+        'Thiol-Ene & Radical C-Glycosylation on Dehydroalanine (Dha)',
+        'UV thiol-ene (Dondoni 2009) or aqueous radical C-C coupling onto Dha (Wright/Davis & Yang/Park 2016)',
+        { left: 'Gly-Halide / Ene', group: 'C1-Br / C=C' },
+        { top: 'NaBH4 or Zn/Cu', bot: 'or 365 nm DPAP' },
+        { title: 'Radical / Thiyl Int.', sub: 'No Ru/Ir photoredox' },
+        { top: 'Protein-Dha / Cys', bot: '20-25 C, aqueous' },
         { bond: 'C-C / C-S', carrier: 'Protein', site: 'Non-hydrolyzable' },
-        'Creates native-length non-hydrolyzable C-glycoside linkages, though radical side reactions and D/L stereochemistry require tight QC.',
+        'Dondoni 2009: alkene-glycoside + Cys-SH (365 nm). Wright 2016: alkyl halide + NaBH4. Yang 2016: Sep->Dha + Zn/Cu.',
         C.t4Bg, C.t4, C.t4
       );
     },
@@ -339,23 +339,24 @@
         'PglB Bacterial N-Linked Oligosaccharyltransferase (PGCT)',
         'Campylobacter jejuni OST transfers LLO-borne glycans en bloc onto D/E-X1-N-X2-S/T sequons in E. coli periplasm',
         '<rect x="24" y="64" width="712" height="22" rx="4" fill="#ECEAE3" stroke="' + C.line + '"/>' +
-        '<text x="380" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="' + C.slate + '">Inner Membrane (Und-PP Lipid-Linked Oligosaccharide Flipped by Wzx/PglK)</text>' +
-        '<rect x="115" y="74" width="16" height="40" rx="3" fill="' + C.t2Bg + '" stroke="' + C.t2 + '" stroke-width="1.3"/>' +
-        '<text x="123" y="98" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="' + C.t2 + '">PP</text>' +
-        hex(123, 128, 15, C.redBg, C.red, 'NAc') +
-        '<line x1="123" y1="143" x2="123" y2="152" stroke="' + C.t2 + '" stroke-width="1.5"/>' +
-        hex(123, 162, 13, C.t2Bg, C.t2, 'PS') +
-        arrow(154, 124, 290, 'PglB (en bloc)', 'REQ: C2-acetamido!', C.t2) +
-        '<rect x="300" y="62" width="112" height="84" rx="14" fill="' + C.t2Bg + '" stroke="' + C.t2 + '" stroke-width="1.8"/>' +
-        '<text x="356" y="100" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700" fill="' + C.t2 + '">PglB</text>' +
-        '<text x="356" y="116" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.slate + '">N-OST enzyme</text>' +
-        '<text x="356" y="131" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="' + C.red + '">No Glc reducing end</text>' +
-        arrow(420, 124, 520, 'Periplasmic N-link', 'D/E-X-N-X-S/T', C.t2) +
-        hex(550, 124, 15, C.redBg, C.red, 'NAc') +
-        '<line x1="565" y1="124" x2="612" y2="124" stroke="' + C.t2 + '" stroke-width="2.2"/>' +
-        pill(588, 106, 'Asn-N', C.t2Bg, C.t2Bd, C.t2) +
-        proteinBlob(612, 98, 118, 52, C.t1Bg, C.t1, 'EPA / CRM197', 'Engineered sequon') +
-        boxNote(20, 182, 720, 'Shigella4V Phase 2 active; ExPEC9V Phase 3 ended Feb 2025 (futility). Strictly requires C2-acetamido sugar at reducing end.', C.red, C.redBg, C.redBd)
+        '<text x="160" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">Inner Membrane (Und-PP-LLO)</text>' +
+        '<text x="576" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">Flipped by Wzx / PglK (Periplasm)</text>' +
+        '<rect x="115" y="76" width="16" height="32" rx="3" fill="' + C.t2Bg + '" stroke="' + C.t2 + '" stroke-width="1.3"/>' +
+        '<text x="123" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="' + C.t2 + '">PP</text>' +
+        hex(123, 130, 15, C.redBg, C.red, 'NAc') +
+        '<line x1="123" y1="145" x2="123" y2="152" stroke="' + C.t2 + '" stroke-width="1.5"/>' +
+        hex(123, 163, 12, C.t2Bg, C.t2, 'PS') +
+        arrow(154, 128, 290, 'PglB (en bloc)', 'REQ: C2-acetamido!', C.t2) +
+        '<rect x="300" y="58" width="112" height="88" rx="14" fill="' + C.t2Bg + '" stroke="' + C.t2 + '" stroke-width="1.8"/>' +
+        '<text x="356" y="98" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700" fill="' + C.t2 + '">PglB</text>' +
+        '<text x="356" y="114" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.slate + '">N-OST enzyme</text>' +
+        '<text x="356" y="129" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="' + C.red + '">No Glc reducing end</text>' +
+        arrow(420, 128, 514, 'Periplasmic N-link', 'D/E-X-N-X-S/T', C.t2) +
+        hex(542, 128, 15, C.redBg, C.red, 'NAc') +
+        '<line x1="557" y1="128" x2="622" y2="128" stroke="' + C.t2 + '" stroke-width="2.2"/>' +
+        pill(589, 98, 'Asn-N', C.t2Bg, C.t2Bd, C.t2) +
+        proteinBlob(622, 102, 114, 52, C.t1Bg, C.t1, 'EPA / CRM197', 'Engineered sequon') +
+        boxNote(20, 182, 720, 'Shigella4V Ph2 positive (Nov 2026); ExPEC9V Ph3 ended Feb 2025 (futility). Strictly requires C2-acetamido sugar at reducing end.', C.red, C.redBg, C.redBd)
       );
     },
     'pgls-ost': function () {
@@ -363,23 +364,24 @@
         'PglS Acinetobacter O-Linked OST (Glucose Reducing-End Compatible)',
         'Unlocks direct in vivo bioconjugation of Streptococcus pneumoniae CPS carrying a reducing-end glucose (Glc)',
         '<rect x="24" y="64" width="712" height="22" rx="4" fill="#ECEAE3" stroke="' + C.line + '"/>' +
-        '<text x="380" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9.5" fill="' + C.slate + '">Inner Membrane (E. coli Periplasmic Bioconjugation Platform)</text>' +
-        '<rect x="115" y="74" width="16" height="40" rx="3" fill="' + C.t1Bg + '" stroke="' + C.t1 + '" stroke-width="1.3"/>' +
-        '<text x="123" y="98" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="' + C.t1 + '">PP</text>' +
-        hex(123, 128, 15, C.t1Bg, C.t1, 'Glc') +
-        '<line x1="123" y1="143" x2="123" y2="152" stroke="' + C.t1 + '" stroke-width="1.5"/>' +
-        hex(123, 162, 13, C.t1Bg, C.t1, 'CPS') +
-        arrow(154, 124, 290, 'PglS (en bloc)', 'Glc-end OK!', C.t1) +
-        '<rect x="300" y="62" width="112" height="84" rx="14" fill="' + C.t1Bg + '" stroke="' + C.t1 + '" stroke-width="1.8"/>' +
-        '<text x="356" y="100" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700" fill="' + C.t1 + '">PglS</text>' +
-        '<text x="356" y="116" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.slate + '">O-OST (Acinetob.)</text>' +
-        '<text x="356" y="131" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="' + C.t1 + '">Transfers Glc-CPS</text>' +
-        arrow(420, 124, 520, 'Ser O-link', 'ComP / mini-tag', C.t1) +
-        hex(550, 124, 15, C.t1Bg, C.t1, 'Glc') +
-        '<line x1="565" y1="124" x2="612" y2="124" stroke="' + C.t1 + '" stroke-width="2.2"/>' +
-        pill(588, 106, 'Ser-O', C.t1Bg, C.t1Bd, C.t1) +
-        proteinBlob(612, 98, 118, 52, C.t2Bg, C.t2, 'EPA-ComP', 'Carrier + sequon') +
-        boxNote(20, 182, 720, 'Unlike PglB/PglL, PglS transfers hyperdiverse S. pneumoniae CPS serotypes with glucose at the reducing end directly in vivo.', C.t1, C.t1Bg, C.t1Bd)
+        '<text x="160" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">Inner Membrane (Und-PP-CPS)</text>' +
+        '<text x="576" y="79" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.slate + '">E. coli Periplasmic Platform</text>' +
+        '<rect x="115" y="76" width="16" height="32" rx="3" fill="' + C.t1Bg + '" stroke="' + C.t1 + '" stroke-width="1.3"/>' +
+        '<text x="123" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.5" fill="' + C.t1 + '">PP</text>' +
+        hex(123, 130, 15, C.t1Bg, C.t1, 'Glc') +
+        '<line x1="123" y1="145" x2="123" y2="152" stroke="' + C.t1 + '" stroke-width="1.5"/>' +
+        hex(123, 163, 12, C.t1Bg, C.t1, 'CPS') +
+        arrow(154, 128, 290, 'PglS (en bloc)', 'Glc-end OK!', C.t1) +
+        '<rect x="300" y="58" width="112" height="88" rx="14" fill="' + C.t1Bg + '" stroke="' + C.t1 + '" stroke-width="1.8"/>' +
+        '<text x="356" y="98" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="700" fill="' + C.t1 + '">PglS</text>' +
+        '<text x="356" y="114" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.6" fill="' + C.slate + '">O-OST (Acinetob.)</text>' +
+        '<text x="356" y="129" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="' + C.t1 + '">Transfers Glc-CPS</text>' +
+        arrow(420, 128, 514, 'Ser O-link', 'ComP / mini-tag', C.t1) +
+        hex(542, 128, 15, C.t1Bg, C.t1, 'Glc') +
+        '<line x1="557" y1="128" x2="622" y2="128" stroke="' + C.t1 + '" stroke-width="2.2"/>' +
+        pill(589, 98, 'Ser-O', C.t1Bg, C.t1Bd, C.t1) +
+        proteinBlob(622, 102, 114, 52, C.t2Bg, C.t2, 'EPA-ComP', 'Carrier + sequon') +
+        boxNote(20, 182, 720, 'Transfers S. pneumoniae Glc-end CPS directly in vivo. Preclinical (Omniose, acquired by AstraZeneca Nov 2026).', C.t1, C.t1Bg, C.t1Bd)
       );
     },
     'pgll-ost': function () {
@@ -400,7 +402,7 @@
         'Eukaryotic Host Glycoengineering (Pichia, CHO, Plant)',
         'Knocks out host glycosyltransferases and introduces mammalian enzymes inside ER/Golgi for uniform N/O-glycans',
         proteinBlob(42, 86, 130, 52, C.t2Bg, C.t2, 'Nascent Protein', 'ER N-X-S/T') +
-        arrow(178, 112, 266, 'KO: OCH1 / GnT', 'Add: ManI/GnTI', C.t2) +
+        arrow(178, 112, 266, 'KO: OCH1 / FUT8', 'Add: ManI/GnTI/ST', C.t2) +
         '<rect x="276" y="76" width="160" height="72" rx="10" fill="' + C.card + '" stroke="' + C.t2 + '" stroke-width="1.6"/>' +
         '<text x="356" y="100" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="11" font-weight="600" fill="' + C.ink + '">Engineered Golgi</text>' +
         '<text x="356" y="117" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.8" fill="' + C.t2 + '">GlycoFi / SimpleCell</text>' +
@@ -432,8 +434,8 @@
         { left: 'Heterog. mAb', group: 'GlcNAc-core' },
         { top: 'WT EndoS/S2', bot: 'Trim to GlcNAc' },
         { title: 'Glycosynthase', sub: 'EndoS2-D184M + Oxaz.' },
-        { top: 'pH 7.0-7.4', bot: '100% conversion' },
-        { bond: 'beta-1,4-GlcNAc', carrier: 'IgG Fc', site: 'Homogeneous' },
+        { top: 'pH 7.0-7.4', bot: '>95% conversion' },
+        { bond: 'Man-β1,4-GlcNAc', carrier: 'IgG Fc', site: 'Homogeneous' },
         'Rapidly converts heterogeneous antibodies into single defined glycoforms (e.g., sialylated or azido-tagged ADCs).',
         C.t2Bg, C.t2, C.t2
       );
@@ -442,7 +444,7 @@
       return threeStep(
         'One-Pot Multienzyme (OPME) & Capsular Polymerase Synthesis',
         'Cascades of sugar kinases, pyrophosphorylases, and bacterial polymerases build defined CPS chains from simple monosaccharides',
-        { left: 'Monosaccharides', group: 'NTP + ATP' },
+        { left: 'Monosaccharides', group: 'NTPs / ATP' },
         { top: 'OPME Cascade', bot: 'In situ NDP-sugar' },
         { title: 'CPS Polymerase', sub: 'CsaB / CsxA / Nm' },
         { top: 'Controlled DP', bot: 'Donor:Acceptor ratio' },
@@ -486,7 +488,7 @@
         { title: 'Formylglycine', sub: '-CH=O aldehyde' },
         { top: 'HIPS / H2N-O-Gly', bot: 'C-C or oxime' },
         { bond: 'C-C / oxime', carrier: 'Carrier / mAb', site: '6-aa tag' },
-        'HIPS (Hydrazino-iso-Pictet-Spengler) forms hydrolytically rock-solid C-C bonds stable under acidic endosomal conditions.',
+        'HIPS (hydrazino-Pictet-Spengler; iso-PS) forms hydrolytically rock-solid C-C bonds stable under acidic endosomal conditions.',
         C.t3Bg, C.t3, C.t3
       );
     },
@@ -560,7 +562,7 @@
         hex(608, 92, 12, C.t1Bg, C.t1, 'PS') +
         hex(648, 94, 12, C.t3Bg, C.t3, 'B') +
         proteinBlob(590, 108, 76, 30, C.card, C.t2, 'Protein Ag', '') +
-        boxNote(20, 174, 720, 'Avoids harsh covalent crosslinking. Broad 24-valent pneumococcal MAPS candidate advanced into Phase 2/3 trials (GSK/Affinivax).', C.slate, C.card, C.line)
+        boxNote(20, 174, 720, 'Avoids harsh covalent crosslinking. Adult AFX3772 (24v) shelved Oct 2024; GSK pivoted to preclinical Pn-MAPS30plus.', C.slate, C.card, C.line)
       );
     },
     'geomv-gmma': function () {
@@ -569,8 +571,8 @@
         'Hypervesiculating Gram-negative bacteria bud nanoparticles natively displaying heterologous CPS/O-Ag and outer-membrane PAMPs',
         '<circle cx="145" cy="110" r="46" fill="' + C.t2Bg + '" stroke="' + C.t2 + '" stroke-width="1.8"/>' +
         '<circle cx="145" cy="110" r="34" fill="' + C.card + '" stroke="' + C.t2Bd + '" stroke-width="1"/>' +
-        '<text x="145" y="106" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="' + C.t2 + '">E. coli</text>' +
-        '<text x="145" y="121" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.2" fill="' + C.slate + '">tolR- / lpxM-</text>' +
+        '<text x="145" y="106" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.2" font-weight="600" fill="' + C.t2 + '">Gram- host</text>' +
+        '<text x="145" y="121" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.6" fill="' + C.slate + '">ΔtolR ΔhtrB/msbB</text>' +
         arrow(202, 110, 314, 'Blebbing', 'In vivo display', C.t2) +
         '<circle cx="388" cy="110" r="38" fill="' + C.t1Bg + '" stroke="' + C.t1 + '" stroke-width="1.8"/>' +
         '<line x1="388" y1="72" x2="388" y2="57" stroke="' + C.t1 + '" stroke-width="2"/>' +
@@ -584,7 +586,7 @@
         '<text x="388" y="114" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="' + C.t1 + '">geOMV</text>' +
         arrow(454, 110, 540, '30-100 nm', 'Self-adjuvanted', C.t1) +
         proteinBlob(550, 82, 178, 56, C.card, C.t2, 'T-Dependent Immunity', 'Low-cost fermentation') +
-        boxNote(20, 174, 720, 'GMMA platforms in clinical trials for Shigella; LPS detoxification (msbB/lpxM) is critical to control reactogenicity.', C.slate, C.card, C.line)
+        boxNote(20, 174, 720, 'Shigella GMMA (altSonflex1-2-3 Phase 1/2) & E. coli geOMV; LPS detoxification (ΔhtrB/ΔmsbB/ΔlpxM) curbs reactogenicity.', C.slate, C.card, C.line)
       );
     },
     'vlp-nanoparticle': function () {
@@ -593,10 +595,10 @@
         'Multivalent icosahedral cages (Qbeta, AP205, mi3, Nano-B5) maximize B-cell receptor crosslinking and lymph node trafficking',
         glycanChain(52, 110, C.t3Bg, C.t3, 'CPS / Glycan') +
         arrow(160, 110, 274, 'SpyTag/Click/PglL', 'High valency', C.t3) +
-        '<circle cx="366" cy="110" r="40" fill="' + C.t3Bg + '" stroke="' + C.t3 + '" stroke-width="1.8"/>' +
-        '<polygon points="366,76 396,94 396,126 366,144 336,126 336,94" fill="' + C.card + '" stroke="' + C.t3 + '" stroke-width="1.3"/>' +
-        '<text x="366" y="108" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10.5" font-weight="600" fill="' + C.t3 + '">Qbeta / mi3</text>' +
-        '<text x="366" y="122" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="8.4" fill="' + C.slate + '">60-180 copies</text>' +
+        '<circle cx="366" cy="110" r="42" fill="' + C.t3Bg + '" stroke="' + C.t3 + '" stroke-width="1.8"/>' +
+        '<polygon points="366,73 403,91.5 403,128.5 366,147 329,128.5 329,91.5" fill="' + C.card + '" stroke="' + C.t3 + '" stroke-width="1.3"/>' +
+        '<text x="366" y="108" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="10" font-weight="600" fill="' + C.t3 + '">Qbeta / mi3</text>' +
+        '<text x="366" y="122" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7.4" fill="' + C.slate + '">60-180 copies</text>' +
         arrow(420, 110, 520, 'Drain to LN', '20-50 nm size', C.t3) +
         proteinBlob(530, 82, 198, 56, C.t1Bg, C.t1, 'Strong B-Cell Crosslink', 'Nano-B5: in vivo assembly') +
         boxNote(20, 174, 720, 'Drastically boosts immunogenicity of weakly immunogenic tumor-associated and bacterial carbohydrate antigens preclinically.', C.slate, C.card, C.line)

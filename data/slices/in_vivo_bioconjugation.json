@@ -7,7 +7,7 @@
     "categoryLabel": "In Vivo Bioconjugation & Glycoengineering",
     "tier": 2,
     "tierLabel": "Tier 2: Broadly Validated & Clinical-Stage",
-    "clinicalStatus": "Phase 2/3 clinical-stage platform (Shigella4V/S4V2 advancing in Phase 2; ExPEC9V Phase 3 E.mbrace discontinued Feb 2025 for futility)",
+    "clinicalStatus": "Phase 2/3 clinical-stage platform (Shigella4V positive in two Phase 2 trials Nov 2026 [NCT06523231, NCT06615375] with FDA Fast Track; ExPEC9V Phase 3 E.mbrace discontinued Feb 13, 2025 for futility)",
     "yearInvented": 2002,
     "glycoconjugateYear": 2005,
     "inventors": [
@@ -42,7 +42,7 @@
         "contribution": "Scaled periplasmic glycoprotein vaccine production in <em>Escherichia coli</em> and executed structure-guided PglB mutagenesis (e.g., N311V) to expand substrate scope."
       }
     ],
-    "summary": "Protein glycan coupling technology (PGCT) harnesses the single-subunit bacterial N-oligosaccharyltransferase PglB from <em>Campylobacter jejuni</em> inside engineered <em>Escherichia coli</em> to transfer undecaprenyl pyrophosphate (Und-PP)-linked bacterial polysaccharides <em>en bloc</em> onto periplasmic carrier proteins (such as detoxified <em>Pseudomonas aeruginosa</em> exotoxin A, rEPA). First transferred into <em>E. coli</em> by <strong>Michael Wacker</strong>, <strong>Brendan W. Wren</strong>, and <strong>Markus Aebi</strong> (2002) and expanded to heterologous O-antigens by <strong>Mario F. Feldman</strong> et al. (2005), PglB strictly recognizes the extended five-residue sequon D/E-X<sub>1</sub>-N-X<sub>2</sub>-S/T (X<sub>1</sub>, X<sub>2</sub> &ne; P) defined by <strong>Michael Kowarik</strong> et al. (2006) and structurally resolved by <strong>Christian Lizak</strong> et al. (2011). Although <strong>Julian Ihssen</strong> et al. (2015) enhanced transfer efficiency through structure-guided engineering, wild-type PglB strictly requires a C2-acetamido sugar (e.g., GlcNAc, GalNAc, or diNAcBac) at the reducing end, precluding direct transfer of glucose-reducing-end capsular polysaccharides such as most <em>Streptococcus pneumoniae</em> serotypes. Clinically, PglB-derived bioconjugates reached Phase 1–3 evaluation: <em>Shigella</em> vaccines (Flexyn2a and tetravalent Shigella4V/S4V2) advanced into Phase 2, whereas the Phase 3 E.mbrace trial of 9-valent ExPEC9V was terminated for futility in February 2025 despite robust antibody titers.",
+    "summary": "Protein glycan coupling technology (PGCT) harnesses the single-subunit bacterial N-oligosaccharyltransferase PglB from <em>Campylobacter jejuni</em> inside engineered <em>Escherichia coli</em> to transfer undecaprenyl pyrophosphate (Und-PP)-linked bacterial polysaccharides <em>en bloc</em> onto periplasmic carrier proteins (such as detoxified <em>Pseudomonas aeruginosa</em> exotoxin A, rEPA). First transferred into <em>E. coli</em> by <strong>Michael Wacker</strong>, <strong>Brendan W. Wren</strong>, and <strong>Markus Aebi</strong> (2002) and expanded to heterologous O-antigens by <strong>Mario F. Feldman</strong> et al. (2005), PglB strictly recognizes the extended five-residue sequon D/E-X<sub>1</sub>-N-X<sub>2</sub>-S/T (X<sub>1</sub>, X<sub>2</sub> ≠ P) defined by <strong>Michael Kowarik</strong> et al. (2006) and structurally resolved by <strong>Christian Lizak</strong> et al. (2011). Although <strong>Julian Ihssen</strong> et al. (2015) enhanced transfer efficiency through structure-guided engineering, wild-type PglB strictly requires a C2-acetamido sugar (e.g., GlcNAc, GalNAc, or diNAcBac) at the reducing end, precluding direct transfer of glucose-reducing-end capsular polysaccharides such as most <em>Streptococcus pneumoniae</em> serotypes. Clinically, PglB-derived bioconjugates reached Phase 1–3 evaluation: <em>Shigella</em> vaccines (Flexyn2a and tetravalent Shigella4V/S4V2) achieved positive Phase 2 readouts in November 2026 across both infant S4V02 (Kenya, NCT06523231) and U.S. Phase 2b CHIM S4V03 (NCT06615375, primary endpoint met) with FDA Fast Track designation, whereas the Phase 3 E.mbrace trial of 9-valent ExPEC9V was terminated for futility on February 13, 2025 (IDMC) despite robust antibody titers.",
     "mechanism": {
       "linkageType": "N-glycosidic amide bond (Asn side chain to reducing-end C1 beta-linkage)",
       "reactiveGroups": "Und-PP-linked polysaccharide reducing end + periplasmic carrier protein Asn in D/E-X1-N-X2-S/T sequon",
@@ -232,7 +232,7 @@
       "scale": "Shake-flask (1-2 L) for proof-of-concept; high-cell-density fed-batch bioreactor (10-1,000 L) for GMP clinical lots",
       "duration": "3-5 days (including seed culture, fed-batch induction, periplasmic extraction, and multi-column purification)",
       "materials": [
-        "<em>Escherichia coli</em> CLM24 or W3110 &Delta;<em>waaL</em> production host (prevents O-antigen ligation to lipid A core)",
+        "<em>Escherichia coli</em> CLM24 or W3110 Δ<em>waaL</em> production host (prevents O-antigen ligation to lipid A core)",
         "Plasmid encoding the target bacterial O-antigen or CPS biosynthetic locus (must yield a C2-acetamido reducing-end repeat unit on Und-PP)",
         "Expression plasmid for <em>Campylobacter jejuni</em> <em>pglB</em> (WT or S80R/Q287P/N311V variant) under IPTG- or arabinose-inducible promoter",
         "Carrier protein plasmid (e.g., detoxified rEPA or CRM<sub>197</sub>) with N-terminal Sec/DsbA signal peptide, C-terminal His<sub>6</sub> tag (research scale), and 2-4 flexible D/E-X<sub>1</sub>-N-X<sub>2</sub>-S/T sequon insertions",
@@ -242,39 +242,39 @@
         {
           "step": 1,
           "title": "Strain assembly and plasmid transformation",
-          "details": "Transform the &Delta;<em>waaL</em> <em>Escherichia coli</em> host with compatible plasmids carrying the target polysaccharide cluster, <em>pglB</em>, and the sequon-engineered carrier protein. Deleting <em>waaL</em> eliminates competing lipid A-core ligation and enriches Und-PP-linked polysaccharide pools.",
+          "details": "Transform the Δ<em>waaL</em> <em>Escherichia coli</em> host with compatible plasmids carrying the target polysaccharide cluster, <em>pglB</em>, and the sequon-engineered carrier protein. Deleting <em>waaL</em> eliminates competing lipid A-core ligation and enriches Und-PP-linked polysaccharide pools.",
           "conditions": "Standard antibiotic selection (e.g., Kan/Amp/Cm or marker-free industrial stabilization); verify polysaccharide expression by anti-O-antigen immunoblot."
         },
         {
           "step": 2,
           "title": "Fed-batch cultivation and coordinated induction",
           "details": "Grow cells in defined mineral medium with glycerol/glucose feed to target biomass. Induce carrier protein and <em>pglB</em> expression while maintaining aerobic metabolism to support Und-PP flipping (via Wzx) and Wzy polymerization.",
-          "conditions": "30-37 &deg;C (30 &deg;C often reduces inclusion bodies and improves periplasmic folding); pH 7.0; dissolved oxygen 30%; 16-24 h post-induction."
+          "conditions": "30-37 °C (30 °C often reduces inclusion bodies and improves periplasmic folding); pH 7.0; dissolved oxygen 30%; 16-24 h post-induction."
         },
         {
           "step": 3,
           "title": "Periplasmic extraction",
           "details": "Harvest cells by centrifugation and selectively release periplasmic glycoproteins using osmotic shock or mild lysozyme/EDTA treatment (or high-pressure homogenization at manufacturing scale followed by flocculation), minimizing genomic DNA and cytoplasmic contaminant release.",
-          "conditions": "4 &deg;C; pH 7.4-8.0; avoid strongly alkaline buffers to retain labile O-acetyl substituents on the polysaccharide."
+          "conditions": "4 °C; pH 7.4-8.0; avoid strongly alkaline buffers to retain labile O-acetyl substituents on the polysaccharide."
         },
         {
           "step": 4,
           "title": "Orthogonal chromatographic purification",
           "details": "Capture the glycoprotein via IMAC (research scale) or anion-exchange chromatography (GMP scale), then separate unglycosylated carrier protein and free polysaccharide using size-exclusion (SEC) or hydrophobic interaction chromatography (HIC).",
-          "conditions": "Neutral buffers (pH 6.8-7.5); cool-room handling (4-8 &deg;C) for O-acetyl-rich antigens; endotoxin removal step (e.g., Mustang E or Triton X-114/AEX polishing)."
+          "conditions": "Neutral buffers (pH 6.8-7.5); cool-room handling (4-8 °C) for O-acetyl-rich antigens; endotoxin removal step (e.g., Mustang E or Triton X-114/AEX polishing)."
         },
         {
           "step": 5,
           "title": "Analytical release and batch QC",
           "details": "Quantify total polysaccharide and protein content, confirm site-specific N-glycosylation, verify repeating-unit chain length distribution, check O-acetylation integrity, and confirm endotoxin levels meet parenteral vaccine specifications.",
-          "conditions": "Store purified drug substance in buffered isotonic saline (pH 6.5-7.2) at 2-8 &deg;C or frozen at -80 &deg;C."
+          "conditions": "Store purified drug substance in buffered isotonic saline (pH 6.5-7.2) at 2-8 °C or frozen at -80 °C."
         }
       ],
       "purification": [
         "IMAC (research) or strong anion-exchange capture (Q Sepharose, GMP) to enrich negatively charged/acidic bioconjugates",
         "Hydrophobic interaction chromatography (HIC) or mixed-mode polishing to remove unglycosylated carrier protein",
         "Size-exclusion chromatography (SEC) to resolve high-MW glycoforms and eliminate free polysaccharide",
-        "Dedicated LPS/endotoxin depletion and 0.22 &mu;m sterile filtration"
+        "Dedicated LPS/endotoxin depletion and 0.22 μm sterile filtration"
       ],
       "characterization": [
         "SDS-PAGE (Coomassie + periodic acid-Schiff) and dual-channel Western blot (anti-carrier protein + anti-polysaccharide) demonstrating ladder-like shift of Wzy-polymerized O-antigen",
@@ -283,7 +283,7 @@
         "1D/2D <sup>1</sup>H NMR (and Hestrin assay where applicable) verifying O-acetyl preservation and native repeating-unit fidelity"
       ],
       "criticalControls": [
-        "Catalytically inactive PglB mutant (e.g., D54N/E316A or D56N/E319Q) control proving covalent enzymatic transfer rather than non-covalent LPS/polysaccharide co-purification",
+        "Catalytically inactive PglB mutant (e.g., <em>C. jejuni</em> PglB D54N/E316A or <em>C. lari</em> PglB D56N/E319Q) control proving covalent enzymatic transfer rather than non-covalent LPS/polysaccharide co-purification",
         "Sequon-knockout carrier protein control (Asn-to-Gln substitution in D/E-X<sub>1</sub>-N-X<sub>2</sub>-S/T) confirming site-specific glycosylation at the intended residue",
         "O-antigen-free host control (empty polysaccharide locus) confirming absence of endogenous cryptic glycan transfer and defining unglycosylated carrier mass"
       ]
@@ -330,7 +330,7 @@
         "name": "Herta Steinkellner",
         "affiliation": "University of Natural Resources and Life Sciences (BOKU), Vienna",
         "year": 2012,
-        "contribution": "Co-developed glycoengineered <em>Nicotiana benthamiana</em> lacking immunogenic plant &beta;1,2-xylose and core &alpha;1,3-fucose residues."
+        "contribution": "Co-developed glycoengineered <em>Nicotiana benthamiana</em> lacking immunogenic plant β1,2-xylose and core α1,3-fucose residues."
       },
       {
         "name": "Alexandra Castilho",
@@ -351,12 +351,12 @@
         "contribution": "Developed GlycoDelete mammalian cell engineering, redirecting N-glycans to minimal, uniform trisaccharides (NeuAc-Gal-GlcNAc-Asn) via Golgi-targeted EndoT."
       }
     ],
-    "summary": "Eukaryotic host glycoengineering rewires endogenous ER/Golgi glycosylation pathways via gene knockouts (e.g., <em>och1</em> in yeast, <em>XylT</em>/<em>FucT</em> in plants, <em>FUT8</em>/<em>MGAT</em>/<em>COSMC</em> in CHO) and heterologous glycosyltransferase knock-ins to produce defined, human-like or simplified N- and O-glycoproteins directly in vivo. <strong>Stephen R. Hamilton</strong> and <strong>Tillman U. Gerngross</strong> (2003, 2006) demonstrated complex and terminally sialylated human N-glycans in <em>Pichia pastoris</em> (GlycoFi), while <strong>Alexandra Castilho</strong> and <strong>Herta Steinkellner</strong> (2012) eliminated immunogenic &beta;1,2-xylose and core &alpha;1,3-fucose in <em>Nicotiana benthamiana</em>. In mammalian cells, <strong>Leander Meuris</strong> and <strong>Nico Callewaert</strong> (2014) created GlycoDelete lines using Golgi-resident EndoT to yield minimal trisaccharide N-glycans, and <strong>Zhang Yang</strong> and <strong>Henrik Clausen</strong> (2015) used systematic nuclease editing in CHO cells to generate homogeneous, customized glycoprotein panels (extending SimpleCell O-glycan engineering). Unlike bacterial PGCT, eukaryotic hosts synthesize mammalian-type oligosaccharides rather than long bacterial capsular polysaccharides, making this platform dominant for therapeutic antibodies, Fc-fusions, and viral glycoprotein subunit vaccines rather than classical antibacterial CPS conjugate vaccines.",
+    "summary": "Eukaryotic host glycoengineering rewires endogenous ER/Golgi glycosylation pathways via gene knockouts (e.g., <em>och1</em> in yeast, <em>XylT</em>/<em>FucT</em> in plants, <em>FUT8</em>/<em>MGAT</em>/<em>ST3GAL</em> for N-glycans or <em>COSMC</em> for O-glycans in CHO) and heterologous glycosyltransferase knock-ins to produce defined, human-like or simplified N- and O-glycoproteins directly in vivo. <strong>Stephen R. Hamilton</strong> and <strong>Tillman U. Gerngross</strong> (2003, 2006) demonstrated complex and terminally sialylated human N-glycans in <em>Pichia pastoris</em> (now <em>Komagataella phaffii</em>; GlycoFi), while <strong>Alexandra Castilho</strong> and <strong>Herta Steinkellner</strong> (2012) eliminated immunogenic β1,2-xylose and core α1,3-fucose in <em>Nicotiana benthamiana</em>. In mammalian cells, <strong>Leander Meuris</strong> and <strong>Nico Callewaert</strong> (2014) created GlycoDelete lines using Golgi-resident EndoT to yield minimal trisaccharide N-glycans, and <strong>Zhang Yang</strong> and <strong>Henrik Clausen</strong> (2015) used systematic nuclease editing in CHO cells to generate homogeneous, customized glycoprotein panels (extending SimpleCell O-glycan engineering). Unlike bacterial PGCT, eukaryotic hosts synthesize mammalian-type oligosaccharides rather than long bacterial capsular polysaccharides, making this platform dominant for therapeutic antibodies, Fc-fusions, and viral glycoprotein subunit vaccines rather than classical antibacterial CPS conjugate vaccines.",
     "mechanism": {
       "linkageType": "Eukaryotic N-glycosidic (Asn-X-Ser/Thr via multi-subunit OST) and mucin-type O-glycosidic (Ser/Thr-GalNAc)",
       "reactiveGroups": "Dolichol-PP-Glc3Man9GlcNAc2 donor + nascent polypeptide Asn-X-Ser/Thr sequon (ER) followed by stepwise nucleotide-sugar Golgi remodeling (UDP-GlcNAc, UDP-Gal, GDP-Fuc, CMP-Neu5Ac)",
       "stoichiometryControl": "Host-encoded ER/Golgi enzyme expression levels control macro- and microheterogeneity; nuclease knockouts narrow glycoform distributions (e.g., uniform Man5, G0F, G2S2, or GlycoDelete trisaccharide), though site occupancy and branching remain partially stochastic.",
-      "reducingEndConstraint": "Conserved eukaryotic N-glycan chitobiose core (GlcNAc2-Asn) required by the ER OST complex; O-glycans initiate with GalNAc-&alpha;1-O-Ser/Thr. Cannot directly transfer bacterial glucose-reducing-end capsular polysaccharides.",
+      "reducingEndConstraint": "Conserved eukaryotic N-glycan chitobiose core (GlcNAc2-Asn) required by the ER OST complex; O-glycans initiate with GalNAc-α1-O-Ser/Thr. Cannot directly transfer bacterial glucose-reducing-end capsular polysaccharides.",
       "compatibleWithGlucoseReducingEnd": false,
       "phSensitivity": "Intracellular ER (pH ~7.2) and Golgi (pH ~6.0-6.7) biosynthesis preserves native sialic acids and O-acetylated mammalian sialic acids (e.g., 9-O-Ac-Neu5Ac) without chemical reagents; downstream acidic Protein A elution (pH 3.0-3.5) for mAbs must be kept brief to limit sialic acid hydrolysis.",
       "diagramKey": "eukaryotic-glycoeng"
@@ -413,7 +413,7 @@
         "pubmedUrl": "https://pubmed.ncbi.nlm.nih.gov/22890723/",
         "citedByCount": 122,
         "isRetracted": false,
-        "note": "Comprehensive strategy for eliminating plant-specific &beta;1,2-xylose and core &alpha;1,3-fucose and engineering human-like N-glycans in <em>Nicotiana benthamiana</em>."
+        "note": "Comprehensive strategy for eliminating plant-specific β1,2-xylose and core α1,3-fucose and engineering human-like N-glycans in <em>Nicotiana benthamiana</em>."
       },
       {
         "role": "protocol",
@@ -451,7 +451,7 @@
       "scale": "Shake-flask/transient agroinfiltration (mg) to industrial fed-batch suspension bioreactors (2,000-20,000 L for CHO)",
       "duration": "6-16 weeks for stable engineered cell-line generation and clone screening (1-2 weeks for transient plant agroinfiltration); 10-14 days per production batch",
       "materials": [
-        "Parental eukaryotic host (e.g., <em>Pichia pastoris</em> &Delta;<em>och1</em>, CHO-GS/CHO-K1, or <em>Nicotiana benthamiana</em> &Delta;XT/FT)",
+        "Parental eukaryotic host (e.g., <em>Pichia pastoris</em> Δ<em>och1</em>, CHO-GS/CHO-K1, or <em>Nicotiana benthamiana</em> ΔXT/FT)",
         "CRISPR/Cas9, ZFN, or homologous recombination cassettes targeting native glycosylation genes (e.g., <em>OCH1</em>, <em>FUT8</em>, <em>MGAT1-5</em>, <em>ST3GAL</em>, <em>XylT</em>, <em>FucT</em>)",
         "Golgi-localization-domain-fused mammalian glycosyltransferase and nucleotide-sugar pathway constructs (including CMP-Neu5Ac biosynthesis genes for yeast/plants)",
         "Chemically defined serum-free growth media supplemented with metabolic precursors (e.g., GlcNAc, Gal, ManNAc, or uridine/manganese feeds as required)",
@@ -480,7 +480,7 @@
           "step": 4,
           "title": "Upstream fed-batch production and harvest",
           "details": "Cultivate the lead engineered line with controlled pH, DO, osmolality, and precursor feeds (e.g., Mn<sup>2+</sup>, galactose, or ManNAc) to sustain nucleotide-sugar pools and minimize sialylation truncation.",
-          "conditions": "CHO: 37 &deg;C (optional shift to 32-34 &deg;C), pH 6.9-7.1, 10-14 days; <em>P. pastoris</em>: 24-28 &deg;C, methanol or regulated induction."
+          "conditions": "CHO: 37 °C (optional shift to 32-34 °C), pH 6.9-7.1, 10-14 days; <em>P. pastoris</em>: 24-28 °C, methanol or regulated induction."
         },
         {
           "step": 5,
@@ -496,18 +496,18 @@
       ],
       "characterization": [
         "Released N-glycan HILIC-FLD-MS (2-AB or procainamide labeling) quantifying exact glycoform distribution, afucosylation, galactosylation, and sialylation percentage",
-        "Intact protein LC-MS and tryptic glycopeptide mapping verifying macroheterogeneity (site occupancy) and absence of immunogenic non-human epitopes (&alpha;-Gal, Neu5Gc, &beta;1,2-xylose, core &alpha;1,3-fucose)",
-        "Bioactivity assays (e.g., Fc&gamma;RIIIa binding / ADCC assay for afucosylated mAbs, PK half-life for sialylated biologics)"
+        "Intact protein LC-MS and tryptic glycopeptide mapping verifying macroheterogeneity (site occupancy) and absence of immunogenic non-human epitopes (α-Gal, Neu5Gc, β1,2-xylose, core α1,3-fucose)",
+        "Bioactivity assays (e.g., FcγRIIIa binding / ADCC assay for afucosylated mAbs, PK half-life for sialylated biologics)"
       ],
       "criticalControls": [
         "Parental unmodified host control run in parallel to quantify reduction of native non-human or heterogeneous glycoforms",
         "Lectin/anti-glycan antibody specificity control (e.g., PNGase F-deglycosylated aliquot) confirming signal derives from N-linked glycans",
-        "Sialidase-treated standard control for confirming terminal sialic acid linkage (&alpha;2,3 vs &alpha;2,6) and charge variant assignment"
+        "Sialidase-treated standard control for confirming terminal sialic acid linkage (α2,3 vs α2,6) and charge variant assignment"
       ]
     },
     "pros": [
       "Scales to multi-ton commercial GMP titers (especially CHO at >5-10 g/L) with established global regulatory precedent.",
-      "Eliminates immunogenic non-human sugar epitopes (fungal hypermannose, plant xylose/core fucose, murine &alpha;-Gal/Neu5Gc) and enables tunable effector function (e.g., afucosylation boosts ADCC).",
+      "Eliminates immunogenic non-human sugar epitopes (fungal hypermannose, plant xylose/core fucose, murine α-Gal/Neu5Gc) and enables tunable effector function (e.g., afucosylation boosts ADCC).",
       "Maintains native protein folding, disulfide architecture, and endotoxin-free production (yeast/CHO/plants)."
     ],
     "cons": [
@@ -605,11 +605,11 @@
       }
     ],
     "protocol": {
-      "overview": "In vivo O-linked bioconjugation using <em>Neisseria meningitidis</em> <em>pglL</em> and a carrier protein tagged with either a native pilin acceptor domain or the optimized 8-residue MOOR motif (e.g., fused to CTB or rEPA), expressed either in &Delta;<em>waaL</em> <em>Escherichia coli</em> or directly inside an attenuated target pathogen lacking <em>waaL</em>, as reported by <strong>Chao Pan</strong> and <strong>Hengliang Wang</strong> (2016).",
+      "overview": "In vivo O-linked bioconjugation using <em>Neisseria meningitidis</em> <em>pglL</em> and a carrier protein tagged with either a native pilin acceptor domain or the optimized 8-residue MOOR motif (e.g., fused to CTB or rEPA), expressed either in Δ<em>waaL</em> <em>Escherichia coli</em> or directly inside an attenuated target pathogen lacking <em>waaL</em>, as reported by <strong>Chao Pan</strong> and <strong>Hengliang Wang</strong> (2016).",
       "scale": "Shake-flask (0.5-2 L) to pilot bioreactor (5-50 L) in preclinical studies",
       "duration": "3-4 days (cultivation, periplasmic extraction, and affinity/SEC purification)",
       "materials": [
-        "<em>Escherichia coli</em> &Delta;<em>waaL</em> or attenuated target pathogen (e.g., <em>Shigella flexneri</em> &Delta;<em>waaL</em>) expressing endogenous or plasmid-borne Und-PP polysaccharide",
+        "<em>Escherichia coli</em> Δ<em>waaL</em> or attenuated target pathogen (e.g., <em>Shigella flexneri</em> Δ<em>waaL</em>) expressing endogenous or plasmid-borne Und-PP polysaccharide",
         "<em>Neisseria meningitidis</em> <em>pglL</em> expression plasmid (compatible origin of replication, inducible promoter)",
         "Carrier protein construct (e.g., rEPA, cholera toxin B subunit CTB, or CRM<sub>197</sub>) bearing a Sec signal peptide, C-terminal His<sub>6</sub> tag, and the 8-aa MOOR or PilE-derived O-glycosylation tag",
         "Sucrose/Tris/EDTA periplasmic lysis buffer or mild detergent-assisted extraction buffer (pH 7.4-8.0)"
@@ -625,13 +625,13 @@
           "step": 2,
           "title": "Bioconjugate fermentation and induction",
           "details": "Cultivate cells to mid-log phase (OD<sub>600</sub> ~0.6-0.8) and co-induce PglL and carrier expression so periplasmic folding synchronizes with Und-PP polysaccharide availability.",
-          "conditions": "30 &deg;C preferred for soluble membrane-associated PglL activity; neutral pH (~7.0); 12-18 h induction."
+          "conditions": "30 °C preferred for soluble membrane-associated PglL activity; neutral pH (~7.0); 12-18 h induction."
         },
         {
           "step": 3,
           "title": "Harvest and periplasmic/soluble fraction isolation",
           "details": "Collect biomass and extract periplasmic glycoproteins via osmotic shock or gentle cell disruption with nuclease treatment (Benzonase) to reduce viscosity while protecting labile polysaccharide modifications.",
-          "conditions": "4 &deg;C; pH 7.2-7.6; include EDTA-free protease inhibitors if proceeding directly to IMAC."
+          "conditions": "4 °C; pH 7.2-7.6; include EDTA-free protease inhibitors if proceeding directly to IMAC."
         },
         {
           "step": 4,
@@ -643,7 +643,7 @@
       "purification": [
         "Ni-NTA IMAC or anion-exchange capture to isolate the O-glycosylated carrier protein",
         "Size-exclusion chromatography (SEC) to separate high-MW polysaccharide-carrier ladder from free carrier protein",
-        "LPS/endotoxin polishing (e.g., Triton X-114 phase separation or polymyxin/AEX membranes) and 0.22 &mu;m filtration"
+        "LPS/endotoxin polishing (e.g., Triton X-114 phase separation or polymyxin/AEX membranes) and 0.22 μm filtration"
       ],
       "characterization": [
         "SDS-PAGE and Western blot probing both carrier tag and target O-antigen/CPS to visualize discrete high-MW glycoconjugate ladders",
@@ -676,7 +676,7 @@
     "categoryLabel": "In Vivo Bioconjugation & Glycoengineering",
     "tier": 3,
     "tierLabel": "Tier 3: Preclinically Validated & Specialized",
-    "clinicalStatus": "Late preclinical / IND-enabling (polyvalent <em>Streptococcus pneumoniae</em> and heptavalent <em>Klebsiella pneumoniae</em> bioconjugate programs advancing via VaxNewMo/Omniose)",
+    "clinicalStatus": "Late preclinical / IND-enabling (polyvalent <em>Streptococcus pneumoniae</em> and heptavalent <em>Klebsiella pneumoniae</em> bioconjugate programs at Omniose [formerly VaxNewMo], acquired by AstraZeneca on Nov 10, 2026)",
     "yearInvented": 2019,
     "glycoconjugateYear": 2019,
     "inventors": [
@@ -696,7 +696,7 @@
         "name": "Cory J. Knoot",
         "affiliation": "Omniose",
         "year": 2021,
-        "contribution": "Identified the minimal 23-residue ComP-derived sequon sufficient for PglS O-glycosylation and led follow-up <em>Klebsiella</em> and pneumococcal bioconjugate engineering."
+        "contribution": "Identified the 23-residue ComP-derived sequon (-CTGVTQIASGASAATTNVASAQC-) and 11-residue minimal core (-IASGASAATTN-) sufficient for PglS O-glycosylation and led follow-up <em>Klebsiella</em> and pneumococcal bioconjugate engineering."
       },
       {
         "name": "David A. Rosen",
@@ -707,7 +707,7 @@
     ],
     "summary": "PglS is a unique O-oligosaccharyltransferase from <em>Acinetobacter baylyi</em> ADP1 (a member of the ComP-targeting pilin-OST family) that overcomes the defining substrate barrier of bacterial bioconjugation: it transfers capsular polysaccharides containing a <strong>glucose (Glc)</strong> at the reducing end! Reported by <strong>Christian M. Harding</strong> and <strong>Mario F. Feldman</strong> (2019, <em>Nature Communications</em>), PglS natively glycosylates a single serine on the pilin protein ComP and was repurposed to produce functional polyvalent <em>Streptococcus pneumoniae</em> bioconjugate vaccines (including Glc-reducing-end serotypes such as 8, 9V, and 14) directly in <em>Escherichia coli</em>. Follow-up engineering by <strong>Mario F. Feldman</strong> and <strong>Christian M. Harding</strong> (2019, <em>PNAS</em>) extended PglS to hypervirulent <em>Klebsiella pneumoniae</em> K1/K2 capsules, while <strong>Cory J. Knoot</strong> et al. (2021) compressed the bulky ComP acceptor domain into a minimal portable sequon. Preclinical studies by <strong>Javid Aceil</strong> et al. (2022) and <strong>Paeton L. Wantuch</strong> et al. (2024) demonstrated protective efficacy and durable functional antibodies for pneumococcal and heptavalent <em>K. pneumoniae</em> bioconjugates, respectively.",
     "mechanism": {
-      "linkageType": "O-glycosidic bond (Ser82/equivalent ComP serine hydroxyl to reducing-end C1)",
+      "linkageType": "O-glycosidic bond (Ser84 in <em>A. baylyi</em> ADP1 ComP [Ser82 in <em>A. soli</em> ortholog] to reducing-end C1)",
       "reactiveGroups": "Und-PP-linked CPS (including neutral hexose Glc or Gal reducing ends) + periplasmic ComP domain or engineered minimal ComP sequon",
       "stoichiometryControl": "Genetically defined copy number of ComP-derived acceptor domains or minimal sequons fused to carrier proteins (e.g., EPA, CRM197), typically 1-2 sites with high site selectivity.",
       "reducingEndConstraint": "Uniquely permissive toward glucose (Glc) and other neutral hexoses as well as C2-acetamido sugars at the reducing end, unlocking >75% of <em>Streptococcus pneumoniae</em> serotypes and hypervirulent <em>Klebsiella pneumoniae</em> K1/K2 capsules inaccessible to PglB and native PglL.",
@@ -816,47 +816,47 @@
       }
     ],
     "protocol": {
-      "overview": "In vivo periplasmic bioconjugation in &Delta;<em>waaL</em> <em>Escherichia coli</em> co-expressing the heterologous CPS biosynthetic cluster (e.g., <em>Streptococcus pneumoniae</em> or <em>Klebsiella pneumoniae</em>), <em>Acinetobacter baylyi</em> <em>pglS</em>, and a carrier protein (e.g., rEPA or CRM<sub>197</sub>) fused to a ComP fragment or minimal ComP sequon, as described by <strong>Christian M. Harding</strong> et al. (2019) and <strong>Cory J. Knoot</strong> et al. (2021).",
+      "overview": "In vivo periplasmic bioconjugation in Δ<em>waaL</em> <em>Escherichia coli</em> co-expressing the heterologous CPS biosynthetic cluster (e.g., <em>Streptococcus pneumoniae</em> or <em>Klebsiella pneumoniae</em>), <em>Acinetobacter baylyi</em> <em>pglS</em>, and a carrier protein (e.g., rEPA or CRM<sub>197</sub>) fused to a ComP fragment or minimal ComP sequon, as described by <strong>Christian M. Harding</strong> et al. (2019) and <strong>Cory J. Knoot</strong> et al. (2021).",
       "scale": "Shake-flask (1-2 L) for serotype screening; fed-batch bioreactor (10-200 L) for preclinical/IND-enabling lots",
       "duration": "3-5 days (expression, periplasmic harvest, and multi-step purification)",
       "materials": [
-        "<em>Escherichia coli</em> &Delta;<em>waaL</em> host strain (e.g., SDB1 or CLM24) lacking competing O-antigen ligase",
+        "<em>Escherichia coli</em> Δ<em>waaL</em> host strain (e.g., SDB1 or CLM24) lacking competing O-antigen ligase",
         "Cosmid or multi-gene plasmid expressing the target Glc-reducing-end CPS locus (e.g., <em>S. pneumoniae</em> ST8/ST9V/ST14 or <em>K. pneumoniae</em> K1/K2) plus required Wzx/Wzy enzymes",
         "Plasmid encoding <em>Acinetobacter baylyi</em> <em>pglS</em> (with optimized RBS/promoter for membrane expression)",
-        "Carrier protein construct (e.g., detoxified rEPA or CRM<sub>197</sub>) fused to ComP&Delta;28 or the minimal ComP-derived O-glycosylation sequon with Sec signal peptide",
+        "Carrier protein construct (e.g., detoxified rEPA or CRM<sub>197</sub>) fused to ComPΔ28 or the minimal ComP-derived O-glycosylation sequon with Sec signal peptide",
         "Sucrose/lysozyme periplasmic extraction buffer and neutral chromatography buffers (pH 7.0-7.5)"
       ],
       "steps": [
         {
           "step": 1,
           "title": "Reconstitute CPS locus and verify Und-PP assembly",
-          "details": "Express the heterologous <em>S. pneumoniae</em> or <em>K. pneumoniae</em> CPS locus in <em>E. coli</em> &Delta;<em>waaL</em> (complementing initiating glycosyltransferase such as WchA/CpsE where needed) and confirm intact lipid-linked polysaccharide synthesis by whole-cell immunoblot.",
+          "details": "Express the heterologous <em>S. pneumoniae</em> or <em>K. pneumoniae</em> CPS locus in <em>E. coli</em> Δ<em>waaL</em> (complementing initiating glycosyltransferase such as WchA/CpsE where needed) and confirm intact lipid-linked polysaccharide synthesis by whole-cell immunoblot.",
           "conditions": "Select compatible low-copy vector for CPS stability; verify repeat-unit O-acetylation early."
         },
         {
           "step": 2,
           "title": "Co-express PglS and ComP/sequon-tagged carrier protein",
           "details": "Introduce <em>pglS</em> and the Sec-targeted carrier-ComP (or minimal-sequon) fusion. Because the minimal sequon reduces carrier bulk and preserves immunogenic T-cell epitopes, optimize linker placement to maximize accessibility.",
-          "conditions": "30 &deg;C; IPTG/arabinose co-induction; 18-24 h post-induction in rich or defined medium."
+          "conditions": "30 °C; IPTG/arabinose co-induction; 18-24 h post-induction in rich or defined medium."
         },
         {
           "step": 3,
           "title": "Periplasmic extraction and clarification",
           "details": "Harvest cells and release periplasmic bioconjugates via osmotic shock or mild lysozyme/EDTA lysis, keeping buffers chilled and neutral to protect O-acetyl and pyruvate-ketal epitopes.",
-          "conditions": "4 &deg;C; pH 7.2-7.5; avoid alkaline washes or harsh shear."
+          "conditions": "4 °C; pH 7.2-7.5; avoid alkaline washes or harsh shear."
         },
         {
           "step": 4,
           "title": "Chromatographic purification and LPS depletion",
           "details": "Purify via IMAC or anion-exchange capture, remove unglycosylated carrier using SEC/HIC polishing, and run dedicated endotoxin depletion to achieve parenteral vaccine-grade purity.",
-          "conditions": "Neutral buffers (pH 7.0-7.4); verify <10-20 EU/&mu;g polysaccharide (or pharmacopeial threshold) prior to in vivo dosing."
+          "conditions": "Neutral buffers (pH 7.0-7.4); verify <10-20 EU/μg polysaccharide (or pharmacopeial threshold) prior to in vivo dosing."
         }
       ],
       "purification": [
         "IMAC (research) or anion-exchange (Capto Q / Q Sepharose) capture",
         "Hydrophobic interaction chromatography (HIC) or mixed-mode polishing to separate free carrier protein",
         "Size-exclusion chromatography (SEC) to enrich high-MW CPS-carrier ladder",
-        "Endotoxin removal and 0.22 &mu;m sterile filtration"
+        "Endotoxin removal and 0.22 μm sterile filtration"
       ],
       "characterization": [
         "Dual-channel Western blot (anti-carrier + anti-serotype CPS) confirming covalent ladder formation",
@@ -873,13 +873,13 @@
     "pros": [
       "First bacterial OST naturally compatible with glucose (Glc) reducing-end capsular polysaccharides, unlocking the majority of clinically relevant <em>Streptococcus pneumoniae</em> serotypes and hypervirulent <em>Klebsiella pneumoniae</em> capsules.",
       "Eliminates chemical activation, periodate cleavage, and multi-step purification while preserving native O-acetyl and acid-/base-labile epitopes.",
-      "Minimal ComP-derived sequon (Knoot et al., 2021) substantially reduces the size of the engineered tag compared with full-length ComP&Delta;28.",
+      "Minimal ComP-derived sequon (<strong>Knoot</strong> et al., 2021) substantially reduces the size of the engineered tag compared with full-length ComPΔ28.",
       "Scalable to multivalent formulations (e.g., heptavalent <em>K. pneumoniae</em> bioconjugate) in standard <em>Escherichia coli</em> fermentation."
     ],
     "cons": [
       "No human clinical trial efficacy data yet (remains preclinical/IND-enabling as of 2026); GMP manufacturability across 15-24 pneumococcal serotypes in parallel is unproven.",
       "Functional expression of large, complex Gram-positive CPS operons in Gram-negative <em>Escherichia coli</em> remains a serotype-by-serotype bottleneck.",
-      "Requires Gram-negative endotoxin depletion and careful intellectual-property navigation (patented platform held by VaxNewMo/Omniose)."
+      "Requires Gram-negative endotoxin depletion and careful intellectual-property navigation (patented platform held by Omniose/VaxNewMo, acquired by AstraZeneca in November 2026)."
     ],
     "caveats": "PglS resolves the single greatest biochemical limitation of PglB (glucose reducing-end incompatibility), yet practical translation depends on robust Gram-positive CPS expression in <em>Escherichia coli</em> and competitive polysaccharide-to-protein yields relative to mature chemical conjugation (PCV20/PCV21). Unlike wild-type PglB, PglS has not yet reached human Phase 2/3 trials."
   },
@@ -917,7 +917,7 @@
         "name": "Markus Aebi",
         "affiliation": "ETH Zurich",
         "year": 2014,
-        "contribution": "Senior investigator guiding mechanistic characterization of ApNGT and demonstrating its use as a priming Glc-&beta;-Asn handle for cytoplasmic glycan elaboration."
+        "contribution": "Senior investigator guiding mechanistic characterization of ApNGT and demonstrating its use as a priming Glc-β-Asn handle for cytoplasmic glycan elaboration."
       },
       {
         "name": "Timothy G. Keys",
@@ -926,7 +926,7 @@
         "contribution": "First author building a completely cytoplasmic biosynthetic route in <em>Escherichia coli</em> combining ApNGT priming with downstream glycosyltransferases to polysialylate therapeutic proteins."
       }
     ],
-    "summary": "Unlike membrane-embedded periplasmic oligosaccharyltransferases (PglB, PglL, PglS) that transfer pre-assembled lipid-linked polysaccharides <em>en bloc</em>, HMW1C-like cytoplasmic N-glycosyltransferases (NGTs) are soluble GT41-family enzymes that transfer single monosaccharides directly from nucleotide sugars (primarily UDP-glucose or UDP-galactose) onto Asn side chains inside the eukaryotic-like N-X-S/T sequon. Discovered in <em>Haemophilus influenzae</em> by <strong>Susan A. Grass</strong> and <strong>Joseph W. St. Geme III</strong> (2010, <em>PLoS Pathogens</em>) and extended to the <em>Actinobacillus pleuropneumoniae</em> homolog ApNGT by <strong>Kyoung-Jae Choi</strong> et al. (2010), these enzymes uniquely install a <strong>&beta;-linked glucose directly on asparagine</strong>—a linkage absent from classic OST systems. <strong>Andreas Naegeli</strong> and <strong>Markus Aebi</strong> (2013/2014) mapped ApNGT's specificity in <em>Escherichia coli</em>, revealing off-target background glycosylation and a requirement for stepwise cytoplasmic elaboration. <strong>Timothy G. Keys</strong> and <strong>Markus Aebi</strong> (2017, <em>Metabolic Engineering</em>) leveraged ApNGT priming followed by sequential glycosyltransferases to achieve site-specific cytoplasmic polysialylation in <em>E. coli</em>, but direct transfer of intact polymeric bacterial capsular polysaccharides remains impossible.",
+    "summary": "Unlike membrane-embedded periplasmic oligosaccharyltransferases (PglB, PglL, PglS) that transfer pre-assembled lipid-linked polysaccharides <em>en bloc</em>, HMW1C-like cytoplasmic N-glycosyltransferases (NGTs) are soluble GT41-family enzymes that transfer single monosaccharides directly from nucleotide sugars (primarily UDP-glucose or UDP-galactose) onto Asn side chains inside the eukaryotic-like N-X-S/T sequon. Discovered in <em>Haemophilus influenzae</em> by <strong>Susan A. Grass</strong> and <strong>Joseph W. St. Geme III</strong> (2010, <em>PLoS Pathogens</em>) and extended to the <em>Actinobacillus pleuropneumoniae</em> homolog ApNGT by <strong>Kyoung-Jae Choi</strong> et al. (2010), these enzymes uniquely install a <strong>β-linked glucose directly on asparagine</strong>—a linkage absent from classic OST systems. <strong>Andreas Naegeli</strong> and <strong>Markus Aebi</strong> (2013/2014) mapped ApNGT's specificity in <em>Escherichia coli</em>, revealing off-target background glycosylation and a requirement for stepwise cytoplasmic elaboration. <strong>Timothy G. Keys</strong> and <strong>Markus Aebi</strong> (2017, <em>Metabolic Engineering</em>) leveraged ApNGT priming followed by sequential glycosyltransferases to achieve site-specific cytoplasmic polysialylation in <em>E. coli</em>, but direct transfer of intact polymeric bacterial capsular polysaccharides remains impossible.",
     "mechanism": {
       "linkageType": "N-glycosidic amide bond (Asn side chain to beta-D-Glc or beta-D-Gal, optionally extended stepwise)",
       "reactiveGroups": "Soluble nucleotide sugar donor (UDP-Glc, UDP-Gal; no Und-PP lipid carrier) + cytoplasmic acceptor Asn in N-X-S/T sequon (X != P)",
@@ -1022,14 +1022,14 @@
       }
     ],
     "protocol": {
-      "overview": "Soluble cytoplasmic priming of an N-X-S/T-tagged target protein with UDP-Glc via <em>Actinobacillus pleuropneumoniae</em> ApNGT in <em>Escherichia coli</em>, optionally paired with downstream cytoplasmic glycosyltransferases (e.g., lactose/sialyltransferase/polysialyltransferase cascade) to elongate the initiating Glc-&beta;-Asn into defined oligosaccharides or polysialic acid, as demonstrated by <strong>Timothy G. Keys</strong> et al. (2017).",
+      "overview": "Soluble cytoplasmic priming of an N-X-S/T-tagged target protein with UDP-Glc via <em>Actinobacillus pleuropneumoniae</em> ApNGT in <em>Escherichia coli</em>, optionally paired with downstream cytoplasmic glycosyltransferases (e.g., lactose/sialyltransferase/polysialyltransferase cascade) to elongate the initiating Glc-β-Asn into defined oligosaccharides or polysialic acid, as demonstrated by <strong>Timothy G. Keys</strong> et al. (2017).",
       "scale": "Laboratory shake-flask scale (0.1-2 L); academic proof-of-concept",
       "duration": "2-4 days (expression, lysis, and affinity/IEX purification)",
       "materials": [
         "<em>Escherichia coli</em> expression host (e.g., BL21(DE3) or metabolically engineered CMP-Neu5Ac-producing strain lacking sialic acid catabolism)",
         "Expression plasmid encoding <em>ApNGT</em> (soluble, codon-optimized, no transmembrane helices)",
         "Target protein plasmid containing engineered surface-exposed N-X-S/T sequon(s) and affinity tag",
-        "Optional downstream elongating glycosyltransferase operon (e.g., &beta;1,4-galactosyltransferase, &alpha;2,3/2,6-sialyltransferase, and &alpha;2,8-polysialyltransferase for polySia)",
+        "Optional downstream elongating glycosyltransferase operon (e.g., β1,4-galactosyltransferase, α2,3/2,6-sialyltransferase, and α2,8-polysialyltransferase for polySia)",
         "Standard Tris/PBS lysis buffer (pH 7.4) with lysozyme/Benzonase and protease inhibitors"
       ],
       "steps": [
@@ -1042,20 +1042,20 @@
         {
           "step": 2,
           "title": "Cytoplasmic co-expression",
-          "details": "Grow cells to mid-log phase and induce expression so ApNGT installs &beta;-Glc directly onto Asn from endogenous UDP-Glc. For elaborated glycans (e.g., polySia), co-induce downstream transferases simultaneously or sequentially.",
-          "conditions": "20-30 &deg;C (lower temperature maximizes soluble active transferase yields); pH 7.0; 12-20 h."
+          "details": "Grow cells to mid-log phase and induce expression so ApNGT installs β-Glc directly onto Asn from endogenous UDP-Glc. For elaborated glycans (e.g., polySia), co-induce downstream transferases simultaneously or sequentially.",
+          "conditions": "20-30 °C (lower temperature maximizes soluble active transferase yields); pH 7.0; 12-20 h."
         },
         {
           "step": 3,
           "title": "Cell lysis and soluble clarification",
           "details": "Harvest cells and lyse via sonication or French press/homogenizer in neutral buffer; centrifuge at high speed to remove debris and unbroken cells.",
-          "conditions": "4 &deg;C; pH 7.4-8.0 (strictly avoid pH < 6.0 for polysialylated products to prevent autohydrolysis)."
+          "conditions": "4 °C; pH 7.4-8.0 (strictly avoid pH < 6.0 for polysialylated products to prevent autohydrolysis)."
         },
         {
           "step": 4,
           "title": "Purification and glycoform separation",
           "details": "Purify tagged protein via IMAC followed by anion-exchange chromatography (resolving negatively charged sialylated/polysialylated species from unglycosylated or singly glucosylated protein) and SEC polishing.",
-          "conditions": "Neutral Tris/PBS buffers, 4 &deg;C."
+          "conditions": "Neutral Tris/PBS buffers, 4 °C."
         }
       ],
       "purification": [
@@ -1066,18 +1066,18 @@
       "characterization": [
         "Intact protein ESI-MS (+162 Da shift per hexose addition; ladder distribution for elongated/polysialylated products)",
         "Tryptic LC-MS/MS glycopeptide mapping locating modified Asn residue(s) and screening for unintended off-target glycosylation sites",
-        "Western blot (e.g., anti-polySia mAb 735) and endo-N-neuraminidase digestion control verifying authentic &alpha;2,8-linked polysialic acid"
+        "Western blot (e.g., anti-polySia mAb 735) and endo-N-neuraminidase digestion control verifying authentic α2,8-linked polysialic acid"
       ],
       "criticalControls": [
         "Catalytically inactive ApNGT mutant (e.g., K441A) or empty-vector control confirming enzymatic glucosylation",
         "Sequon Asn-to-Gln knockout control assessing cryptic background N-glycosylation of the carrier backbone",
-        "Endo-N digestion control (for polysialylation) or PNGase F resistance check (note: Glc-&beta;-Asn is resistant to PNGase F, unlike GlcNAc-&beta;-Asn)"
+        "Endo-N digestion control (for polysialylation) or PNGase F resistance check (note: Glc-β-Asn is resistant to PNGase F, unlike GlcNAc-β-Asn)"
       ]
     },
     "pros": [
       "Soluble, single-chain cytoplasmic enzyme—far easier to express, crystallize, and engineer than multi-transmembrane OSTs (PglB/PglL/PglS).",
       "Uses abundant endogenous UDP-glucose directly without requiring Und-PP lipid carriers, Wzx flippase, or periplasmic export.",
-      "Creates a rare Glc-&beta;-Asn linkage that is resistant to host PNGase F and can serve as a priming handle for stepwise cytoplasmic glycan assembly (e.g., polysialylation)."
+      "Creates a rare Glc-β-Asn linkage that is resistant to host PNGase F and can serve as a priming handle for stepwise cytoplasmic glycan assembly (e.g., polysialylation)."
     ],
     "cons": [
       "Cannot transfer pre-assembled polymeric bacterial capsular polysaccharides <em>en bloc</em>; requires designing and reconstructing an entire sequential glycosyltransferase cascade for each target glycan.",
